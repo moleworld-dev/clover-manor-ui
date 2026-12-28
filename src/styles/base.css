@@ -1,0 +1,172 @@
+/* 令牌与核心层。四版外观的差异集中在这里；--mk- 开头的都可以在外面覆盖。 */
+.mk-root {
+  --mk-display: 'DFHaiBaoW12-GB', 'DFPHaiBaoW12-GB', 'ZCOOL KuaiLe', 'Yuanti SC', 'YouYuan', sans-serif;
+  --mk-body: 'Yuanti SC', 'YouYuan', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --mk-h-sm: 34px;
+  --mk-h-md: 44px;
+  --mk-h-lg: 54px;
+  --mk-focus: #1763c8;
+  --mk-toast-ink: var(--mk-ink);
+  --mk-frame: 90ms;
+  --mk-hop: 0px;
+  --mk-ease: cubic-bezier(.3, 1.5, .5, 1);
+  /* 原版引擎用的几条缓动：Quad.easeOut、Back.easeOut、Back.easeIn、Strong.easeOut */
+  --mk-quad: cubic-bezier(.5, 1, .89, 1); --mk-back: cubic-bezier(.34, 1.56, .64, 1); --mk-back-in: cubic-bezier(.36, 0, .66, -.56); --mk-elastic: linear(0, 0.518, 1.1, 1.36, 1.3, 1.08, 0.912, 0.87, 0.924, 1, 1.04, 1.04, 1.02, 0.992, 0.984, 0.989, 0.998, 1, 1.01, 1, 0.999, 0.998, 0.998, 1, 1); --mk-strong: cubic-bezier(.22, 1, .36, 1);
+  color: var(--mk-ink);
+  font: 400 15px/1.6 var(--mk-body);
+  text-align: start;
+}
+.mk-root[data-ground] { background: var(--mk-ground); }
+.mk-root[data-kit='boxy'] {
+  --mk-ink: #6b2a00; --mk-soft: #8f4f1a; --mk-faint: #906534; --mk-link: #b23c00;
+  --mk-ground: #fff3c4; --mk-paper: #fffef2; --mk-well: #ffffd6; --mk-line: #f2b04a; --mk-hover: #ffe89a; --mk-accent: #f39200;
+  --mk-good: #2b7800; --mk-bad: #c01228; --mk-r: 8px; --mk-r-btn: 9px; --mk-r-field: 7px;
+  --mk-bar-in: .127; --mk-bar-bg: #0000; --mk-pad-card: 26px 28px; --mk-line-h: 6px;
+  --mk-tip-bg: #fff; --mk-tip-line: #b9762f; --mk-tip-ink: var(--mk-ink);
+  --mk-title: #ffe9a8; --mk-title-out: #6b0f16; --mk-title-pad: 1em;
+}
+.mk-root[data-kit='round'] {
+  --mk-ink: #7a3410; --mk-soft: #94561f; --mk-faint: #8e6539; --mk-link: #b24800;
+  --mk-ground: #fff0d2; --mk-paper: #fffdf3; --mk-well: #ffffdc; --mk-line: #ffb84d; --mk-hover: #ffe9ae; --mk-accent: #ff8a1f;
+  --mk-good: #2d7800; --mk-bad: #c4161c; --mk-r: 16px; --mk-r-btn: 99px; --mk-r-field: 14px;
+  --mk-bar-in: .07; --mk-bar-bg: #fff8; --mk-pad-card: 26px 30px; --mk-line-h: 6px;
+  --mk-tip-bg: #fff; --mk-tip-line: #ff9900; --mk-tip-ink: var(--mk-ink);
+  --mk-title: #8a3a10; --mk-title-out: #ffe9bf; --mk-title-pad: 1.5em;
+}
+.mk-root[data-kit='mobile'] {
+  --mk-ink: #5a4327; --mk-soft: #7d6140; --mk-faint: #826846; --mk-link: #a55812;
+  --mk-ground: #f8efdc; --mk-paper: #fffaf0; --mk-well: #fffdf7; --mk-line: #e6d2ab; --mk-hover: #fff0b8; --mk-accent: #f6a93b;
+  --mk-good: #3d7a2a; --mk-bad: #be422e; --mk-r: 18px; --mk-r-btn: 16px; --mk-r-field: 15px;
+  --mk-bar-in: .056; --mk-bar-bg: #0000; --mk-pad-card: 18px 20px; --mk-line-h: 2px;
+  --mk-tip-bg: #5f3e29; --mk-tip-line: #0000; --mk-tip-ink: #fff8ea; --mk-toast-ink: #fff; --mk-frame: 420ms; --mk-hop: -6px;
+  --mk-title: #fff; --mk-title-out: #b3500c; --mk-title-pad: 2em;
+}
+/* 勇士版：银灰金属外框、木纹边、米黄羊皮纸内面 */
+.mk-root[data-kit='hero'] {
+  --mk-ink: #5c3a14; --mk-soft: #7c5526; --mk-faint: #74572f; --mk-link: #8f4208;
+  --mk-ground: #e7d9b8; --mk-paper: #f8efd4; --mk-well: #fdf7e4; --mk-line: #c08a46; --mk-hover: #f2dfaa; --mk-accent: #d8862a;
+  --mk-good: #31620f; --mk-bad: #b42a18; --mk-r: 10px; --mk-r-btn: 8px; --mk-r-field: 6px;
+  --mk-bar-in: .1; --mk-bar-bg: #0000; --mk-pad-card: 26px 28px; --mk-line-h: 5px;
+  --mk-tip-bg: #fff; --mk-tip-line: #666; --mk-tip-ink: #4a3414; --mk-toast-ink: #fffbe6;
+  --mk-title: #ffeec0; --mk-title-out: #6b3a0c; --mk-title-pad: 1.4em;
+}
+.mk-root :where(*, ::before, ::after) { box-sizing: border-box; }
+.mk-root :where(button, input, textarea) { margin: 0; font: inherit; color: inherit; letter-spacing: inherit; }
+.mk-root :where(button) { padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.mk-root :where(button:disabled) { cursor: not-allowed; }
+.mk-root :where(ul, ol) { margin: 0; padding: 0; list-style: none; }
+.mk-root :where(p, h3) { margin: 0; }
+.mk-root :where(a) { color: var(--mk-link); }
+.mk-root :where(:focus-visible) { outline: 3px solid var(--mk-focus); outline-offset: 2px; border-radius: var(--mk-r); }
+.mk-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* 原件底板：可见面与布局盒对齐，外圈白边和投影落在盒子外面 */
+.mk-on { position: relative; isolation: isolate; }
+.mk-skin {
+  --wt: calc(var(--t, 0) * var(--u)); --wr: calc(var(--r, 0) * var(--u)); --wb: calc(var(--b, 0) * var(--u)); --wl: calc(var(--l, 0) * var(--u));
+  --ot: calc(var(--ft, 0) * var(--u)); --or: calc(var(--fr, 0) * var(--u)); --ob: calc(var(--fb, 0) * var(--u)); --ol: calc(var(--fl, 0) * var(--u));
+  position: absolute; z-index: -1; pointer-events: none;
+  inset: calc(var(--ot) * -1 - var(--gy, 0px)) calc(var(--or) * -1 - var(--gx, 0px)) calc(var(--ob) * -1 - var(--gy, 0px)) calc(var(--ol) * -1 - var(--gx, 0px));
+  border: 0 solid #0000;
+  border-image: var(--cur, var(--i)) var(--t, 0) var(--r, 0) var(--b, 0) var(--l, 0) fill / var(--wt) var(--wr) var(--wb) var(--wl) stretch;
+}
+/* 切边落在整像素上，九块之间才不会露出发丝缝 */
+@supports (width: round(nearest, 1.4px, .5px)) {
+  .mk-skin {
+    --wt: round(nearest, calc(var(--t, 0) * var(--u)), 1px); --wr: round(nearest, calc(var(--r, 0) * var(--u)), 1px); --wb: round(nearest, calc(var(--b, 0) * var(--u)), 1px); --wl: round(nearest, calc(var(--l, 0) * var(--u)), 1px);
+    --ot: round(nearest, calc(var(--ft, 0) * var(--u)), 1px); --or: round(nearest, calc(var(--fr, 0) * var(--u)), 1px); --ob: round(nearest, calc(var(--fb, 0) * var(--u)), 1px); --ol: round(nearest, calc(var(--fl, 0) * var(--u)), 1px);
+  }
+}
+/* 原件图形：保持比例 */
+.mk-art {
+  --k: var(--u);
+  display: inline-block; flex: none; vertical-align: middle;
+  width: calc(var(--iw) * var(--k)); height: calc(var(--ih) * var(--k));
+  background: var(--cur, var(--i)) 0 0 / calc(var(--n, 1) * 100%) 100% no-repeat;
+}
+.mk-fit { --k: calc(var(--s) / max(var(--iw), var(--ih))); }
+.mk-sq { width: var(--s); height: var(--s); background-position: center; background-size: contain; }
+.mk-bust { width: var(--s); height: var(--s); background: var(--cur, var(--i)) var(--hd, 50% 3% / auto 158%) no-repeat; }
+/* 手游角色的表情是一小块补丁，叠在全身图上 */
+.mk-face { background: var(--f) var(--fp) no-repeat, var(--i) 0 0 / 100% 100% no-repeat; }
+.mk-face.mk-bust { background: var(--f) var(--fh) no-repeat, var(--i) var(--hd) no-repeat; }
+/* 整张图的表情：叠在平常那张的位置上，伸出去的部分画到布局盒外面 */
+.mk-art:has(> .mk-felt) { position: relative; background-image: none; }
+.mk-felt {
+  position: absolute; left: calc(var(--fx, 0) * var(--k)); top: calc(var(--fy, 0) * var(--k));
+  width: calc(var(--iw) * var(--k)); height: calc(var(--ih) * var(--k)); background: var(--i) 0 0 / 100% 100% no-repeat; pointer-events: none;
+}
+.mk-frame { background-position-x: calc(var(--f, 0) * 100%); }
+.mk-play { animation: mk-frames calc(var(--n) * var(--mk-frame, 90ms)) steps(var(--n), jump-none) infinite; }
+@keyframes mk-frames { from { background-position-x: 0; } to { background-position-x: 100%; } }
+.mk-flip, [data-flip] > .mk-art { transform: scaleX(-1); }
+
+/* 会动的原件：加载好以后盖掉静止图；按注册点对齐，动作幅度大的画到布局盒外面 */
+.mk-art:has(> .mk-motion) { position: relative; }
+.mk-motion {
+  --ox: 0px; --oy: 0px;
+  position: absolute; left: calc(var(--ox) + var(--mx, 0) * var(--k)); top: calc(var(--oy) + var(--my, 0) * var(--k));
+  width: calc(var(--mw) * var(--k)); height: calc(var(--mh) * var(--k)); background: var(--m) 0 0 / 100% 100% no-repeat; opacity: 0; pointer-events: none;
+}
+.mk-sq > .mk-motion { --ox: calc((var(--s) - var(--iw) * var(--k)) / 2); --oy: calc((var(--s) - var(--ih) * var(--k)) / 2); }
+.mk-motion[data-on] { opacity: 1; }
+.mk-art[data-live] { background-image: none; }
+
+/* 手游角色的骨骼动画：画布比静止图大一圈，装得下伸出去的动作 */
+@property --rig { syntax: '<url> | none'; inherits: true; initial-value: none; }
+@property --rigt { syntax: '<url> | none'; inherits: true; initial-value: none; }
+.mk-art:has(> .mk-rig) { position: relative; }
+.mk-rig { position: absolute; pointer-events: none; }
+
+/* 会做动作的角色：排版只看 --aw × --ah，动作按脚底对齐，幅度大的画到外面；原件是小贴图的用 --amax 限制放大 */
+@property --done { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --a { syntax: '<url> | none'; inherits: true; initial-value: none; }
+.mk-actor {
+  --k: min(calc(var(--s) / max(var(--aw), var(--ah))), var(--amax, 99px));
+  position: relative; display: inline-block; flex: none; vertical-align: middle; width: calc(var(--aw) * var(--k)); height: calc(var(--ah) * var(--k));
+  background: var(--i, none) center bottom / contain no-repeat;
+}
+.mk-actor[data-live] { background-image: none; }
+.mk-act > img { position: absolute; left: calc(var(--x) * var(--k)); top: calc(var(--y) * var(--k)); width: calc(var(--w) * var(--k)); height: calc(var(--h) * var(--k)); max-width: none; pointer-events: none; user-select: none; }
+
+/* 三态。没有原版悬停图的才用滤镜；鼓起、下沉的幅度是从原件量的（--oz --dz --dy） */
+.mk-press:hover:not(:disabled) > :is(.mk-skin, .mk-art), .mk-artbtn:hover:not(:disabled) { --cur: var(--o, var(--i)); filter: var(--fo, var(--mk-over, brightness(1.05))); }
+.mk-press:active:not(:disabled) > :is(.mk-skin, .mk-art), .mk-artbtn:active:not(:disabled) { --cur: var(--d, var(--o, var(--i))); filter: var(--fo, var(--mk-down, brightness(.96))); }
+.mk-press:hover:not(:disabled) > .mk-art, .mk-artbtn:hover:not(:disabled) { scale: var(--oz, 1); }
+.mk-press:active:not(:disabled) > .mk-art, .mk-artbtn:active:not(:disabled) { scale: var(--dz, 1); translate: 0 var(--dy, 0); }
+/* 手游的按钮只变暗：指上去九成六、按下去七成八，十分之一秒渐变（界面预制件里的参数） */
+.mk-root[data-kit='mobile'] { --mk-over: brightness(.96); --mk-down: brightness(.784); }
+.mk-root[data-kit='mobile'] .mk-press > :is(.mk-skin, .mk-art), .mk-root[data-kit='mobile'] .mk-artbtn { transition: filter 100ms; }
+.mk-press:disabled > :is(.mk-skin, .mk-art), .mk-artbtn:disabled { --cur: var(--x, var(--i)); filter: var(--fx, grayscale(1) brightness(1.15) opacity(.62)); }
+.mk-press > .mk-skin::before, .mk-artbtn::before { content: ''; position: absolute; width: 0; height: 0; background: var(--o, none), var(--d, none); } /* 提前加载悬停和按下的图 */
+
+/* 弹层 */
+.mk-anchor { display: inline-flex; max-width: 100%; }
+.mk-float {
+  position: fixed; inset: auto; margin: 0; padding: 0; border: 0; overflow: visible; width: max-content; max-width: calc(100vw - 16px);
+  background: none; color: var(--mk-ink); font: 400 15px/1.6 var(--mk-body); letter-spacing: 0; text-align: start; white-space: normal; -webkit-text-stroke: 0; cursor: auto;
+  transition: opacity 120ms, translate 160ms;
+}
+.mk-pop { min-width: 132px; padding: 8px; filter: drop-shadow(0 4px 8px rgb(80 40 0 / .22)); }
+.mk-pad { padding: 14px 16px; max-width: min(360px, calc(100vw - 16px)); }
+.mk-pad:focus { outline: 0; }
+.mk-pop-h { display: block; margin-bottom: 6px; font: 800 18px/1.3 var(--mk-display); }
+@starting-style {
+  .mk-float { opacity: 0; translate: 0 -5px; }
+  .mk-float[data-side='top'] { translate: 0 5px; }
+}
+.mk-tip { padding: 6px 12px; max-width: 260px; font-size: 13.5px; line-height: 1.5; color: var(--mk-tip-ink); pointer-events: none; }
+.mk-beak { position: absolute; z-index: 1; fill: var(--mk-tip-bg); stroke: var(--mk-tip-line); stroke-width: 1.6; stroke-linejoin: round; }
+[data-side='top'] > .mk-beak { left: calc(var(--tip) - 9px); top: calc(100% - 2px); }
+[data-side='bottom'] > .mk-beak { left: calc(var(--tip) - 9px); bottom: calc(100% - 2px); rotate: 180deg; }
+[data-side='left'] > .mk-beak { top: calc(var(--tip) - 5px); left: calc(100% - 6px); rotate: -90deg; }
+[data-side='right'] > .mk-beak { top: calc(var(--tip) - 5px); right: calc(100% - 6px); rotate: 90deg; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mk-root *, .mk-root *::before, .mk-root *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .mk-root .mk-play { animation: none !important; }
+}
+@media (forced-colors: active) {
+  .mk-btn, .mk-ibtn, .mk-input, .mk-area, .mk-tab, .mk-page { border: 1px solid; }
+  .mk-tab[aria-selected='true'], .mk-page[aria-current] { outline: 2px solid Highlight; }
+}

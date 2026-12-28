@@ -1,0 +1,9 @@
+/* ===== 动画片段、投掷、点击特效 ===== */
+.mk-clip { pointer-events: none; }
+.mk-throw { position: relative; overflow: hidden; cursor: crosshair; touch-action: manipulation; user-select: none; }
+.mk-throw-l { position: absolute; inset: 0; pointer-events: none; }
+.mk-tossed { position: absolute; left: 0; top: 0; }
+.mk-tossed > * { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); }
+.mk-clicks { position: fixed; z-index: 2147483000; inset: 0; pointer-events: none; }
+.mk-clicks > span { position: absolute; }
+.mk-clicks > span > * { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); }

@@ -1,0 +1,27 @@
+/* 家具、菜、海底生物的动作图地址由 tools/home.py 生成，内景和地皮由 tools/rooms.py 生成 */
+@import './home-art.css';
+@import './rooms.css';
+
+button.mk-actor { padding: 0; border: 0; background-color: transparent; font: inherit; color: inherit; cursor: pointer; }
+/* 餐厅招牌上的店名：字数多就小一点，一直放得下 */
+.mk-shopname {
+  position: absolute; left: calc(var(--nx) * var(--k)); top: calc(var(--ny) * var(--k)); width: calc(var(--nw) * var(--k)); height: calc(var(--nh) * var(--k)); display: grid; place-items: center;
+  font: 800 calc(min(16, var(--nw) / max(var(--len), 3) * .95) * var(--k)) / 1 var(--mk-display); color: #8a3d12; white-space: nowrap; pointer-events: none;
+}
+
+/* 一处地方：宽 960 是一份舞台，里面的东西都按它折算 */
+.mk-room { position: relative; container-type: inline-size; width: 100%; aspect-ratio: 960 / var(--rh, 560); overflow: hidden; border-radius: var(--mk-r, 14px); isolation: isolate; }
+.mk-room-bg { position: absolute; inset: 0; background-image: var(--q, var(--i)); background-position: center; background-size: 100% 100%; background-repeat: no-repeat; }
+.mk-room-bg[data-live] { background-image: var(--l, var(--i)); }
+.mk-room .mk-spot { --rk: calc(100cqw / 960); position: absolute; left: calc(var(--px) * var(--rk)); top: calc(var(--py) * var(--rk)); }
+/* 摩尔、拉姆自带「放大两倍」的行内尺寸，进了屋子一律按原版比例 */
+.mk-room .mk-spot .mk-actor { --k: var(--rk) !important; position: absolute; left: calc(var(--ax, 0) * var(--k)); top: calc(var(--ay, 0) * var(--k)); }
+.mk-room .mk-spot > :not(.mk-actor) { position: absolute; left: 0; bottom: 0; translate: -50% 0; width: max-content; }
+/* 鱼苗很小，外面加一圈看不见的边好点中，画面位置不变 */
+button.mk-swim { box-sizing: content-box; border: 7px solid transparent; margin: -7px; }
+.mk-room[data-editing] { overflow: visible; }
+.mk-room[data-editing] .mk-room-bg { border-radius: inherit; }
+.mk-room[data-editing] .mk-spot .mk-actor { cursor: grab; touch-action: none; border-radius: 6px; }
+.mk-room[data-editing] .mk-spot .mk-actor:is(:hover, :focus-visible) { outline: 2px dashed #ffb300; outline-offset: 2px; }
+.mk-spot[data-drag] .mk-actor { cursor: grabbing; translate: 0 calc(-10 * var(--rk)); }
+.mk-spot[data-out] .mk-actor { opacity: .6; }

@@ -1,0 +1,6380 @@
+{
+ "ArtProps": [
+  {
+   "name": "part",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "部件名"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "最长边的像素数；不给就用原件的自然尺寸"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "播放原版动画；这张图没有动画时照常显示"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  }
+ ],
+ "EmoteProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "36",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "播放原版动画"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "EmoteName",
+   "required": true,
+   "default": "",
+   "desc": "表情名"
+  }
+ ],
+ "IconProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "24",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "播放原版动画；这张图没有动画时照常显示"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "IconName",
+   "required": true,
+   "default": "",
+   "desc": "图标名"
+  }
+ ],
+ "IllusProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "120",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "播放原版动画；这张图没有动画时照常显示"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "IllusName",
+   "required": true,
+   "default": "",
+   "desc": "插画名"
+  }
+ ],
+ "KitInfo": [
+  {
+   "name": "edition",
+   "type": "Edition",
+   "required": true,
+   "default": "",
+   "desc": "当前版本"
+  },
+  {
+   "name": "motion",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "要不要播放原版动画"
+  },
+  {
+   "name": "has",
+   "type": "(part: string) => boolean",
+   "required": true,
+   "default": "",
+   "desc": "这一版有没有某个部件"
+  },
+  {
+   "name": "cls",
+   "type": "(part: string) => string | undefined",
+   "required": true,
+   "default": "",
+   "desc": "部件类名"
+  }
+ ],
+ "NpcProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "160",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "手游角色照原版动起来：呼吸、眨眼，每种表情有自己的动作"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "NpcName",
+   "required": true,
+   "default": "",
+   "desc": "角色"
+  },
+  {
+   "name": "mood",
+   "type": "NpcMood",
+   "required": false,
+   "default": "'normal'",
+   "desc": "表情；这个角色没有该表情时用平常的"
+  },
+  {
+   "name": "head",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "只要头像"
+  },
+  {
+   "name": "talking",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "正在说话：手游角色会张嘴、做说话的动作"
+  }
+ ],
+ "SceneProps": [
+  {
+   "name": "name",
+   "type": "SceneName",
+   "required": true,
+   "default": "",
+   "desc": "场景名"
+  },
+  {
+   "name": "height",
+   "type": "number | string",
+   "required": false,
+   "default": "320",
+   "desc": "高度像素"
+  },
+  {
+   "name": "focus",
+   "type": "string",
+   "required": false,
+   "default": "'center'",
+   "desc": "画面对齐位置，写法同 background-position"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "原版会动的地方要不要动"
+  }
+ ],
+ "BreadcrumbProps": [
+  {
+   "name": "items",
+   "type": "readonly (string | CrumbItem)[]",
+   "required": true,
+   "default": "",
+   "desc": "从上级到当前页，最后一项是当前页"
+  }
+ ],
+ "CrumbItem": [
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "文字"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "href",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "跳转地址"
+  },
+  {
+   "name": "onClick",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点击时触发"
+  }
+ ],
+ "DropdownProps": [
+  {
+   "name": "items",
+   "type": "readonly (MenuItem | 'line')[]",
+   "required": true,
+   "default": "",
+   "desc": "菜单项，写 'line' 是分隔线"
+  },
+  {
+   "name": "onSelect",
+   "type": "(key: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中某项时触发"
+  },
+  {
+   "name": "children",
+   "type": "ReactElement<Record<string, unknown>> | string",
+   "required": true,
+   "default": "",
+   "desc": "触发按钮；写文字就用默认按钮"
+  },
+  {
+   "name": "side",
+   "type": "Side",
+   "required": false,
+   "default": "'bottom'",
+   "desc": "弹出方向"
+  },
+  {
+   "name": "align",
+   "type": "'start' | 'center' | 'end'",
+   "required": false,
+   "default": "'start'",
+   "desc": "对齐方式"
+  }
+ ],
+ "MenuGroup": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "分组名"
+  },
+  {
+   "name": "items",
+   "type": "readonly MenuItem[]",
+   "required": true,
+   "default": "",
+   "desc": "组内菜单项"
+  }
+ ],
+ "MenuItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "文字"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "extra",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "右侧附加内容，比如快捷键或数量"
+  },
+  {
+   "name": "danger",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "危险操作，标红"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "href",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "跳转地址（侧边菜单用）"
+  }
+ ],
+ "MenuProps": [
+  {
+   "name": "items",
+   "type": "readonly (MenuItem | MenuGroup)[]",
+   "required": true,
+   "default": "",
+   "desc": "菜单项，可以分组"
+  },
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "当前项（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始项"
+  },
+  {
+   "name": "onChange",
+   "type": "(key: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "切换时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'导航'",
+   "desc": "菜单的名字，读屏软件会念"
+  }
+ ],
+ "PaginationProps": [
+  {
+   "name": "pages",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "总页数"
+  },
+  {
+   "name": "page",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "当前页，从 1 开始（受控）"
+  },
+  {
+   "name": "defaultPage",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "初始页"
+  },
+  {
+   "name": "onChange",
+   "type": "(page: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "翻页时触发"
+  },
+  {
+   "name": "simple",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "只显示「第几页 / 共几页」"
+  },
+  {
+   "name": "siblings",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "当前页左右各显示几个页码"
+  }
+ ],
+ "StepItem": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "步骤名"
+  },
+  {
+   "name": "desc",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "补充信息"
+  }
+ ],
+ "StepsProps": [
+  {
+   "name": "items",
+   "type": "readonly (string | StepItem)[]",
+   "required": true,
+   "default": "",
+   "desc": "步骤"
+  },
+  {
+   "name": "current",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "正在进行第几步，从 0 开始；等于步骤数表示全部完成"
+  },
+  {
+   "name": "vertical",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "竖着排"
+  },
+  {
+   "name": "onChange",
+   "type": "(i: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "点步骤时触发；给了才能点"
+  }
+ ],
+ "TabItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "页签文字"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "badge",
+   "type": "number | true",
+   "required": false,
+   "default": "",
+   "desc": "角标：数字，或 true 表示红点"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "对应的内容；给了就在下方渲染面板"
+  }
+ ],
+ "TabsProps": [
+  {
+   "name": "items",
+   "type": "readonly (string | TabItem)[]",
+   "required": true,
+   "default": "",
+   "desc": "页签列表，纯文字可以直接写字符串"
+  },
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "当前页签（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "第一个",
+   "desc": "初始页签"
+  },
+  {
+   "name": "onChange",
+   "type": "(key: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "切换时触发"
+  },
+  {
+   "name": "variant",
+   "type": "'book' | 'pill'",
+   "required": false,
+   "default": "圆润版 'pill'，其余 'book'",
+   "desc": "书签式贴着面板，或独立胶囊"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "尺寸"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "这组页签的名字，读屏软件会念"
+  }
+ ],
+ "AlertProps": [
+  {
+   "name": "mood",
+   "type": "Mood",
+   "required": false,
+   "default": "'info'",
+   "desc": "语气"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "action",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "右侧操作"
+  },
+  {
+   "name": "onClose",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点关闭时触发；给了才显示关闭键"
+  }
+ ],
+ "BroadcastProps": [
+  {
+   "name": "messages",
+   "type": "string | readonly string[]",
+   "required": true,
+   "default": "",
+   "desc": "要播的话，一条或几条；几条就轮流播"
+  },
+  {
+   "name": "mode",
+   "type": "'stay' | 'scroll'",
+   "required": false,
+   "default": "页游停留，手游和勇士滚动",
+   "desc": "怎么播：居中停一会儿换下一条，或从右往左滚"
+  },
+  {
+   "name": "stay",
+   "type": "number",
+   "required": false,
+   "default": "3000",
+   "desc": "每条停多少毫秒，只对停留有效"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "required": false,
+   "default": "40",
+   "desc": "滚动速度，每秒多少像素"
+  },
+  {
+   "name": "rounds",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "播几轮，0 表示一直播"
+  },
+  {
+   "name": "onEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "播完规定的轮数后触发"
+  },
+  {
+   "name": "onGo",
+   "type": "(index: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "点「前往」时触发，给出是第几条；给了才显示按键"
+  }
+ ],
+ "ConfirmOptions": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "问题"
+  },
+  {
+   "name": "body",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "说明后果"
+  },
+  {
+   "name": "okText",
+   "type": "string",
+   "required": false,
+   "default": "'确定'",
+   "desc": "确认键文字"
+  },
+  {
+   "name": "cancelText",
+   "type": "string",
+   "required": false,
+   "default": "'取消'",
+   "desc": "取消键文字"
+  },
+  {
+   "name": "danger",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "危险操作，确认键用红色"
+  }
+ ],
+ "DrawerProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是否打开"
+  },
+  {
+   "name": "onClose",
+   "type": "(why: CloseWhy) => void",
+   "required": true,
+   "default": "",
+   "desc": "要求关闭时触发；真正关闭由 open 决定"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "footer",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "底部按钮"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "宽度：360 / 480 / 680 像素"
+  },
+  {
+   "name": "look",
+   "type": "'window' | 'ask'",
+   "required": false,
+   "default": "'window'",
+   "desc": "框的样子：window 是带页眉的窗口，ask 是提示和确认用的小框、按钮放在木边上；目前只有勇士分两种"
+  },
+  {
+   "name": "maskClosable",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "点遮罩也能关"
+  },
+  {
+   "name": "side",
+   "type": "'left' | 'right' | 'bottom'",
+   "required": false,
+   "default": "'right'",
+   "desc": "从哪一侧滑出"
+  }
+ ],
+ "LevelUpProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是否打开"
+  },
+  {
+   "name": "onClose",
+   "type": "() => void",
+   "required": true,
+   "default": "",
+   "desc": "点任意位置、按 Esc 或回车时触发"
+  },
+  {
+   "name": "level",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "升到几级"
+  },
+  {
+   "name": "text",
+   "type": "ReactNode",
+   "required": false,
+   "default": "'等级提升'",
+   "desc": "说明"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "附加内容，比如新解锁的东西"
+  }
+ ],
+ "LoadingProps": [
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'加载中'",
+   "desc": "文字"
+  },
+  {
+   "name": "variant",
+   "type": "'spin' | 'walk' | 'wave' | 'compass'",
+   "required": false,
+   "default": "'spin'",
+   "desc": "动画：转圈 spin、角色走路 walk 四版都有；手游另有跳动的字母 wave，勇士另有转动的罗盘 compass。这一版没有的换成转圈"
+  },
+  {
+   "name": "clip",
+   "type": "ClipName",
+   "required": false,
+   "default": "",
+   "desc": "改用哪段动画片段，比如沙漏 sand-timer、埋头写字 busy-quill；这一版没有时还是按 variant"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "56",
+   "desc": "像素尺寸"
+  }
+ ],
+ "ModalProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是否打开"
+  },
+  {
+   "name": "onClose",
+   "type": "(why: CloseWhy) => void",
+   "required": true,
+   "default": "",
+   "desc": "要求关闭时触发；真正关闭由 open 决定"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "footer",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "底部按钮"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "宽度：360 / 480 / 680 像素"
+  },
+  {
+   "name": "look",
+   "type": "'window' | 'ask'",
+   "required": false,
+   "default": "'window'",
+   "desc": "框的样子：window 是带页眉的窗口，ask 是提示和确认用的小框、按钮放在木边上；目前只有勇士分两种"
+  },
+  {
+   "name": "maskClosable",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "点遮罩也能关"
+  },
+  {
+   "name": "from",
+   "type": "'left' | 'right' | 'bottom'",
+   "required": false,
+   "default": "",
+   "desc": "从哪一侧滑出；不给就居中"
+  }
+ ],
+ "PopconfirmProps": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "问题"
+  },
+  {
+   "name": "body",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "说明后果"
+  },
+  {
+   "name": "okText",
+   "type": "string",
+   "required": false,
+   "default": "'确定'",
+   "desc": "确认键文字"
+  },
+  {
+   "name": "cancelText",
+   "type": "string",
+   "required": false,
+   "default": "'取消'",
+   "desc": "取消键文字"
+  },
+  {
+   "name": "danger",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "危险操作，确认键用红色"
+  },
+  {
+   "name": "children",
+   "type": "ReactElement<Record<string, unknown>>",
+   "required": true,
+   "default": "",
+   "desc": "触发元素"
+  },
+  {
+   "name": "onConfirm",
+   "type": "() => void",
+   "required": true,
+   "default": "",
+   "desc": "点确认时触发"
+  },
+  {
+   "name": "onCancel",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点取消时触发"
+  },
+  {
+   "name": "side",
+   "type": "Side",
+   "required": false,
+   "default": "'top'",
+   "desc": "方向"
+  }
+ ],
+ "ProgressProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "当前值；不给表示进度未知"
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "100",
+   "desc": "最大值"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名称"
+  },
+  {
+   "name": "color",
+   "type": "Hue",
+   "required": false,
+   "default": "'main'",
+   "desc": "颜色"
+  },
+  {
+   "name": "text",
+   "type": "ReactNode",
+   "required": false,
+   "default": "百分比",
+   "desc": "右侧文字"
+  },
+  {
+   "name": "showLabel",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "在上方显示名称和数值"
+  },
+  {
+   "name": "height",
+   "type": "number",
+   "required": false,
+   "default": "20；原版那几条按各自的样子，24 到 64",
+   "desc": "高度像素"
+  },
+  {
+   "name": "look",
+   "type": "'plain' | BarLook",
+   "required": false,
+   "default": "'plain'\n\n原版会动的几条：页游有雪地 snow（黄拉姆推着走，身后冒小芽）、珠串 beads、能量格 cells、石框 stone；\n勇士有锻造 forge（锤子跟着敲）、配药 brew（十字跟着走）。这一版没有的还是普通的",
+   "desc": "外观"
+  }
+ ],
+ "ResultProps": [
+  {
+   "name": "mood",
+   "type": "Mood",
+   "required": false,
+   "default": "'success'",
+   "desc": "结果"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "desc",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "补充信息"
+  },
+  {
+   "name": "illus",
+   "type": "IllusName",
+   "required": false,
+   "default": "",
+   "desc": "换一张插画"
+  },
+  {
+   "name": "clip",
+   "type": "ClipName",
+   "required": false,
+   "default": "",
+   "desc": "换成一段会动的，比如欢呼的学士摩尔 doctor-cheer；这一版没有时还是用插画"
+  }
+ ],
+ "RingProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "当前值"
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "100",
+   "desc": "最大值"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名称"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "88",
+   "desc": "像素尺寸"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "百分比",
+   "desc": "中间的内容"
+  }
+ ],
+ "SpinProps": [
+  {
+   "name": "loading",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是否加载中"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'加载中'",
+   "desc": "文字"
+  }
+ ],
+ "ToastApi": [
+  {
+   "name": "close",
+   "type": "(id?: string) => void",
+   "required": true,
+   "default": "",
+   "desc": "关掉某一条；不给编号就全部关掉"
+  }
+ ],
+ "ToastOptions": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题；有标题就显示成右上角的通知卡片，否则是顶部居中的一句话"
+  },
+  {
+   "name": "body",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "正文"
+  },
+  {
+   "name": "mood",
+   "type": "Mood",
+   "required": false,
+   "default": "'info'",
+   "desc": "语气"
+  },
+  {
+   "name": "duration",
+   "type": "number",
+   "required": false,
+   "default": "3000，通知 5000",
+   "desc": "停留毫秒，0 表示不自动消失"
+  },
+  {
+   "name": "action",
+   "type": "{ label: string; onClick: () => void }",
+   "required": false,
+   "default": "",
+   "desc": "附带的操作"
+  }
+ ],
+ "TourProps": [
+  {
+   "name": "steps",
+   "type": "readonly TourStep[]",
+   "required": true,
+   "default": "",
+   "desc": "步骤"
+  },
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是否进行中"
+  },
+  {
+   "name": "onClose",
+   "type": "(finished: boolean) => void",
+   "required": true,
+   "default": "",
+   "desc": "结束时触发，finished 表示走完了全部步骤"
+  },
+  {
+   "name": "guide",
+   "type": "NpcName",
+   "required": false,
+   "default": "'molele'，手游为 'aimi'",
+   "desc": "引导角色"
+  }
+ ],
+ "TourStep": [
+  {
+   "name": "target",
+   "type": "RefObject<HTMLElement | null>",
+   "required": false,
+   "default": "",
+   "desc": "圈住哪个元素；不给就居中显示"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "body",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "正文"
+  },
+  {
+   "name": "mood",
+   "type": "NpcMood",
+   "required": false,
+   "default": "",
+   "desc": "引导角色的表情"
+  }
+ ],
+ "ManorKitProps": [
+  {
+   "name": "edition",
+   "type": "Edition",
+   "required": false,
+   "default": "'boxy'",
+   "desc": "用哪一版外观"
+  },
+  {
+   "name": "ground",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "铺上这一版的页面底色"
+  },
+  {
+   "name": "motion",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "播放原版动画；关掉后全部停在静止画面。系统开了「减弱动态效果」时自动关"
+  }
+ ],
+ "ButtonProps": [
+  {
+   "name": "tone",
+   "type": "Tone",
+   "required": false,
+   "default": "'primary'",
+   "desc": "色调"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度：34 / 44 / 54 像素"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "文字前的图标"
+  },
+  {
+   "name": "loading",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "处理中：显示转圈，拦住重复点击"
+  },
+  {
+   "name": "block",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "撑满一行"
+  },
+  {
+   "name": "href",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给了地址就渲染成链接"
+  },
+  {
+   "name": "target",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "链接打开方式"
+  },
+  {
+   "name": "type",
+   "type": "'button' | 'submit' | 'reset'",
+   "required": false,
+   "default": "'button'",
+   "desc": "原生按钮类型"
+  }
+ ],
+ "IconButtonProps": [
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "按钮的名字，读屏软件会念"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": true,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "尺寸：34 / 44 / 54 像素"
+  }
+ ],
+ "CloseButtonProps": [
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'关闭'",
+   "desc": "名字"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "34",
+   "desc": "像素尺寸"
+  },
+  {
+   "name": "big",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "用窗口右上角那种大号关闭键"
+  }
+ ],
+ "ArtButtonProps": [
+  {
+   "name": "kind",
+   "type": "Lettering",
+   "required": true,
+   "default": "",
+   "desc": "哪几个字"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "尺寸"
+  }
+ ],
+ "TitleProps": [
+  {
+   "name": "level",
+   "type": "1 | 2 | 3 | 4 | 5 | 6",
+   "required": false,
+   "default": "2",
+   "desc": "标题级别，决定标签 h1–h6"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "尺寸"
+  },
+  {
+   "name": "plain",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "不要底板，只留字"
+  }
+ ],
+ "DividerProps": [
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "中间的文字"
+  }
+ ],
+ "SpaceProps": [
+  {
+   "name": "vertical",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "竖着排"
+  },
+  {
+   "name": "gap",
+   "type": "number",
+   "required": false,
+   "default": "12",
+   "desc": "间距像素"
+  },
+  {
+   "name": "align",
+   "type": "'start' | 'center' | 'end' | 'stretch' | 'baseline'",
+   "required": false,
+   "default": "'center'",
+   "desc": "交叉轴对齐"
+  },
+  {
+   "name": "justify",
+   "type": "'start' | 'center' | 'end' | 'between'",
+   "required": false,
+   "default": "'start'",
+   "desc": "主轴分布"
+  },
+  {
+   "name": "wrap",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "放不下时换行"
+  }
+ ],
+ "FieldProps": [
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "名称"
+  },
+  {
+   "name": "hint",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "填写要求，比如格式或字数"
+  },
+  {
+   "name": "error",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "报错文字；有值时控件变红"
+  },
+  {
+   "name": "required",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "必填"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用里面的控件"
+  },
+  {
+   "name": "inline",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "名称放在左边"
+  }
+ ],
+ "InputProps": [
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "内容（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始内容"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: string, e?: ChangeEvent<HTMLInputElement>) => void",
+   "required": false,
+   "default": "",
+   "desc": "内容变化时触发"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度：34 / 44 / 54 像素"
+  },
+  {
+   "name": "prefix",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "前面的图标或文字"
+  },
+  {
+   "name": "suffix",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "后面的图标或文字"
+  },
+  {
+   "name": "clearable",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "有内容时显示清空键"
+  },
+  {
+   "name": "showCount",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "显示字数，配合 maxLength 使用"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  }
+ ],
+ "SearchProps": [
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "内容（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始内容"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: string, e?: ChangeEvent<HTMLInputElement>) => void",
+   "required": false,
+   "default": "",
+   "desc": "内容变化时触发"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度：34 / 44 / 54 像素"
+  },
+  {
+   "name": "suffix",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "后面的图标或文字"
+  },
+  {
+   "name": "showCount",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "显示字数，配合 maxLength 使用"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  },
+  {
+   "name": "onSearch",
+   "type": "(value: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "按回车时触发"
+  }
+ ],
+ "TextareaProps": [
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "内容（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始内容"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: string, e?: ChangeEvent<HTMLTextAreaElement>) => void",
+   "required": false,
+   "default": "",
+   "desc": "内容变化时触发"
+  },
+  {
+   "name": "autoGrow",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "随内容自动长高"
+  },
+  {
+   "name": "showCount",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "显示字数"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  }
+ ],
+ "NumberInputProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数值（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "初始数值"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "数值变化时触发"
+  },
+  {
+   "name": "min",
+   "type": "number",
+   "required": false,
+   "default": "-Infinity",
+   "desc": "最小值"
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "Infinity",
+   "desc": "最大值"
+  },
+  {
+   "name": "step",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "每次加减多少"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  }
+ ],
+ "Option": [
+  {
+   "name": "value",
+   "type": "T",
+   "required": true,
+   "default": "",
+   "desc": "值"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "显示文字"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  }
+ ],
+ "SelectProps": [
+  {
+   "name": "options",
+   "type": "readonly (T | Option<T>)[]",
+   "required": true,
+   "default": "",
+   "desc": "选项，纯文字可以直接写字符串"
+  },
+  {
+   "name": "value",
+   "type": "T",
+   "required": false,
+   "default": "",
+   "desc": "选中的值（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "T",
+   "required": false,
+   "default": "",
+   "desc": "初始值"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: T) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "placeholder",
+   "type": "string",
+   "required": false,
+   "default": "'请选择'",
+   "desc": "没选时显示的文字"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "表单字段名"
+  },
+  {
+   "name": "id",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "控件编号"
+  },
+  {
+   "name": "aria-label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "没有外层表单项时，给读屏软件的名字"
+  }
+ ],
+ "CheckboxProps": [
+  {
+   "name": "checked",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "是否勾选（受控）"
+  },
+  {
+   "name": "defaultChecked",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "初始是否勾选"
+  },
+  {
+   "name": "onChange",
+   "type": "(checked: boolean) => void",
+   "required": false,
+   "default": "",
+   "desc": "勾选变化时触发"
+  },
+  {
+   "name": "partial",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "部分选中（用在全选上）"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "文字"
+  }
+ ],
+ "CheckboxGroupProps": [
+  {
+   "name": "options",
+   "type": "readonly (T | Option<T>)[]",
+   "required": true,
+   "default": "",
+   "desc": "选项"
+  },
+  {
+   "name": "value",
+   "type": "readonly T[]",
+   "required": false,
+   "default": "",
+   "desc": "已选的值（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "readonly T[]",
+   "required": false,
+   "default": "[]",
+   "desc": "初始已选"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: T[]) => void",
+   "required": false,
+   "default": "",
+   "desc": "变化时触发"
+  },
+  {
+   "name": "selectAll",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "最前面加一个「全选」"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "表单字段名"
+  }
+ ],
+ "RadioGroupProps": [
+  {
+   "name": "options",
+   "type": "readonly (T | Option<T>)[]",
+   "required": true,
+   "default": "",
+   "desc": "选项"
+  },
+  {
+   "name": "value",
+   "type": "T",
+   "required": false,
+   "default": "",
+   "desc": "选中的值（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "T",
+   "required": false,
+   "default": "",
+   "desc": "初始值"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: T) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "表单字段名"
+  }
+ ],
+ "SwitchProps": [
+  {
+   "name": "checked",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "是否打开（受控）"
+  },
+  {
+   "name": "defaultChecked",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "初始是否打开"
+  },
+  {
+   "name": "onChange",
+   "type": "(checked: boolean) => void",
+   "required": false,
+   "default": "",
+   "desc": "变化时触发"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "文字"
+  }
+ ],
+ "SliderProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数值（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "初始数值"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "拖动时触发"
+  },
+  {
+   "name": "min",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "最小值"
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "100",
+   "desc": "最大值"
+  },
+  {
+   "name": "step",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "步长"
+  },
+  {
+   "name": "format",
+   "type": "(value: number) => string",
+   "required": false,
+   "default": "数值本身",
+   "desc": "拖动时滑块上方显示的文字"
+  },
+  {
+   "name": "marks",
+   "type": "readonly string[]",
+   "required": false,
+   "default": "",
+   "desc": "刻度文字，平均分布"
+  }
+ ],
+ "RateProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "分数（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "初始分数"
+  },
+  {
+   "name": "onChange",
+   "type": "(value: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "打分时触发"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "5",
+   "desc": "总数"
+  },
+  {
+   "name": "shape",
+   "type": "'star' | 'heart'",
+   "required": false,
+   "default": "'star'",
+   "desc": "图案：星星或爱心"
+  },
+  {
+   "name": "half",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "允许半颗"
+  },
+  {
+   "name": "readOnly",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "只读，可以显示任意小数"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "32",
+   "desc": "每颗的像素尺寸"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "表单字段名"
+  }
+ ],
+ "CalendarProps": [
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "选中的日期，写成 2026-12-27 这样（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始日期"
+  },
+  {
+   "name": "onChange",
+   "type": "(date: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "min",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "最早可选"
+  },
+  {
+   "name": "max",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "最晚可选"
+  },
+  {
+   "name": "mark",
+   "type": "(date: string) => ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "某天下方的小标记，返回图标或文字"
+  }
+ ],
+ "DatePickerProps": [
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "选中的日期，写成 2026-12-27 这样（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始日期"
+  },
+  {
+   "name": "onChange",
+   "type": "(date: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "min",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "最早可选"
+  },
+  {
+   "name": "max",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "最晚可选"
+  },
+  {
+   "name": "mark",
+   "type": "(date: string) => ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "某天下方的小标记，返回图标或文字"
+  },
+  {
+   "name": "placeholder",
+   "type": "string",
+   "required": false,
+   "default": "'选择日期'",
+   "desc": "没选时显示的文字"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "高度"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  },
+  {
+   "name": "invalid",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "报错外观"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "表单字段名"
+  }
+ ],
+ "UploadFile": [
+  {
+   "name": "id",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "文件名"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "字节数"
+  },
+  {
+   "name": "file",
+   "type": "File",
+   "required": false,
+   "default": "",
+   "desc": "原始文件"
+  },
+  {
+   "name": "url",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "图片地址，用来显示缩略图"
+  },
+  {
+   "name": "status",
+   "type": "'ready' | 'doing' | 'done' | 'error'",
+   "required": true,
+   "default": "",
+   "desc": "状态"
+  },
+  {
+   "name": "progress",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "上传进度 0–100"
+  },
+  {
+   "name": "error",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "失败原因"
+  }
+ ],
+ "UploadProps": [
+  {
+   "name": "value",
+   "type": "readonly UploadFile[]",
+   "required": false,
+   "default": "",
+   "desc": "文件列表（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "readonly UploadFile[]",
+   "required": false,
+   "default": "[]",
+   "desc": "初始文件列表"
+  },
+  {
+   "name": "onChange",
+   "type": "(files: UploadFile[]) => void",
+   "required": false,
+   "default": "",
+   "desc": "列表变化时触发"
+  },
+  {
+   "name": "upload",
+   "type": "(file: File, onProgress: (percent: number) => void) => Promise<string | void>",
+   "required": false,
+   "default": "",
+   "desc": "真正的上传动作：返回地址，过程中回报进度；不给就只选不传"
+  },
+  {
+   "name": "accept",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "接受的类型，写法同原生 accept"
+  },
+  {
+   "name": "multiple",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "可以多选"
+  },
+  {
+   "name": "maxCount",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "最多几个"
+  },
+  {
+   "name": "maxSize",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "单个文件最大字节数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'上传文件'",
+   "desc": "按钮文字"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  }
+ ],
+ "CardProps": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "extra",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题右侧的操作"
+  },
+  {
+   "name": "footer",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "底部操作区"
+  },
+  {
+   "name": "variant",
+   "type": "'plain' | 'gold' | 'flat'",
+   "required": false,
+   "default": "'plain'",
+   "desc": "边框款式：普通、金框、只有底色"
+  }
+ ],
+ "CollapseItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "内容"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  }
+ ],
+ "CollapseProps": [
+  {
+   "name": "items",
+   "type": "readonly CollapseItem[]",
+   "required": true,
+   "default": "",
+   "desc": "面板"
+  },
+  {
+   "name": "value",
+   "type": "readonly string[]",
+   "required": false,
+   "default": "",
+   "desc": "展开的面板（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "readonly string[]",
+   "required": false,
+   "default": "[]",
+   "desc": "初始展开的面板"
+  },
+  {
+   "name": "onChange",
+   "type": "(keys: string[]) => void",
+   "required": false,
+   "default": "",
+   "desc": "展开收起时触发"
+  },
+  {
+   "name": "accordion",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "同时只展开一个"
+  }
+ ],
+ "AvatarProps": [
+  {
+   "name": "src",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "图片地址；不给就用插画"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "名字，读屏软件会念"
+  },
+  {
+   "name": "npc",
+   "type": "NpcName",
+   "required": false,
+   "default": "",
+   "desc": "用哪个角色的头像"
+  },
+  {
+   "name": "illus",
+   "type": "IllusName",
+   "required": false,
+   "default": "'face'",
+   "desc": "都没给时用哪张插画"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "56",
+   "desc": "像素尺寸"
+  },
+  {
+   "name": "status",
+   "type": "'online' | 'busy' | 'offline'",
+   "required": false,
+   "default": "",
+   "desc": "在线状态"
+  },
+  {
+   "name": "frame",
+   "type": "'plain' | 'lamu' | 'vine'",
+   "required": false,
+   "default": "'plain'",
+   "desc": "边框款式：普通、拉姆、藤蔓（手游）"
+  }
+ ],
+ "AvatarGroupProps": [
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "5",
+   "desc": "最多显示几个，多出的收成数字"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "44",
+   "desc": "像素尺寸"
+  }
+ ],
+ "BadgeProps": [
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数字；为 0 时隐藏"
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "required": false,
+   "default": "99",
+   "desc": "超过多少显示成加号"
+  },
+  {
+   "name": "dot",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "只显示红点"
+  },
+  {
+   "name": "isNew",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "显示「新」标"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "读屏软件念的完整说法，比如「3 封未读」"
+  }
+ ],
+ "TagProps": [
+  {
+   "name": "color",
+   "type": "Hue",
+   "required": false,
+   "default": "'main'",
+   "desc": "颜色"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "onClose",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点关闭时触发；给了才显示关闭键"
+  }
+ ],
+ "ListItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "media",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "前面的图标、头像或图片"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "desc",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "第二行"
+  },
+  {
+   "name": "extra",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "右侧内容"
+  },
+  {
+   "name": "onClick",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点击时触发；给了整行可点"
+  }
+ ],
+ "ListProps": [
+  {
+   "name": "items",
+   "type": "readonly ListItem[]",
+   "required": true,
+   "default": "",
+   "desc": "数据"
+  },
+  {
+   "name": "empty",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "没有数据时显示的内容"
+  }
+ ],
+ "Column": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "字段名，也是列的唯一标识"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "表头"
+  },
+  {
+   "name": "render",
+   "type": "(row: T) => ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "自定义单元格"
+  },
+  {
+   "name": "align",
+   "type": "'start' | 'center' | 'end'",
+   "required": false,
+   "default": "'start'",
+   "desc": "对齐"
+  },
+  {
+   "name": "width",
+   "type": "number | string",
+   "required": false,
+   "default": "",
+   "desc": "列宽"
+  },
+  {
+   "name": "sort",
+   "type": "boolean | ((a: T, b: T) => number)",
+   "required": false,
+   "default": "",
+   "desc": "可排序：true 按字段值，或给比较函数"
+  }
+ ],
+ "TableProps": [
+  {
+   "name": "columns",
+   "type": "readonly Column<T>[]",
+   "required": true,
+   "default": "",
+   "desc": "列"
+  },
+  {
+   "name": "data",
+   "type": "readonly T[]",
+   "required": true,
+   "default": "",
+   "desc": "数据"
+  },
+  {
+   "name": "rowKey",
+   "type": "(row: T) => string",
+   "required": true,
+   "default": "",
+   "desc": "每行的唯一标识"
+  },
+  {
+   "name": "caption",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "表格名称，读屏软件会念"
+  },
+  {
+   "name": "defaultSort",
+   "type": "{ key: string; desc?: boolean }",
+   "required": false,
+   "default": "",
+   "desc": "初始排序"
+  },
+  {
+   "name": "selected",
+   "type": "readonly string[]",
+   "required": false,
+   "default": "",
+   "desc": "已勾选的行；给了才显示勾选列"
+  },
+  {
+   "name": "onSelect",
+   "type": "(keys: string[]) => void",
+   "required": false,
+   "default": "",
+   "desc": "勾选变化时触发"
+  },
+  {
+   "name": "empty",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "没有数据时显示的内容"
+  }
+ ],
+ "TimelineItem": [
+  {
+   "name": "time",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "时间"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "desc",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "详情"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "用图标代替圆点"
+  },
+  {
+   "name": "state",
+   "type": "'done' | 'now' | 'todo'",
+   "required": false,
+   "default": "'done'",
+   "desc": "状态：完成、进行中、未开始"
+  }
+ ],
+ "TimelineProps": [
+  {
+   "name": "items",
+   "type": "readonly TimelineItem[]",
+   "required": true,
+   "default": "",
+   "desc": "事件，从早到晚"
+  }
+ ],
+ "CarouselProps": [
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名称，读屏软件会念"
+  },
+  {
+   "name": "interval",
+   "type": "number",
+   "required": false,
+   "default": "5000",
+   "desc": "自动切换的间隔毫秒，0 表示不自动"
+  },
+  {
+   "name": "onSlide",
+   "type": "(i: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "切换时触发"
+  }
+ ],
+ "EmptyProps": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "一句话说明现状"
+  },
+  {
+   "name": "illus",
+   "type": "IllusName",
+   "required": false,
+   "default": "",
+   "desc": "换一张插画"
+  },
+  {
+   "name": "clip",
+   "type": "ClipName",
+   "required": false,
+   "default": "",
+   "desc": "换成一段会动的，比如玩毛线的黑猫 cat-yarn；这一版没有时还是用图"
+  },
+  {
+   "name": "size",
+   "type": "Size",
+   "required": false,
+   "default": "'md'",
+   "desc": "尺寸"
+  }
+ ],
+ "StatisticProps": [
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "名称"
+  },
+  {
+   "name": "value",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "数值"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "前面的图标"
+  },
+  {
+   "name": "unit",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "单位"
+  },
+  {
+   "name": "trend",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "相比上期的变化，正数为涨"
+  },
+  {
+   "name": "digits",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "小数位"
+  }
+ ],
+ "PictureProps": [
+  {
+   "name": "alt",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "图片说明"
+  },
+  {
+   "name": "ratio",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "宽高比，比如 '16 / 9'"
+  }
+ ],
+ "StickerProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "96",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "播放原版动画；这张图没有动画时照常显示"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "StickerName",
+   "required": true,
+   "default": "",
+   "desc": "贴纸名"
+  },
+  {
+   "name": "tilt",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "歪着贴，单位是度"
+  }
+ ],
+ "PostcardProps": [
+  {
+   "name": "name",
+   "type": "PostcardName",
+   "required": true,
+   "default": "",
+   "desc": "哪一张。页游是官方明信片，手游是剧情照片和明信片"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "320",
+   "desc": "画面宽度"
+  },
+  {
+   "name": "to",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "写给谁"
+  },
+  {
+   "name": "from",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "署名"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "留言"
+  }
+ ],
+ "CoverProps": [
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "220",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "播放原版动画；这张图没有动画时照常显示"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "叠在图上的内容"
+  },
+  {
+   "name": "name",
+   "type": "CoverName",
+   "required": true,
+   "default": "",
+   "desc": "哪一本。页游是书和手册，手游是剧情章节、职业卡和魔法书"
+  }
+ ],
+ "SkeletonProps": [
+  {
+   "name": "loading",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "正在加载；为 false 时显示子元素"
+  },
+  {
+   "name": "lines",
+   "type": "number",
+   "required": false,
+   "default": "3",
+   "desc": "文字行数"
+  },
+  {
+   "name": "avatar",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "带头像位"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'内容加载中'",
+   "desc": "读屏软件念的文字"
+  }
+ ],
+ "TooltipProps": [
+  {
+   "name": "text",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "提示文字"
+  },
+  {
+   "name": "children",
+   "type": "ReactElement<Record<string, unknown>>",
+   "required": true,
+   "default": "",
+   "desc": "被提示的元素，要能聚焦"
+  },
+  {
+   "name": "side",
+   "type": "Side",
+   "required": false,
+   "default": "'top'",
+   "desc": "方向"
+  },
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "一直显示"
+  }
+ ],
+ "PopoverProps": [
+  {
+   "name": "content",
+   "type": "ReactNode | ((close: () => void) => ReactNode)",
+   "required": true,
+   "default": "",
+   "desc": "弹出的内容；函数形式可以拿到关闭方法"
+  },
+  {
+   "name": "children",
+   "type": "ReactElement<Record<string, unknown>>",
+   "required": true,
+   "default": "",
+   "desc": "触发元素"
+  },
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "side",
+   "type": "Side",
+   "required": false,
+   "default": "'bottom'",
+   "desc": "方向"
+  },
+  {
+   "name": "align",
+   "type": "'start' | 'center' | 'end'",
+   "required": false,
+   "default": "'center'",
+   "desc": "对齐"
+  },
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "是否打开（受控）"
+  },
+  {
+   "name": "onOpenChange",
+   "type": "(open: boolean) => void",
+   "required": false,
+   "default": "",
+   "desc": "打开关闭时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'更多内容'",
+   "desc": "弹层的名字，读屏软件会念"
+  }
+ ],
+ "ScrollAreaProps": [
+  {
+   "name": "height",
+   "type": "number | string",
+   "required": false,
+   "default": "220",
+   "desc": "高度"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名称，读屏软件会念"
+  }
+ ],
+ "ItemSlotProps": [
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "物品名；空格子不用给"
+  },
+  {
+   "name": "image",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "物品图片地址"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "没有图片时用图标"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数量"
+  },
+  {
+   "name": "quality",
+   "type": "Quality",
+   "required": false,
+   "default": "0",
+   "desc": "品质 0–4"
+  },
+  {
+   "name": "selected",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "选中"
+  },
+  {
+   "name": "locked",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "未解锁"
+  },
+  {
+   "name": "isNew",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "新获得"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "72",
+   "desc": "像素尺寸"
+  }
+ ],
+ "BackpackItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "物品名"
+  },
+  {
+   "name": "image",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "图片地址"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数量"
+  },
+  {
+   "name": "quality",
+   "type": "Quality",
+   "required": false,
+   "default": "",
+   "desc": "品质 0–4"
+  },
+  {
+   "name": "isNew",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "新获得"
+  }
+ ],
+ "BackpackProps": [
+  {
+   "name": "items",
+   "type": "readonly BackpackItem[]",
+   "required": true,
+   "default": "",
+   "desc": "物品"
+  },
+  {
+   "name": "value",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "选中的物品（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "初始选中"
+  },
+  {
+   "name": "onChange",
+   "type": "(key: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "required": false,
+   "default": "5",
+   "desc": "每行几格"
+  },
+  {
+   "name": "rows",
+   "type": "number",
+   "required": false,
+   "default": "3",
+   "desc": "每页几行"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "72",
+   "desc": "格子像素尺寸"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'背包'",
+   "desc": "名称，读屏软件会念"
+  }
+ ],
+ "CoinProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "数额"
+  },
+  {
+   "name": "kind",
+   "type": "'bean' | 'gold' | 'copper' | 'silver'",
+   "required": false,
+   "default": "'bean'",
+   "desc": "种类：摩尔豆、金豆、铜钱（页游）、银豆（手游）"
+  },
+  {
+   "name": "onAdd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点加号时触发；给了才显示加号"
+  }
+ ],
+ "LevelProps": [
+  {
+   "name": "level",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "等级：页游 1–7，手游 1–4，勇士 1–10，超出按最高级显示"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "称号"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "48",
+   "desc": "像素尺寸"
+  }
+ ],
+ "MedalProps": [
+  {
+   "name": "kind",
+   "type": "MedalKind",
+   "required": true,
+   "default": "",
+   "desc": "种类"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "官方名称",
+   "desc": "名称"
+  },
+  {
+   "name": "owned",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "已获得；没获得时变灰"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "84",
+   "desc": "像素尺寸"
+  }
+ ],
+ "GradeProps": [
+  {
+   "name": "value",
+   "type": "'S' | 'A' | 'B' | 'C'",
+   "required": true,
+   "default": "",
+   "desc": "评级"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "64",
+   "desc": "像素尺寸"
+  }
+ ],
+ "NameCardProps": [
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名字"
+  },
+  {
+   "name": "theme",
+   "type": "NameCardTheme",
+   "required": false,
+   "default": "每版的第一款",
+   "desc": "主题。页游是个人资料里的背景，手游是「摩尔身份证」的配色"
+  },
+  {
+   "name": "npc",
+   "type": "NpcName",
+   "required": false,
+   "default": "",
+   "desc": "头像用哪个角色"
+  },
+  {
+   "name": "src",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "头像图片地址"
+  },
+  {
+   "name": "lines",
+   "type": "readonly ReactNode[]",
+   "required": false,
+   "default": "",
+   "desc": "名字下面的几行资料"
+  },
+  {
+   "name": "heading",
+   "type": "string",
+   "required": false,
+   "default": "'摩尔身份证'",
+   "desc": "抬头，手游版印在顶上"
+  }
+ ],
+ "SignalProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "强度 0–100"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "44",
+   "desc": "像素宽"
+  }
+ ],
+ "BubbleProps": [
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "说的话"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "名字"
+  },
+  {
+   "name": "side",
+   "type": "'left' | 'right'",
+   "required": false,
+   "default": "'left'",
+   "desc": "在哪一侧：别人在左，自己在右"
+  },
+  {
+   "name": "avatar",
+   "type": "AvatarProps",
+   "required": false,
+   "default": "",
+   "desc": "头像设置"
+  },
+  {
+   "name": "time",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "时间"
+  },
+  {
+   "name": "skin",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "气泡皮肤。页游有 think、shout；手游有 mole pig clover coral fox cowboy penguin steel gold magic think"
+  }
+ ],
+ "Choice": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识，选择时交给 onChoose"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "选项上的字"
+  },
+  {
+   "name": "kind",
+   "type": "'talk' | 'task' | 'done' | 'plot' | 'shop' | 'gift' | 'play' | 'fight'",
+   "required": false,
+   "default": "'talk'",
+   "desc": "点了会怎样，决定图标和底色：闲聊、接任务、交任务、剧情、商店、礼物、玩、战斗"
+  }
+ ],
+ "DialogueProps": [
+  {
+   "name": "npc",
+   "type": "NpcName",
+   "required": true,
+   "default": "",
+   "desc": "说话的角色"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": false,
+   "default": "角色的名字",
+   "desc": "名牌上的名字"
+  },
+  {
+   "name": "lines",
+   "type": "readonly Line[]",
+   "required": true,
+   "default": "",
+   "desc": "台词，一句一段，可以给每句配表情"
+  },
+  {
+   "name": "options",
+   "type": "readonly Choice[]",
+   "required": false,
+   "default": "",
+   "desc": "说完后给出的选择"
+  },
+  {
+   "name": "onChoose",
+   "type": "(key: string) => void",
+   "required": false,
+   "default": "",
+   "desc": "选择时触发"
+  },
+  {
+   "name": "onEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "全部说完时触发"
+  },
+  {
+   "name": "onClose",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "给了就有关闭键"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "required": false,
+   "default": "手游 50，页游和勇士 0",
+   "desc": "每个字的毫秒数，0 是整句直接出来"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "每版原来的比例",
+   "desc": "立绘像素尺寸，窄的地方会自己缩小"
+  }
+ ],
+ "EmotePickerProps": [
+  {
+   "name": "onPick",
+   "type": "(name: EmoteName) => void",
+   "required": true,
+   "default": "",
+   "desc": "选中时触发"
+  },
+  {
+   "name": "children",
+   "type": "ReactElement<Record<string, unknown>>",
+   "required": false,
+   "default": "笑脸按钮",
+   "desc": "触发元素"
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "required": false,
+   "default": "6",
+   "desc": "每行几个"
+  }
+ ],
+ "StampProps": [
+  {
+   "name": "kind",
+   "type": "'done' | 'sold' | 'claimed' | 'owned' | 'learned' | 'low-level' | 'wrong-job' | 'cannot'",
+   "required": false,
+   "default": "'done'",
+   "desc": "哪种：已完成、已售罄、已领取、已拥有；勇士另有已习得、等级不足、职业不符、无法习得四种斜签。这一版没有原件的盖文字章"
+  },
+  {
+   "name": "show",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "盖上没有"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "110",
+   "desc": "像素尺寸"
+  }
+ ],
+ "BoardProps": [
+  {
+   "name": "kind",
+   "type": "BoardKind",
+   "required": false,
+   "default": "'wood'",
+   "desc": "材质。四版都有木 wood、黑板 black、便笺 paper、羊皮卷 scroll、金框 gold；页游和手游有云朵 cloud；留言板 note；手游有订单 order；勇士另有石碑 stone、带花的石碑 tablet、绿檐石框 kingdom、路牌 signpost、红边旗 flag、盾形旗 shield、公告栏 news。这一版没有的换成便笺"
+  }
+ ],
+ "RankItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "唯一标识"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名字"
+  },
+  {
+   "name": "score",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "分数"
+  },
+  {
+   "name": "avatar",
+   "type": "AvatarProps",
+   "required": false,
+   "default": "",
+   "desc": "头像设置"
+  },
+  {
+   "name": "me",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "是不是自己"
+  }
+ ],
+ "RankListProps": [
+  {
+   "name": "items",
+   "type": "readonly RankItem[]",
+   "required": true,
+   "default": "",
+   "desc": "数据，按名次排好"
+  },
+  {
+   "name": "start",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "从第几名开始"
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "榜名；勇士版给了就画出整块榜单的板子"
+  }
+ ],
+ "SignDay": [
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "奖励名"
+  },
+  {
+   "name": "image",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "奖励图片地址"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "奖励图标"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "数量"
+  }
+ ],
+ "SignInProps": [
+  {
+   "name": "days",
+   "type": "readonly SignDay[]",
+   "required": true,
+   "default": "",
+   "desc": "每天的奖励"
+  },
+  {
+   "name": "signed",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "已经签了几天"
+  },
+  {
+   "name": "ready",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "今天能不能签"
+  },
+  {
+   "name": "onSign",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "签到时触发"
+  }
+ ],
+ "CountdownProps": [
+  {
+   "name": "to",
+   "type": "number | Date",
+   "required": true,
+   "default": "",
+   "desc": "结束时间：时间戳毫秒，或日期"
+  },
+  {
+   "name": "onEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "归零时触发"
+  },
+  {
+   "name": "days",
+   "type": "boolean",
+   "required": false,
+   "default": "超过一天时显示",
+   "desc": "显示天数"
+  }
+ ],
+ "Prize": [
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "奖品名"
+  },
+  {
+   "name": "image",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "图片地址"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "图标"
+  }
+ ],
+ "WheelProps": [
+  {
+   "name": "prizes",
+   "type": "readonly Prize[]",
+   "required": true,
+   "default": "",
+   "desc": "奖品。页游和勇士的转盘 10 格，手游 8 格，不够会循环填满"
+  },
+  {
+   "name": "onSpin",
+   "type": "() => number | Promise<number>",
+   "required": true,
+   "default": "",
+   "desc": "决定抽中第几个；可以是异步请求"
+  },
+  {
+   "name": "onStop",
+   "type": "(i: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "转盘停下时触发"
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "招牌上的字，给了就连底座一起画；只有页游的转盘有底座"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "320",
+   "desc": "盘面的像素尺寸"
+  },
+  {
+   "name": "disabled",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "禁用"
+  }
+ ],
+ "BookProps": [
+  {
+   "name": "name",
+   "type": "CoverName",
+   "required": false,
+   "default": "'archer'",
+   "desc": "哪一本"
+  },
+  {
+   "name": "pages",
+   "type": "readonly ReactNode[]",
+   "required": true,
+   "default": "",
+   "desc": "书页内容，从左页开始一页一页给，两页一摊"
+  },
+  {
+   "name": "at",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "翻到第几摊，从 0 数；-1 是合上（受控）"
+  },
+  {
+   "name": "defaultAt",
+   "type": "number",
+   "required": false,
+   "default": "-1",
+   "desc": "一开始翻到第几摊"
+  },
+  {
+   "name": "onTurn",
+   "type": "(at: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "翻页、翻开、合上时触发"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "640",
+   "desc": "摊开时的像素宽"
+  }
+ ],
+ "DigitsProps": [
+  {
+   "name": "value",
+   "type": "number | string",
+   "required": true,
+   "default": "",
+   "desc": "要显示的数"
+  },
+  {
+   "name": "font",
+   "type": "DigitFont",
+   "required": false,
+   "default": "'digit'",
+   "desc": "字形，各版有哪些见 digitFonts(edition)；这一版没有时用 digit"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "40",
+   "desc": "字高像素"
+  },
+  {
+   "name": "pad",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "至少几位，不够在前面补零"
+  },
+  {
+   "name": "sign",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "正数前面写加号"
+  }
+ ],
+ "ReadyGoProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "开始倒数；放在相对定位的容器里会盖满它"
+  },
+  {
+   "name": "onDone",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "倒数完触发"
+  },
+  {
+   "name": "look",
+   "type": "'classic' | 'cheer' | 'start' | 'count'",
+   "required": false,
+   "default": "'classic'",
+   "desc": "字样：READY GO 四版都有，欢呼和开始只有页游有，数三二一页游和勇士有（手游本来就是数数）"
+  },
+  {
+   "name": "beat",
+   "type": "number",
+   "required": false,
+   "default": "900",
+   "desc": "手游每一拍的毫秒数；页游和勇士按原版动画的长度播"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "96",
+   "desc": "字高像素"
+  }
+ ],
+ "BatteryProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "电量 0–100"
+  },
+  {
+   "name": "charging",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "正在充电"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "44",
+   "desc": "像素宽"
+  }
+ ],
+ "DiceProps": [
+  {
+   "name": "value",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "当前点数 1 到 6（受控）"
+  },
+  {
+   "name": "defaultValue",
+   "type": "number",
+   "required": false,
+   "default": "6",
+   "desc": "初始点数"
+  },
+  {
+   "name": "onRoll",
+   "type": "(n: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "掷完触发，给出点数"
+  },
+  {
+   "name": "pick",
+   "type": "() => number | Promise<number>",
+   "required": false,
+   "default": "随机",
+   "desc": "掷出几点；要由服务器定时给这个，返回 Promise 就等到有结果再转"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "96",
+   "desc": "像素尺寸"
+  }
+ ],
+ "BannerProps": [
+  {
+   "name": "name",
+   "type": "BannerName",
+   "required": true,
+   "default": "",
+   "desc": "哪一张。页游是官方海报，手游是活动横幅"
+  },
+  {
+   "name": "ratio",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "裁成多宽的比例，比如 2.6；不给就用原图比例"
+  },
+  {
+   "name": "focus",
+   "type": "string",
+   "required": false,
+   "default": "'center'",
+   "desc": "裁切时对齐哪里，写法同 background-position"
+  },
+  {
+   "name": "href",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "点击去哪里"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "图上的字",
+   "desc": "给读屏软件的名字"
+  }
+ ],
+ "PhotoFrameProps": [
+  {
+   "name": "name",
+   "type": "PhotoName",
+   "required": false,
+   "default": "每版的第一款",
+   "desc": "哪一款"
+  },
+  {
+   "name": "src",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "照片地址，铺满窗口"
+  },
+  {
+   "name": "alt",
+   "type": "string",
+   "required": false,
+   "default": "''",
+   "desc": "照片说的是什么"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "站在景里的角色，或者任意内容"
+  },
+  {
+   "name": "caption",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "说明文字。页游写在底座的铭牌上，手游写在下面"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "420",
+   "desc": "最大宽度"
+  }
+ ],
+ "FlipCardProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "翻开了没有（受控）"
+  },
+  {
+   "name": "defaultOpen",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "一开始就是翻开的"
+  },
+  {
+   "name": "onOpenChange",
+   "type": "(open: boolean) => void",
+   "required": false,
+   "default": "",
+   "desc": "翻面时触发"
+  },
+  {
+   "name": "back",
+   "type": "CardBack",
+   "required": false,
+   "default": "每版的第一种",
+   "desc": "牌背"
+  },
+  {
+   "name": "face",
+   "type": "CardFace",
+   "required": false,
+   "default": "",
+   "desc": "用官方牌面，只有手游有"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "牌面是什么，翻开后念给读屏软件"
+  },
+  {
+   "name": "once",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "翻开后不能再盖回去"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "132",
+   "desc": "牌宽像素"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "牌面内容"
+  }
+ ],
+ "TarotDraw": [
+  {
+   "name": "name",
+   "type": "TarotName",
+   "required": true,
+   "default": "",
+   "desc": "哪张牌"
+  },
+  {
+   "name": "reversed",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是不是逆位"
+  }
+ ],
+ "TarotMeaning": [
+  {
+   "name": "title",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "牌名，带正位逆位"
+  },
+  {
+   "name": "career",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "工作与学业"
+  },
+  {
+   "name": "social",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "人际"
+  },
+  {
+   "name": "money",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "金钱"
+  },
+  {
+   "name": "health",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "健康"
+  }
+ ],
+ "TarotCardProps": [
+  {
+   "name": "open",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "翻开了没有（受控）"
+  },
+  {
+   "name": "defaultOpen",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "一开始就是翻开的"
+  },
+  {
+   "name": "onOpenChange",
+   "type": "(open: boolean) => void",
+   "required": false,
+   "default": "",
+   "desc": "翻面时触发"
+  },
+  {
+   "name": "once",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "翻开后不能再盖回去"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "132",
+   "desc": "牌宽像素"
+  },
+  {
+   "name": "name",
+   "type": "TarotName",
+   "required": true,
+   "default": "",
+   "desc": "哪张牌"
+  },
+  {
+   "name": "reversed",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "逆位"
+  },
+  {
+   "name": "stand",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "放在光柱里"
+  },
+  {
+   "name": "caption",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "牌上方的说明牌，比如「过去」"
+  }
+ ],
+ "CrystalBallProps": [
+  {
+   "name": "rune",
+   "type": "1 | 2 | 3 | 4 | 5 | 6 | 7",
+   "required": false,
+   "default": "",
+   "desc": "亮出哪个符文 1–7；不给就只有球"
+  },
+  {
+   "name": "busy",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "正在占卜，符文轮流闪过"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "占卜结果，写在旁边的梦境气泡里"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "200",
+   "desc": "球的像素尺寸"
+  }
+ ],
+ "CollectCardProps": [
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名字"
+  },
+  {
+   "name": "children",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "画面，通常放一张角色、怪物或物品图"
+  },
+  {
+   "name": "quality",
+   "type": "Quality",
+   "required": false,
+   "default": "0",
+   "desc": "品质 0–4：白绿蓝紫橙"
+  },
+  {
+   "name": "stars",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "星级 0–6"
+  },
+  {
+   "name": "element",
+   "type": "ElementKind",
+   "required": false,
+   "default": "",
+   "desc": "属性，只有页游有属性珠"
+  },
+  {
+   "name": "cost",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "角上的数字，比如费用或等级"
+  },
+  {
+   "name": "equipped",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "已装备，挂一条缎带"
+  },
+  {
+   "name": "owned",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "得到了没有，没得到显示剪影"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "168",
+   "desc": "卡宽像素"
+  }
+ ],
+ "DescriptionItem": [
+  {
+   "name": "label",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "名称"
+  },
+  {
+   "name": "value",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "内容"
+  },
+  {
+   "name": "wide",
+   "type": "boolean",
+   "required": false,
+   "default": "",
+   "desc": "独占一行"
+  }
+ ],
+ "DescriptionsProps": [
+  {
+   "name": "title",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题"
+  },
+  {
+   "name": "icon",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "标题前面的小图，比如属性珠"
+  },
+  {
+   "name": "items",
+   "type": "readonly DescriptionItem[]",
+   "required": true,
+   "default": "",
+   "desc": "各项"
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "required": false,
+   "default": "2",
+   "desc": "每行几项"
+  }
+ ],
+ "FallingProps": [
+  {
+   "name": "kind",
+   "type": "FallKind",
+   "required": true,
+   "default": "",
+   "desc": "飘什么。页游有 note star moon；手游有 petal star heart lantern bubble feather clover puzzle block"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": false,
+   "default": "18",
+   "desc": "同时有多少片"
+  },
+  {
+   "name": "seconds",
+   "type": "number",
+   "required": false,
+   "default": "9",
+   "desc": "一片落到底要几秒"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "26",
+   "desc": "每片的像素大小"
+  }
+ ],
+ "MusicTrack": [
+  {
+   "name": "src",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "音频地址"
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "曲名"
+  },
+  {
+   "name": "note",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "曲名下面的小字，比如哪张地图"
+  }
+ ],
+ "MusicPlayerProps": [
+  {
+   "name": "tracks",
+   "type": "readonly MusicTrack[]",
+   "required": true,
+   "default": "",
+   "desc": "曲目"
+  },
+  {
+   "name": "index",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "正在放第几首（受控）"
+  },
+  {
+   "name": "defaultIndex",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "一开始放第几首"
+  },
+  {
+   "name": "onIndexChange",
+   "type": "(index: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "换歌时触发"
+  },
+  {
+   "name": "loop",
+   "type": "'all' | 'one' | 'none'",
+   "required": false,
+   "default": "'all'",
+   "desc": "放完之后：all 接着放下一首，one 重放这一首，none 停下"
+  },
+  {
+   "name": "list",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "显示曲目表"
+  },
+  {
+   "name": "defaultVolume",
+   "type": "number",
+   "required": false,
+   "default": "0.6",
+   "desc": "一开始的音量 0–1"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'音乐播放器'",
+   "desc": "名称，读屏软件会念"
+  }
+ ],
+ "ClipProps": [
+  {
+   "name": "name",
+   "type": "ClipName",
+   "required": true,
+   "default": "",
+   "desc": "片段名；这一版没有时什么都不显示"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "最长边的像素数；不给就用原件的自然尺寸"
+  },
+  {
+   "name": "playing",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "是否在播；停着时显示静止画面"
+  },
+  {
+   "name": "loop",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "本来只播一遍的也循环播"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就从头再播"
+  },
+  {
+   "name": "onEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "播完一遍时触发；一直循环的不触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；不给表示纯装饰"
+  }
+ ],
+ "ThrowFieldProps": [
+  {
+   "name": "name",
+   "type": "ThrowName",
+   "required": true,
+   "default": "",
+   "desc": "扔什么；这一版没有投掷物时点了没有反应"
+  },
+  {
+   "name": "from",
+   "type": "readonly [x: number, y: number]",
+   "required": false,
+   "default": "[0.5, 1]",
+   "desc": "从哪里扔出：横竖各占场地的几成"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "快慢倍数，1 是原版速度"
+  },
+  {
+   "name": "onHit",
+   "type": "(point: { x: number; y: number }, name: ThrowName) => void",
+   "required": false,
+   "default": "",
+   "desc": "落地时触发，给出落点（相对场地左上角的像素）"
+  }
+ ],
+ "ClickEffectProps": [
+  {
+   "name": "name",
+   "type": "ClipName",
+   "required": false,
+   "default": "'click'",
+   "desc": "点击时放哪个片段"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "最长边的像素数；不给就用原件的自然尺寸"
+  },
+  {
+   "name": "within",
+   "type": "RefObject<HTMLElement | null>",
+   "required": false,
+   "default": "",
+   "desc": "只在这个元素里生效；不给就是整页"
+  }
+ ],
+ "ItemInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "页游是官方编号；手游在官方编号上加 8000000，小游戏里没有官方编号的从 20000001 起；勇士在官方编号上加 7000000"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "group",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "分类"
+  },
+  {
+   "name": "edition",
+   "type": "ItemEdition",
+   "required": true,
+   "default": "",
+   "desc": "出自哪个游戏"
+  }
+ ],
+ "ItemProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方物品编号，用 findItems('南瓜') 查"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "48",
+   "desc": "像素尺寸，原图 96 像素"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "物品名",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "CreatureInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "kind",
+   "type": "CreatureKind",
+   "required": true,
+   "default": "",
+   "desc": "种类"
+  },
+  {
+   "name": "element",
+   "type": "CreatureElement",
+   "required": false,
+   "default": "",
+   "desc": "属性，只有摩灵有"
+  },
+  {
+   "name": "stars",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "星级，只有摩灵有"
+  },
+  {
+   "name": "stage",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "阶段：骑宠分幼年成年，天使分一二三阶"
+  },
+  {
+   "name": "young",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是不是骑宠的幼年模样"
+  },
+  {
+   "name": "next",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "进化成哪一只的编号"
+  }
+ ],
+ "CreatureProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findCreatures('飘摇水母') 查"
+  },
+  {
+   "name": "young",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "骑宠的幼年模样；没有就还是成年的"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "160",
+   "desc": "最长边的像素数，原图 400 像素"
+  },
+  {
+   "name": "action",
+   "type": "CreatureAction",
+   "required": false,
+   "default": "",
+   "desc": "做什么动作：站着动，或走路；不给就是静止大图。只有骑宠和天使有"
+  },
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "'down'",
+   "desc": "朝哪个方向，给了动作才有用"
+  },
+  {
+   "name": "hover",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "平时静止，鼠标移上来才动"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "AngelInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，头像用 <Item id>"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "seed",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是种子（花苞、幼年两个样子），还是已经长大的"
+  },
+  {
+   "name": "grows",
+   "type": "readonly { id: number; chance: number }[]",
+   "required": true,
+   "default": "",
+   "desc": "种子会长成哪几只，各有百分之几的机会；长大的是空的"
+  },
+  {
+   "name": "moves",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "有没有原版动作；没有的只画了一张"
+  },
+  {
+   "name": "walks",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "能不能朝八个方向走"
+  }
+ ],
+ "AngelProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findAngels('小灰灰') 查"
+  },
+  {
+   "name": "bud",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "种子还没开的花苞模样；长大的没有"
+  },
+  {
+   "name": "asleep",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "打盹"
+  },
+  {
+   "name": "walk",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "走路；只有 walks 的能走"
+  },
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "走路时 'down'",
+   "desc": "朝哪个方向站或走，给了就换成满地走的样子；只有 walks 的有"
+  },
+  {
+   "name": "hover",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "平时静止，鼠标移上来才动"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "140",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "Cloth": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，配图用 <Item id>"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "slot",
+   "type": "Slot",
+   "required": true,
+   "default": "",
+   "desc": "穿在哪儿"
+  },
+  {
+   "name": "suit",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "属于哪一套；散件是空串"
+  }
+ ],
+ "MoleProps": [
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "'down'",
+   "desc": "朝哪个方向，站和走才有用"
+  },
+  {
+   "name": "scale",
+   "type": "number",
+   "required": false,
+   "default": "2",
+   "desc": "按原版大小放大几倍；同一个画面里用同一个数，大小比例就和游戏里一样"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "直接规定最长边的像素数；给了就不看倍数"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就把动作从头再做一遍"
+  },
+  {
+   "name": "onActionEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "只做一遍的动作做完时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  },
+  {
+   "name": "color",
+   "type": "string",
+   "required": false,
+   "default": "'#ff6600'",
+   "desc": "身体的颜色，#rrggbb"
+  },
+  {
+   "name": "wear",
+   "type": "readonly number[]",
+   "required": false,
+   "default": "",
+   "desc": "穿什么：衣服编号，一个部位穿一件，后面的顶掉前面的"
+  },
+  {
+   "name": "action",
+   "type": "MoleAction",
+   "required": false,
+   "default": "'stand'",
+   "desc": "做什么；坐下后一直坐着，挥手、投掷做完回到站立"
+  }
+ ],
+ "MapNpcInfo": [
+  {
+   "name": "code",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "代号；和立绘 Npc 的代号一致的，是同一个人"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "名字"
+  },
+  {
+   "name": "group",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "角色、拉姆、动物、怪物、变身"
+  },
+  {
+   "name": "feelings",
+   "type": "NpcFeeling[]",
+   "required": true,
+   "default": "",
+   "desc": "有哪些反应"
+  }
+ ],
+ "MapNpcProps": [
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "'down'",
+   "desc": "朝哪个方向，站和走才有用"
+  },
+  {
+   "name": "scale",
+   "type": "number",
+   "required": false,
+   "default": "2",
+   "desc": "按原版大小放大几倍；同一个画面里用同一个数，大小比例就和游戏里一样"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "直接规定最长边的像素数；给了就不看倍数"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就把动作从头再做一遍"
+  },
+  {
+   "name": "onActionEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "只做一遍的动作做完时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "代号，用 mapNpcs('菩提') 查"
+  },
+  {
+   "name": "action",
+   "type": "'stand' | 'walk' | NpcFeeling",
+   "required": false,
+   "default": "'stand'",
+   "desc": "做什么：站、走，或一种反应；没有这种反应时站着"
+  }
+ ],
+ "LamuProps": [
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "'down'",
+   "desc": "朝哪个方向，站和走才有用"
+  },
+  {
+   "name": "scale",
+   "type": "number",
+   "required": false,
+   "default": "2",
+   "desc": "按原版大小放大几倍；同一个画面里用同一个数，大小比例就和游戏里一样"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "直接规定最长边的像素数；给了就不看倍数"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就把动作从头再做一遍"
+  },
+  {
+   "name": "onActionEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "只做一遍的动作做完时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  },
+  {
+   "name": "level",
+   "type": "LamuLevel",
+   "required": false,
+   "default": "'super'",
+   "desc": "等级，决定头上的叶子"
+  },
+  {
+   "name": "color",
+   "type": "string",
+   "required": false,
+   "default": "'#ffffff'",
+   "desc": "身体的颜色，#rrggbb"
+  },
+  {
+   "name": "action",
+   "type": "LamuAction",
+   "required": false,
+   "default": "'stand'",
+   "desc": "做什么；一级只会站和走"
+  },
+  {
+   "name": "item",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "给它用一样道具（官方编号），播完一遍触发 onActionEnd"
+  }
+ ],
+ "CropInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，也是种子的物品编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "stages",
+   "type": "readonly CropStage[]",
+   "required": true,
+   "default": "",
+   "desc": "画了哪几个阶段；有的没有「收过」那一张"
+  },
+  {
+   "name": "growth",
+   "type": "readonly number[]",
+   "required": true,
+   "default": "",
+   "desc": "官方表里的成长值：到了第几个数，就长成第几步之后的样子"
+  },
+  {
+   "name": "fruit",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "收获什么，物品编号，配图用 <Item id>"
+  }
+ ],
+ "CropProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findCrops('胡萝卜') 查"
+  },
+  {
+   "name": "stage",
+   "type": "CropStage",
+   "required": false,
+   "default": "'ripe'",
+   "desc": "长到哪个阶段"
+  },
+  {
+   "name": "bug",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "生虫；种子到开花这四个阶段才有"
+  },
+  {
+   "name": "dry",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "缺水；同上"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "100",
+   "desc": "最长边的像素数，各阶段共用一个框，长大时位置不跳"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字和阶段",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "LivestockInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "kind",
+   "type": "'land' | 'fish' | 'egg'",
+   "required": true,
+   "default": "",
+   "desc": "牧场里走的 land、池塘里跳的 fish、会孵的蛋 egg"
+  },
+  {
+   "name": "ages",
+   "type": "readonly Age[]",
+   "required": true,
+   "default": "",
+   "desc": "画了哪几个年纪"
+  },
+  {
+   "name": "growth",
+   "type": "readonly number[]",
+   "required": true,
+   "default": "",
+   "desc": "官方表里的成长值：到第一个数长成少年，到第二个数长成成年，到第三个数长足"
+  },
+  {
+   "name": "food",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "吃什么，物品编号"
+  },
+  {
+   "name": "fruit",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "收获什么，物品编号"
+  },
+  {
+   "name": "unit",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "官方的量词，比如「只肥肥的」"
+  }
+ ],
+ "LivestockProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findLivestock('奶牛') 查"
+  },
+  {
+   "name": "age",
+   "type": "Age",
+   "required": false,
+   "default": "'adult'",
+   "desc": "年纪；没画这个年纪的用成年"
+  },
+  {
+   "name": "walk",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "走路，鱼是跳出水面，蛋是晃；不走就停着"
+  },
+  {
+   "name": "dir",
+   "type": "Direction",
+   "required": false,
+   "default": "'down'",
+   "desc": "朝哪个方向，牧场动物才有用"
+  },
+  {
+   "name": "hover",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "平时停着，鼠标移上来才走"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "110",
+   "desc": "成年时最长边的像素数，小的时候照原版比例更小"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "FurnitureInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，也是物品编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "group",
+   "type": "FurnitureGroup",
+   "required": true,
+   "default": "",
+   "desc": "仓库里归哪一类"
+  },
+  {
+   "name": "place",
+   "type": "FurniturePlace",
+   "required": true,
+   "default": "",
+   "desc": "该摆在哪儿"
+  },
+  {
+   "name": "turns",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "有几个朝向"
+  },
+  {
+   "name": "looks",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "有几种样子：开关灯、开关门、换颜色"
+  },
+  {
+   "name": "moves",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "会不会动"
+  },
+  {
+   "name": "guest",
+   "type": "'mole' | 'lamu'",
+   "required": false,
+   "default": "",
+   "desc": "某种样子里睡着摩尔或玩着拉姆，能用 color 换颜色"
+  }
+ ],
+ "FurnitureProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findFurniture('沙发') 查"
+  },
+  {
+   "name": "turn",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "朝哪边，从 1 数"
+  },
+  {
+   "name": "look",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "哪种样子，从 1 数（受控）"
+  },
+  {
+   "name": "defaultLook",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "一开始是哪种样子"
+  },
+  {
+   "name": "onLook",
+   "type": "(look: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "点一下换样子时触发"
+  },
+  {
+   "name": "interactive",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "点一下能不能换样子"
+  },
+  {
+   "name": "color",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "睡在床上的摩尔、玩玩具的拉姆是什么颜色，#rrggbb"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "120",
+   "desc": "最长边的像素数；放进 Room 里不用给，照原版比例"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "HouseInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号；小屋的里面用同一个编号的 <Room>"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "turns",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "有几个朝向"
+  },
+  {
+   "name": "shop",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是不是餐厅：招牌上能写店名"
+  }
+ ],
+ "HouseProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findHouses('城堡') 查"
+  },
+  {
+   "name": "turn",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "朝哪边，从 1 数"
+  },
+  {
+   "name": "sign",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "餐厅招牌上的店名"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "180",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "RoomInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "kind",
+   "type": "RoomKind",
+   "required": true,
+   "default": "",
+   "desc": "哪一种"
+  },
+  {
+   "name": "rooms",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "有几间"
+  },
+  {
+   "name": "tall",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "是不是上下两层；两层的画面有两倍高"
+  },
+  {
+   "name": "spots",
+   "type": "Readonly<Partial<Record<'plot' | 'stove' | 'counter' | 'table', readonly Point[]>>>",
+   "required": true,
+   "default": "",
+   "desc": "原版里东西该摆的位置，舞台坐标：地块 plot、灶台 stove、餐台 counter、餐桌 table"
+  }
+ ],
+ "RoomItem": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "区分同样的两件"
+  },
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "家具编号"
+  },
+  {
+   "name": "x",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "落脚点离左边多远，舞台宽 960"
+  },
+  {
+   "name": "y",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "落脚点离上边多远，舞台高 560，双层小屋 1120"
+  },
+  {
+   "name": "turn",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "朝哪边"
+  },
+  {
+   "name": "look",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "哪种样子"
+  }
+ ],
+ "SpotProps": [
+  {
+   "name": "at",
+   "type": "Point",
+   "required": true,
+   "default": "",
+   "desc": "落脚点，舞台坐标"
+  },
+  {
+   "name": "ground",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "贴着地面，压在所有东西下面；种地用"
+  }
+ ],
+ "RoomProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findRooms('城堡') 查"
+  },
+  {
+   "name": "room",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "第几间，从 1 数"
+  },
+  {
+   "name": "items",
+   "type": "readonly RoomItem[]",
+   "required": false,
+   "default": "",
+   "desc": "摆了哪些家具（受控）"
+  },
+  {
+   "name": "defaultItems",
+   "type": "readonly RoomItem[]",
+   "required": false,
+   "default": "",
+   "desc": "一开始摆了哪些家具"
+  },
+  {
+   "name": "onItemsChange",
+   "type": "(items: RoomItem[]) => void",
+   "required": false,
+   "default": "",
+   "desc": "挪动、转向、换样子、收走时触发"
+  },
+  {
+   "name": "editing",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "布置模式：拖着挪，拖出画面就收走；拖的时候 ← → 转向、↑ ↓ 换样子、退格收走，和原版一样"
+  },
+  {
+   "name": "color",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "睡在床上的摩尔、玩玩具的拉姆是什么颜色，#rrggbb"
+  },
+  {
+   "name": "live",
+   "type": "boolean",
+   "required": false,
+   "default": "true",
+   "desc": "画面里会动的地方要不要动"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字"
+  }
+ ],
+ "DishInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "cook",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "要烧多少秒；官方表里没写的是 0"
+  },
+  {
+   "name": "burn",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "出锅后再过多少秒会糊"
+  },
+  {
+   "name": "servings",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "一锅几份"
+  },
+  {
+   "name": "level",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "餐厅几级能做"
+  }
+ ],
+ "DishProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findDishes('南瓜') 查"
+  },
+  {
+   "name": "stage",
+   "type": "DishStage",
+   "required": false,
+   "default": "'plate'",
+   "desc": "做到哪一步"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "90",
+   "desc": "最长边的像素数，各步共用一个框；放进 Room 里不用给"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字和哪一步",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "FishInfo": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "官方名字"
+  },
+  {
+   "name": "ages",
+   "type": "readonly FishAge[]",
+   "required": true,
+   "default": "",
+   "desc": "画了哪几个年纪；大个头的只有成年"
+  },
+  {
+   "name": "speed",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "游得多快：每帧几像素，原版每秒 24 帧"
+  },
+  {
+   "name": "growth",
+   "type": "readonly number[]",
+   "required": true,
+   "default": "",
+   "desc": "成长值到第一个数长成少年，到第二个数长成成年"
+  },
+  {
+   "name": "stars",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "几颗星"
+  },
+  {
+   "name": "intro",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "官方简介"
+  },
+  {
+   "name": "faints",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "画了饿晕的样子没有"
+  }
+ ],
+ "FishProps": [
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "官方编号，用 findFish('菠萝') 查"
+  },
+  {
+   "name": "age",
+   "type": "FishAge",
+   "required": false,
+   "default": "'adult'",
+   "desc": "年纪；没画这个年纪的用成年"
+  },
+  {
+   "name": "act",
+   "type": "FishAct",
+   "required": false,
+   "default": "'swim'",
+   "desc": "在做什么"
+  },
+  {
+   "name": "facing",
+   "type": "'left' | 'right'",
+   "required": false,
+   "default": "'left'",
+   "desc": "脸朝哪边；转身是转到这一边"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就从头再做一遍"
+  },
+  {
+   "name": "onActEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "转身、吃完时触发"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "90",
+   "desc": "成年时最长边的像素数，小的时候照原版比例更小；放进 Room 里不用给"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "名字",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "Swimmer": [
+  {
+   "name": "key",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "区分同样的两条"
+  },
+  {
+   "name": "id",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "海底生物编号"
+  },
+  {
+   "name": "age",
+   "type": "FishAge",
+   "required": false,
+   "default": "'adult'",
+   "desc": "年纪"
+  }
+ ],
+ "ShoalProps": [
+  {
+   "name": "fish",
+   "type": "readonly Swimmer[]",
+   "required": true,
+   "default": "",
+   "desc": "养了哪些"
+  },
+  {
+   "name": "onPick",
+   "type": "(fish: Swimmer) => void",
+   "required": false,
+   "default": "",
+   "desc": "点到一条鱼时触发"
+  }
+ ],
+ "NewsLookInfo": [
+  {
+   "name": "look",
+   "type": "NewsLook",
+   "required": true,
+   "default": "",
+   "desc": "写在 look 里的名字"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "中文名"
+  },
+  {
+   "name": "tabs",
+   "type": "'icon' | 'text'",
+   "required": false,
+   "default": "",
+   "desc": "页签里放图标还是文字；没有就是这种版面不带页签，只能前后翻"
+  },
+  {
+   "name": "count",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "最多放得下几个页签"
+  },
+  {
+   "name": "date",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "报头上有没有写日期的地方"
+  },
+  {
+   "name": "extra",
+   "type": "boolean",
+   "required": true,
+   "default": "",
+   "desc": "报头上有没有放小图标的地方"
+  }
+ ],
+ "NewsPage": [
+  {
+   "name": "title",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "版名，写在页签上"
+  },
+  {
+   "name": "icon",
+   "type": "IconLike",
+   "required": false,
+   "default": "",
+   "desc": "页签上的图标；放图标的版面不给就写第几版"
+  },
+  {
+   "name": "content",
+   "type": "ReactNode",
+   "required": true,
+   "default": "",
+   "desc": "这一版的内容"
+  }
+ ],
+ "NewspaperProps": [
+  {
+   "name": "look",
+   "type": "NewsLook",
+   "required": false,
+   "default": "'clip'",
+   "desc": "哪种版面"
+  },
+  {
+   "name": "pages",
+   "type": "readonly NewsPage[]",
+   "required": true,
+   "default": "",
+   "desc": "从头版开始，一版一版的内容"
+  },
+  {
+   "name": "at",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "翻到第几版，从 0 数（受控）"
+  },
+  {
+   "name": "defaultAt",
+   "type": "number",
+   "required": false,
+   "default": "0",
+   "desc": "一开始翻到第几版"
+  },
+  {
+   "name": "onTurn",
+   "type": "(at: number) => void",
+   "required": false,
+   "default": "",
+   "desc": "翻版时触发"
+  },
+  {
+   "name": "date",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "印在报头上的日期、期号；有的版面没有这块地方"
+  },
+  {
+   "name": "extra",
+   "type": "ReactNode",
+   "required": false,
+   "default": "",
+   "desc": "报头上的小图标；只有绿黑板和金夹羊皮纸有这块地方"
+  },
+  {
+   "name": "columns",
+   "type": "number",
+   "required": false,
+   "default": "",
+   "desc": "正文分几栏；摊开两页的版面不给就是左右各一栏"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "720",
+   "desc": "头版的像素宽，翻开以后按原版比例变宽；放不下时跟着容器缩小"
+  },
+  {
+   "name": "onClose",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "点关闭时触发；不给就没有关闭键"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "'摩尔时报'",
+   "desc": "给读屏软件的名字"
+  }
+ ],
+ "NewsIssue": [
+  {
+   "name": "no",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "第几期"
+  },
+  {
+   "name": "date",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "报头上印的日期，写成 2013-05-03；头一百九十三期没有印"
+  },
+  {
+   "name": "ratio",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "宽除以高"
+  }
+ ],
+ "NewsCoverProps": [
+  {
+   "name": "no",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "第几期"
+  },
+  {
+   "name": "width",
+   "type": "number",
+   "required": false,
+   "default": "360",
+   "desc": "像素宽，放不下时跟着容器缩小"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "第几期头版",
+   "desc": "给读屏软件的名字；传空串表示纯装饰"
+  }
+ ],
+ "SpiritProps": [
+  {
+   "name": "id",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "精灵编号"
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "required": false,
+   "default": "96",
+   "desc": "最长边的像素数"
+  },
+  {
+   "name": "action",
+   "type": "SpiritAction",
+   "required": false,
+   "default": "",
+   "desc": "做什么动作；不给就是静止的图鉴图。攻击、受伤这类只做一遍，做完回到待机"
+  },
+  {
+   "name": "run",
+   "type": "unknown",
+   "required": false,
+   "default": "",
+   "desc": "换一个值就把动作从头再做一遍"
+  },
+  {
+   "name": "hover",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "平时静止，鼠标移上来才待机"
+  },
+  {
+   "name": "onActionEnd",
+   "type": "() => void",
+   "required": false,
+   "default": "",
+   "desc": "只做一遍的动作做完时触发"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": false,
+   "default": "",
+   "desc": "读屏软件念的名字；默认用精灵名"
+  }
+ ],
+ "SoundInfo": [
+  {
+   "name": "name",
+   "type": "SoundName",
+   "required": true,
+   "default": "",
+   "desc": "音效名"
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "中文名"
+  },
+  {
+   "name": "group",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "分类：界面、提示、动作、动物，勇士还有角色打招呼"
+  },
+  {
+   "name": "edition",
+   "type": "SoundEdition",
+   "required": true,
+   "default": "",
+   "desc": "出自哪个游戏"
+  },
+  {
+   "name": "seconds",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "时长，秒"
+  }
+ ],
+ "PlayOptions": [
+  {
+   "name": "edition",
+   "type": "SoundEdition",
+   "required": false,
+   "default": "'page'",
+   "desc": "用哪一套"
+  },
+  {
+   "name": "volume",
+   "type": "number",
+   "required": false,
+   "default": "1",
+   "desc": "音量 0–1；各个音效的响度已经拉平"
+  }
+ ],
+ "UiSoundsProps": [
+  {
+   "name": "volume",
+   "type": "number",
+   "required": false,
+   "default": "0.5",
+   "desc": "音量 0–1"
+  },
+  {
+   "name": "muted",
+   "type": "boolean",
+   "required": false,
+   "default": "false",
+   "desc": "静音"
+  }
+ ],
+ "MusicInfo": [
+  {
+   "name": "file",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "文件位置，接在 clover-manor-ui/assets/music/ 后面，比如 page/BGM_005.mp3"
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "曲名：页游和勇士按地图叫，手游取自官方声音表"
+  },
+  {
+   "name": "note",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "还用在哪些地图"
+  },
+  {
+   "name": "edition",
+   "type": "'page' | 'mobile' | 'hero'",
+   "required": true,
+   "default": "",
+   "desc": "出自哪个游戏"
+  },
+  {
+   "name": "group",
+   "type": "string",
+   "required": true,
+   "default": "",
+   "desc": "音乐，或者环境音"
+  },
+  {
+   "name": "seconds",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "时长，秒"
+  },
+  {
+   "name": "gain",
+   "type": "number",
+   "required": true,
+   "default": "",
+   "desc": "建议的播放倍率，照它放各首响度差不多"
+  }
+ ]
+}

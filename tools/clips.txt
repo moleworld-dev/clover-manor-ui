@@ -1,0 +1,1318 @@
+# 动画片段清单，tools/build_kit.py 据此取件。「== 版 组代号 组名」另起一组。
+# 每行：原件 代号 名字 [选项…]。选项：@n 只播一遍、停着时用第 n 帧；once 只播一遍、停着时用第 1 帧；~n 循环播、停着时用第 n 帧；a-b 只取第 a 到 b 帧。
+# 原件的写法见 tools/kit_sources.py 开头：mod/… 是页游面板和小游戏，带点的是国服资源目录（任务动画、宣传片），hero/m/… 是勇士功能模块。
+
+== page word 字样
+index:fail_ef fail 失败 @10
+cake:147 ready-go 准备开始 @12
+lace:42 ready-cheer 准备开始（红蓝） @14
+fool:199 start 开始 @40
+ui:UI_In_Double_Game playing 游戏中
+ui:UI_Waitting_Double_Game waiting 等待中
+mod/external/MoleTime/MoleQuestion:81 correct 答对了 @2
+mod/external/PapaQues/PapaQues:5 wrong 答错啦 @30
+mod/external/SuggestiveSharksPanel:307 you-win 你赢了 @50
+mod/game/FiveChess:94 you-lose 你输了 @26
+mod/game/ShotGame:18 time-up 时间到 @20
+mod/game/ddp:469 timeout 超时啦 @20
+mod/game/LLKGameMain:36 all-clear 你真棒通关 @21
+mod/game/packingGift:87 game-over 游戏结束 @24
+mod/game/LLKGameMain:149 start-line 彩字开始 @14
+mod/external/SavageDanceDancePanel:15 failed 失败了 @60
+mod/external/FairyChorusGamePanel:170 countdown 三二一开始 @15
+mod/external/Activity20250822:81 wishing 许愿中
+mod/external/FishGamePanel:74 level-text 升级字 @13
+mod/game/SearchMermaidPackMusic:130 plus-1 加一 @12
+mod/external/exeModule/cleanUp:294 plus-5 加五分 @12 2-34
+mod/external/JobUI/Contact:9 plus-10 加十 @12
+mod/external/JobUI/Contact:6 plus-50 加五十 @12
+mod/external/JobUI/Contact:3 plus-100 加一百 @12
+mod/external/exeModule/danceGame:103 plus-300 加三百分 @12
+mod/external/SeekYourMomPanel:50 minus-time 答错扣时间 @11
+mod/external/SeekYourMomPanel:126 plus-time 答对加时间 @21
+mod/external/Task348SkeeGame:3 gift-plus-one 礼物加一 @10
+mod/external/KFCBirthdayDecoratePanel:550 start-now 现在开始
+mod/external/VideoSubjectPanel:19 quiz-loading 答题加载中
+mod/game/Answer:59 ready-go-yellow 准备开始（黄红） @36
+mod/game/Answer:487 pass 通过 @12
+mod/game/ChineseChess:59 draw 和棋啦 @30
+mod/game/FishGame:290 stage-clear 过关啦 @40
+mod/game/FoolPeopleGameMain:160 defeat 败 @45
+mod/game/FoolPeopleGameMain:223 critical 爆击 @20
+mod/game/FoolPeopleGameMain:228 miss 没打中 @20
+mod/game/FoolPeopleGameMain:234 combo 连击 @19
+mod/game/FoolPeopleGameMain:238 resist 抵抗 @15
+mod/game/FoolPeopleGameMain:262 immune 免疫 @11
+mod/game/HorsemenGame:156 level-up-text 升级（英文） @24
+mod/game/KnightGame:14 win-sign 过关牌 @21 2-21
+mod/game/MouseSnake:112 what-a-pity 好可惜 @15 2-15
+mod/game/NoteCollectionGame:129 next-level 进入下一关 @14
+mod/game/RunGame:166 meal-time 开饭了 @16
+mod/game/bahe:434 try-harder 再加把劲 @10
+mod/game/bahe:439 awesome 真厉害 @10
+mod/game/bahe:442 go-go 加油 @4
+mod/game/lamuDump:268 lose-ribbon 失败横条
+mod/game/lamuDump:284 win-ribbon 胜利横条
+mod/game/packingGift:429 prize-text 恭喜你得奖了 @33
+mod/game/ppl:545 wow-win 哇你赢了 @31 2-31
+mod/angelPark/AngelPark:98 exp-plus 经验加 @20
+mod/restaurant/restaurant:627 level-cheer 恭喜你升级啦 @45
+mod/pig/FatMatchMain:105 victory-banner 胜利挂幅 @50
+mod/game/tthinice:283 mole-logo 摩尔庄园徽标 @69
+mod/external/GuessAnswerPanel:100 check-mark 打勾 @15
+mod/external/GuessAnswerPanel:109 cross-mark 打叉 @15
+mod/external/PetSport:39 sticker-sun 太阳贴纸
+mod/external/PetSport:40 sticker-lightning 闪电贴纸
+mod/external/PetSport:41 sticker-wind 旋风贴纸
+mod/external/PetSport:42 sticker-surf 海浪贴纸
+login.LoginHome:141 start-gold 开始（金字）
+
+== page hint 提示
+ui:3270 like 点赞
+top:95 horn 喇叭 ~4
+top:101 new 新消息 ~4
+top:167 arrow 箭头
+mod/external/BeforeGamePanel:31 red-button 大红按钮 1-25
+mod/external/BubbleMainB2:265 finger-wag 摇手指
+mod/external/CloudSheepGame:59 hand-point 指路的手
+mod/external/FireManDestroy:118 gold-arrow 金箭头
+mod/external/HelpBateMain:170 red-arrow 红箭头
+mod/external/NewAngelUpHelpPanel:89 pink-arrow 粉箭头
+mod/game/driverGame:63 down-arrow 向下的黄箭头
+mod/external/JobUI/Contact2:80 drag-hint 拖动连线提示
+mod/external/MakeCardUi:505 mouse-drag 按住拖动
+mod/external/MakeCardUi:535 mouse-circle 按住转圈
+mod/external/KFCMakeHamburgPanel:52 start-sign 开始箭头
+mod/external/ShopBuy102701P:544 next-page 下一页箭头
+mod/external/ShopBuy102701P:561 prev-page 上一页箭头
+mod/game/rocket:230 key-space 空格键提示 2-21
+mod/singleGame/swf/nipMoppet:81 joystick 摇杆提示
+mod/external/KFCNewPlateARKGame:58 question-block 顶问号砖 @1 2-15
+mod/external/HaHaBoxType2:10 question-coin 问号金币
+mod/external/GuessAnswerPanel:49 mystery-gem 问号宝石翻开 @1
+mod/external/movie1:25 red-question 红问号
+mod/homeBookView/homeSeedView:243 pink-question 粉问号
+mod/external/movie0:39 grass-exclaim 草做的感叹号 @11
+mod/external/exeModule/grigFight:47 ok-bubble 比好的气泡 @21
+mod/external/exeModule/grigFight:58 mood-bubble 变脸的气泡 @21
+mod/external/SelectTeamView:47 wood-pointer 木指针转一圈 @1
+task.task382.enterClothView:9 go-sign 前进牌
+
+== page time 等待与计时
+index:620 hourglass 沙漏 ~6
+main:RES_MovieLoading spin 转圈
+mod/external/SirenAdventure:39 radar 雷达
+mod/external/HomeBookShopPanel:324 sun-spin 太阳徽
+mod/game/wheelGame:21 gear 金齿轮
+mod/external/CelebrateChinaDayPanel:47 bulb-ring 跑马灯圈 2-8
+mod/external/DiceGame201404Panel:152 timer-dial 十五秒倒计时 @1
+mod/external/DoubleFlipCardsGamePanel:131 count-dial 十秒倒数圆盘 @2 2-250
+mod/external/JobUI/nearTowerA:102 sand-timer 蓝沙漏
+mod/external/LoveParentsSleepGame:23 alarm-red 红闹钟
+mod/external/LoveParentsSleepGame:45 alarm-wood 木头座钟
+mod/external/LoveParentsSleepGame:71 alarm-bear 小熊闹钟
+mod/external/LoveParentsSleepGame:90 alarm-heart 爱心闹钟
+mod/external/LoveParentsSleepGame:109 alarm-blue 蓝闹钟
+mod/external/task276Game:116 alarm-spin 走针的闹钟 2-360
+mod/external/SmallSpyPanel:46 time-tube 时间管 @1 2-90
+mod/external/MakeBureau:62 thermometer 温度计 @40 2-66
+mod/external/TaskMazeGame:18 red-clock 转动的钟
+mod/external/Task590Panel:130 blue-dial 转灯的蓝按钮
+mod/external/Task635GamePanel:116 vine-ring 长成一圈的藤 @25
+mod/external/Task573Panel:42 rainbow-ring 画出一圈流光 @14 2-14
+mod/external/exeModule/watch:172 watch-clock 圆钟按钮
+mod/external/exeModule/watch:189 watch-refresh 刷新按钮 2-13
+mod/game/Dumplings:163 wall-clock 走针的挂钟
+mod/game/KFCMakeFood:227 timer-red 红色倒计时盘 @84
+mod/game/SaveLamu:393 gold-clock 金边蓝钟 2-180
+mod/game/TeacherGame:338 comet-trio 转圈的三色光
+mod/game/englishCourse:537 lamu-gauge 拉姆仪表
+mod/game/weeding/weedingGame:261 stone-hourglass 石头沙漏
+mod/game/weedingGame:253 hourglass-flip 翻转的石沙漏
+mod/singleGame/swf/game10:249 lamu-clock 拉姆时钟
+mod/pig/machineNewHand:308 radar-desk 雷达台
+mod/external/Task460SeeCluePanel:40 magnifier 放大镜扫描
+mod/external/MotherHunterPanel:551 vs-wheel 对战转盘
+mod/external/exeModule/201309/winPanel:97 dart-spin 飞镖转盘 2-60
+mod/external/SSpringBallGame:141 clover-fan 转动的四叶草
+mod/external/HelpPutiWork:31 busy-book 埋头翻书
+mod/external/HelpPutiWork:42 busy-quill 埋头写字
+mod/external/HelpRainbowWork:64 busy-play 玩成一团
+mod/external/HelpRainbowWork:53 busy-tools 忙成一团
+mod/external/HelpPutiWork:22 sweeping 扫地扬灰
+movie.task253MC:61 pixel-loading 像素脸加载条 3-80
+intrswf.TimeMachineMakeMedicine:44 busy-doctor 忙着看病
+newTask.task559.movie.task_movie_559_4:513 scuffle 打成一团
+
+== page fx 特效
+ui:2389 firework 烟花 @14
+ui:1519 firework-mole 摩尔烟花 @15
+ui:4320 firework-heart 爱心烟花 @15
+ui:leverup_mc level-up 升级 @24
+ui:UI010_skillup_mc skill-up 技能提升 @30
+index:639 light-rise 光柱升起 @10
+index:magic_ef magic-star 魔法星光 @13
+ui:magic_mc magic-circle 魔法阵 @14
+index:sure_ef stars-up 星星升起 @34
+index:663 popper 彩纸炸开 @6 3-12
+ui:body_150017_blast egg-boom 彩蛋炸开 @9
+index:yanwu_mc smoke 粉色烟雾 @6
+index:223 whirl 旋风 @18
+ui:2686 freeze 冻住 @14
+index:692 hit 击中 @8 4-13
+ui:ToPoint_mc click 点击落点 @7
+top:77 ripple 涟漪 @6
+top:90 ring 光圈 @14
+index:amulet_mc bubble-shield 护身泡泡 @15
+index:molefaint dizzy 眩晕
+index:ShineMC shine 反光 ~12
+index:MagicalAperture_mc aura 绿色光环
+index:yun_mc blue-fire 蓝色火焰
+ui:590 flame 火苗
+ui:5061 sparkle 星光
+ui:2166 twinkle 闪光
+ui:6208 hearts 爱心
+top:163 comet 流光
+mod/external/CatchFishNewGamePanel:37 splash 水花 @3
+mod/external/MinesGamePanel:23 explosion 爆炸 @5
+mod/external/SteelWeddingPanel:92 starburst 星光炸开 @12
+mod/external/BooksUI/SportsMagicBook:102 seal-circle 封印法阵
+mod/external/GoldfishMazeActyUIPanel:103 notes 飘动的音符
+mod/external/MoDaniPanel:12 flame-ring 转圈的彩焰
+mod/external/OnlineGiftsPanel:91 green-orb 绿光球
+mod/external/taskMc/map93to184:98 light-pillar 落下的光
+mod/game/Travelmanor/NewLevel4:162 vortex 漩涡
+mod/external/taskMc/taskVip185/taskVip185_1:99 light-sprite 光之精灵
+mod/external/Task473InteractivePanel:114 searchlight 探照灯
+mod/external/Fly:44 leaf-spin 打转的叶子
+mod/external/TimeOfSpaceKeyPanel:52 ice-flower 冰晶花
+mod/external/RunMushRoom:69 mushroom-ask 问号变蘑菇 @36 1-46
+mod/external/AngelTreePanel:139 teal-circle 青色法阵 @73 2-161
+mod/external/AnimalSwitchAngle:51 gold-rays 金光升起 @30 2-44
+mod/external/AvoidCloudPanel:73 cloud-puff 云朵散开 @2 2-12
+mod/external/Bibabo:118 blue-spark-ring 蓝色星环 @27
+mod/external/Bibabo:119 card-flash 卡片闪光 @19
+mod/external/BlackAngelTwo:119 orb-burst 水晶球碎开 @8
+mod/external/BlackManAttackGame:128 hammer-hit 木锤砸中 @4 2-12
+mod/external/BonfirePickPresentPanel:20 bonfire 篝火
+mod/external/BubbleMainB3:43 star-light 星星点亮 @23
+mod/external/ChangePetColor:72 balls-burst 彩球炸开 @6 2-20
+mod/external/Cottongame:34 white-tornado 白色旋风 @12
+mod/external/CubeWorld:67 cyan-burst 青光炸开 @6
+mod/external/ElementKnightCardMatch:220 gust 一阵风 @8
+mod/external/LamuVsMinisterGame:30 black-hole 黑洞
+mod/external/LoveDayPanel:18 floating-hearts 满屏爱心
+mod/external/MolingPVPMainPanel:19 blue-pillar 蓝焰喷发 @7
+mod/external/MolingPVPMainPanel:130 pink-slash 粉色刀光 @2
+mod/external/NewAngelIncubationPanel:262 purple-wisp 紫火
+mod/external/NiuNiuHappyBuyPanel:80 gacha-balls 翻滚的彩球
+mod/external/ReviewGalleryPanel:168 flame-leaf 火羽毛
+mod/external/SaveMoMoPrincessGamePanel:28 fireball 火球
+mod/external/SearchPositivePanel:98 torch-glow 跳动的火把
+mod/external/Task575Panel:40 orb-red 水晶球变红 @21
+mod/external/Task575Panel:95 orb-cyan 水晶球变青 @21
+mod/external/Task575Panel:127 orb-purple 水晶球变紫 @21
+mod/external/YaAnLovPanel:23 heart-pulse 跳动的爱心
+mod/external/YaAnLovPanel:41 hearts-drift 飘散的爱心
+mod/external/niu/niu1351075:278 petals-fall 飘落的花瓣
+mod/farm/farm:334 leaves-fall 飘落的黄叶
+mod/external/gotoLamuPart:176 gold-orb 金水晶球
+mod/external/happinessGame/game1:115 pool-splash 水盆溅水 2-39
+mod/game/FlyeavesgoWall_1:268 orange-boom 橙色爆炸 @8
+mod/game/FlyingChess:239 shield-ring 护盾光圈
+mod/game/SnakeGameTwoPeoplePanel:390 shield-flash 金盾一闪 @14
+mod/game/SnakeGameTwoPeoplePanel:420 power-up 力量爆发 @12
+mod/game/cardgame_res/FrankDragon:298 fire-seal 红色法阵 @20 1-35
+mod/game/cardgame_res/dragon:31 red-flame 红色火柱 11-30
+mod/game/cardgame_res/dragon:21 blue-flame 蓝色火柱 11-30
+mod/game/tthinice:513 bubble-pop 水泡破开 @3
+mod/game/KulaTreasureHunt:482 tnt-barrel 炸药桶炸开 @7 5-15
+mod/external/VolcanoGamePanel:56 amber-break 琥珀碎开 @1
+mod/external/FindCrystalGame1:204 ice-gem 冰块里的红宝石 @28
+mod/gameUI/SixChessGame/SixChess7:28 iceberg 冒出来的冰山 @18 2-18
+mod/external/KFCSearchCardPanel:169 music-line 飘过的五线谱
+mod/cutMapView/MycutMap:54 camera-lens 镜头一闪 2-16
+mod/external/mdni6:39 digging 铲子挖土 @14
+mod/external/KFCBirthdayDecoratePanel:449 palette 调色盘亮起 @26 2-26
+mod/external/JobUI/newUserLight:27 smc-shield 盾徽反光 @1
+newTask.task10001.task_10001_100:39 blue-whirlpool 蓝色星云旋涡
+newTask.task1025.movie.task_movie_1025_101:113 element-gems 漂浮的元素宝珠
+newTask.task540.movie.task_movie_540_102:186 star-circle 旋转的五角星阵
+newTask.task551.movie.task_movie_551_104:48 blue-atom 转动的蓝光原子
+newTask.task553.movie.task_movie_553_4:159 ice-circle 冰晶圆环 @23
+newTask.task613.movie.task_movie_613_101:7 dark-vortex 黑色旋涡
+newTask.task642.movie.task_movie_642_104:26 starry-sparkle 满天星光
+newTask.task668.movie.task_movie_668_2:258 ice-arrow 飞射的冰箭
+newTask.task547.movie.task_movie_547_15:114 rainbow-staff 彩虹五线谱
+newTask.task665.movie.task_movie_665_5:104 gold-moon-ring 金月环
+newTask.task640.movie.task_movie_640_200:66 fire-basin 火盆
+
+== page mole 人物
+index:623 fairy 小飞侠
+mod/external/BangerBabyPanel:212 firecracker-kid 爆竹娃娃 2-67
+mod/external/FireCupCloseMoviePanel:5 fire-kid 火焰娃娃
+mod/external/GhostShowPanel:53 mummy 木乃伊摩尔
+mod/external/PostCardModule:132 mail-mole 送信的摩尔
+mod/external/ReviewGalleryPanel:323 puppet 提线木偶
+mod/external/ShowMapWaterMain:106 diver 潜水员摩尔
+mod/external/TutuTaomee:43 laptop-mole 上网的摩尔
+mod/external/eatFoodGame:93 jump-mole 蹦跳的摩尔 1-73
+mod/external/exeModule/201310/movie4:120 skeleton 骷髅摩尔
+mod/external/exeModule/didila:31 little-witch 小魔女
+mod/external/gotoLamuPart:240 santa-nap 打盹的圣诞老人
+mod/external/taskMc/task10000/task10000_movie_10:31 flower-fairy 花仙子
+mod/external/taskMc/task335/task335Npc7:31 gold-knight 金甲骑士
+mod/external/vehicle:171 mermaid 美人鱼
+mod/game/RunGame:91 seahorse-ride 骑海马 1-18
+mod/game/ShootGame:92 archer 弓箭手摩尔
+mod/game/momoKart:451 kart 摩尔卡丁车
+mod/external/PowerTestPanel:254 rock-smash 徒手碎石 @20
+mod/external/TurnCap:31 hat-toss 抛帽子 @8
+mod/external/BonfirePickPresentPanel:82 mole-walk 走路的摩尔
+mod/external/BonfirePickPresentPanel:114 mole-walk-front 走过来的摩尔
+mod/external/BreakStoneGame:221 cheerleader 啦啦队员
+mod/external/BubbleMainB2:290 captain 行礼的卷发船长 @12 1-108
+mod/external/CakeHappyPanel:342 mole-laugh 大笑的摩尔 2-15
+mod/external/CakeHappyPanel:351 mole-sit 坐着的摩尔
+mod/external/CakeHappyPanel:371 mole-think 想心事的摩尔 @15
+mod/external/CardLucky:42 sailor-mole 蓝头巾摩尔
+mod/external/CatchFlowerGame:90 flower-basket 捧花篮的摩尔 2-13
+mod/external/DanDanSkipGame:27 hop-mole 跳格子的摩尔
+mod/external/EllioneGame:52 dizzy-mole 晕头转向的摩尔
+mod/external/FightPanel:81 ghost-mole 幽灵摩尔
+mod/external/FireCupCloseMoviePanel:226 momo-pray 祈祷的么么公主
+mod/external/GiveMomoGiftsGamePanel:60 carry-gift 抱礼盒的摩尔
+mod/external/GiveMomoGiftsGamePanel:90 carry-gift-front 抱礼盒走过来
+mod/external/GiveMomoGiftsGamePanel:319 crowd-cheer 一群欢呼的摩尔
+mod/external/GoddessLlivePanel:744 painting-girl 写生的女孩
+mod/external/GoddessLlivePanel:449 goth-girl 蓝发女孩和紫拉姆
+mod/external/GoldfishMazeActyPanel:180 bubble-mole 泡泡里的摩尔
+mod/external/HomeCar:79 driver-mole 开车的摩尔
+mod/external/JobUI/SevenGame59:39 santa-mole 圣诞摩尔
+mod/external/KFCGoldClaw:120 winch-mole 摇绞盘的摩尔
+mod/external/KFCNewPlateARKGame:87 run-mole 奔跑的摩尔 1-10
+mod/external/KFCSearchCardPanel:87 momo-paint 画画的么么公主 @45
+mod/external/LoveParentsBreakFastGame:26 chef-mole 厨师摩尔
+mod/external/LoveParentsBreakFastGame:61 chef-bread 端出面包的厨师 @40
+mod/external/LoveParentsBreakFastGame:72 chef-burnt 烤糊了的厨师 @40
+mod/external/LoveParentsFootBath:77 mom-love 开心的妈妈
+mod/external/LoveParentsSleepGame:134 sleeping-mole 睡觉的摩尔
+mod/external/MakeSensTree:164 blue-mole-bounce 弹一下的蓝摩尔 @15 2-15
+mod/external/MakeSensTree:189 blue-mole-cheer 欢呼的蓝摩尔
+mod/external/MdnPanel5:87 exercise-mole 做操的摩尔 1-160
+mod/external/MoleNewOldJoyPanel:274 begging-mole 拜托拜托
+mod/external/MolePainter3:132 eating-mole 吃东西的摩尔
+mod/external/MolingKillBlackActPanel:11 dark-robe 黑袍人
+mod/external/MonoplayOnePeoplePanel:654 whistle-mole 哼歌的摩尔
+mod/external/MotherHunterPanel:520 kungfu-girl 功夫女孩
+mod/external/OctopusGamePanel:205 mason-shrug 头顶冒烟的梅森
+mod/external/PoliceDelegateMapPanel:184 grandpa 拄拐杖的老爷爷
+mod/external/RescueLumaPanel:52 sad-mole 难过的橙摩尔
+mod/external/RescueLumaPanel:73 happy-mole 开心的橙摩尔
+mod/external/RescueLumaPanel:96 crying-mole 大哭的橙摩尔
+mod/external/RunAwayUi:59 shouting-mole 吆喝的蓝摩尔
+mod/external/SuggestiveSharksPanel:212 white-mole 白摩尔
+mod/external/SuggestiveSharksPanel:253 bandage-mole 包扎的白摩尔 @102 2-102
+mod/external/SuggestiveSharksPanel:304 gasp-face 惊叫的摩尔
+mod/external/SuperclerkGame:442 angry-farmer 发火的梅森
+mod/external/SuperclerkGame:455 happy-farmer 开心的梅森
+mod/external/SuperclerkGame:521 waiter-wave 招手的店员
+mod/external/SuperclerkGame:532 waiter-angry 发火的店员
+mod/external/TaiziGame:70 white-mole-laugh 大笑的白摩尔
+mod/external/Task348SkeeGame_3:94 scarf-mole 红围巾蓝摩尔
+mod/external/Task481Panel:59 sweating-mole 甩汗的白摩尔
+mod/external/Task481Panel:77 heat-mole 发烧的白摩尔
+mod/external/Task526SearchGood:53 trophy-mole 捧奖杯的蓝摩尔
+mod/external/Task572Panel:67 brewing-mole 熬药的蓝摩尔
+mod/external/Task572Panel:216 potion-mole 喝药水的摩尔 @37
+mod/external/Task642GamePanel:41 hat-doll 睡帽娃娃
+mod/external/UpdateClothesPanel:60 dress-up 换上公主裙 @22 2-22
+mod/external/VolcanoGamePanel:91 mole-talk 说话的摩尔 1-12
+mod/external/WhatIsLoverMainPanel:67 professor 白发老教授
+mod/external/clothMail:35 pigtail-mole 扎辫子的摩尔 2-21
+mod/external/crushMilk:117 bandana-mole 白头巾摩尔
+mod/external/crushMilk:129 peekaboo 躲猫猫的摩尔
+mod/external/crushMilk:143 hug-mole 张开手的摩尔
+mod/external/crushMilk:160 yawn-mole 打瞌睡的摩尔
+mod/external/eatFoodGame:110 pink-mole-no 摆手的粉摩尔 @4
+mod/external/exeModule/201309/vehicle:38 momo-wave 招手的么么公主
+mod/external/exeModule/201311/moleKingMovie3:89 red-hair-girl 红发女孩
+mod/external/exeModule/danceGame:36 blonde-girl 金发女孩
+mod/external/exeModule/danceGame:44 blonde-jump 蹦跳的金发女孩
+mod/external/exeModule/danceGame:60 blonde-faint 晕倒的金发女孩 @30
+mod/external/exeModule/danceGame:70 blonde-cry 委屈的金发女孩 @34
+mod/external/exeModule/fingerGuess:97 rose-mole 拿花的蓝摩尔
+mod/external/exeModule/fingerGuess:105 rose-ok 比手势的蓝摩尔 @50 2-50
+mod/external/exeModule/fingerGuess:141 rose-happy 送花的蓝摩尔
+mod/external/exeModule/fingerGuess:231 rose-white 送花的白摩尔
+mod/external/exeModule/kfcMovie:99 red-hat-mole 红帽白摩尔
+mod/external/getFireCup:147 fire-mole 着火的摩尔
+mod/external/taskMc/task360/task360MC10:216 snow-piper 吹号的雪地摩尔
+mod/external/taskMc/task361/task361Step4:71 momo-angry 生气的么么公主
+mod/external/taskMc/task358/movie_7:53 mason-walk 走路的梅森
+mod/external/taskMc/task368/task368MC1:107 miner-mole 戴黄帽的蓝摩尔 2-19
+mod/external/taskMc/task371/task371MC2:140 momo-talk 说话的么么公主 2-19
+mod/external/taskMc/taskVip185/momoCradleMC:151 baby-yawn 摩尔宝宝
+mod/external/taskMc/taskVip185/taskVip185_2:47 fire-spirit 火焰精灵
+mod/external/taskMc/taskVip185/taskVip185_2:68 water-spirit 水花精灵
+mod/external/FireCupCloseMoviePanel:11 leaf-spirit 树叶摩尔
+mod/external/taskMc/taskVip189/task189_movie_1:18 green-beard 绿胡子大叔
+mod/game/CardGame:357 boxer-mole 拳击摩尔
+mod/game/CardGame:679 boxer-hit 挨打的拳击摩尔 @16 2-71
+mod/game/CardGame:790 boxer-win 打赢的拳击摩尔 @47
+mod/game/CardGame:916 lancer-mole 举长枪的摩尔
+mod/game/EagleGrabbedGame:60 open-arms 张开手的橙摩尔
+mod/game/FindStoneGame:34 silver-lancer 举旗的银甲骑士
+mod/game/FishGame:264 sub-mole 开潜水艇的摩尔
+mod/game/FlyeavesgoWall_1:117 backpack-mole 背包摩尔跑步
+mod/game/HorsemenGame:134 lance-knight 握骑枪的骑士 2-23
+mod/game/ICStore_kfc:468 boy-wave 招手的棕发男孩
+mod/game/ICStore_kfc:519 boy-upset 烦恼的蓝发男孩 @25
+mod/game/ICStore_kfc:687 girl-angry 发火的红发女孩 @30
+mod/game/ICStore_kfc:733 girl-shout 抓狂的黑马尾女孩 @30
+mod/game/ICStore_kfc:770 noble-smile 得意的蓝衣贵族
+mod/game/ICStore_kfc:831 girl-shy 捂嘴的绿发女孩 @30
+mod/game/LLKGameMain:75 explorer-run 奔跑的探险家
+mod/game/MazeGame:134 guard-walk 巡逻的卫兵
+mod/game/NewSingleCardGame:510 boxer-ko 被打出魂的拳击摩尔 @36
+mod/game/NewSingleCardGame:581 boxer-puzzled 疑惑的拳击摩尔
+mod/game/PigCaiQuan:293 sad-face 难过的摩尔脸
+mod/game/PigCaiQuan:303 laugh-face 大笑的摩尔脸
+mod/game/PowerBattle:33 pink-mole 吹口哨的粉摩尔
+mod/game/PowerBattle:55 teal-mole 挠头的墨绿摩尔
+mod/game/RabbitGame:257 rabbit-family 和小兔一起的白摩尔 @20 1-20
+mod/game/RunGame:57 horse-ride 骑马的摩尔
+mod/game/SailedGame:185 knight-cheer 欢呼的铁甲骑士 29-52
+mod/game/SuperclerkGame:495 apron-lady 招手的围裙阿姨
+mod/game/TeacherGame:213 mason-teach 讲课的梅森
+mod/game/bahe:108 team-orange 橙队欢呼
+mod/game/bahe:163 team-blue 蓝队欢呼
+mod/game/cardgame_res/tulin:291 tulin-elder 白胡子长老 2-60
+mod/game/ddp:131 cool-chef 戴墨镜的厨师
+mod/game/dingpipi:128 bandana-laugh 大笑的蓝头巾摩尔
+mod/game/dingpipi:165 pig-hat-hop 蹦跳的猪帽摩尔
+mod/game/highfly:166 skydiver 俯冲的摩尔
+mod/game/lamuDump:282 wink-face 眨眼大笑的摩尔脸
+mod/game/packingGift:243 white-mole-cheer 举手大笑的白摩尔
+mod/game/packingGift:372 duck-and-cover 抱头躲闪的白摩尔 @39
+mod/game/piaoliu:471 leaf-raft 坐叶子漂流的摩尔 @45
+mod/game/piaoliu2:481 swim-ring 坐游泳圈的摩尔 @45
+mod/game/piaoliu2:509 wave-ride 冲浪的摩尔 1-25
+mod/game/ppl:71 radish-hat 戴萝卜帽的白摩尔
+mod/game/ppl:487 pompom 舞花球的白摩尔 1-12
+mod/game/skee3:243 princess-carry 骑士抱着么么公主
+mod/cardGame/1/14_L:186 knight-drink 喝饮料的骑士 @55
+mod/cardGame/1/14_R:175 knight-puzzled 满头问号的骑士 @50
+mod/cardGame/1/15_L:460 knight-dive 潜水的骑士
+mod/cardGame/2/16_R:284 knight-sit 坐着的骑士
+mod/clothmaker/MakingCloth:160 sewing-machine 踩缝纫机
+mod/home/luckyPanel:20 orange-cheer 欢呼的橙摩尔
+mod/home/luckyPanel:38 orange-shrug 摊手叹气的橙摩尔 @6
+mod/house/newPlayer:31 pink-mole-wave 招手的粉摩尔
+mod/order/JobPicture:387 momo-gala 盛装的么么公主
+mod/singleGame/swf/game1:600 ice-fisher 钓冰鱼的摩尔
+mod/game/Answer:547 doctor-cheer 欢呼的学士摩尔 21-41
+mod/game/Answer:547 doctor-cry 大哭的学士摩尔 43-62
+mod/external/GoldfishMazeActyUIPanel:137 mermaid-harp 弹竖琴的美人鱼
+mod/external/BreakStoneGame:69 pink-furry 粉毛怪
+lucas.20130802.bigDective:139 pondering-mole 摸下巴的摩尔
+lucas.20131218.cartoon2:120 santa-bag 背礼物的圣诞老人
+lucas.20131218.smallGhost.5:28 blue-elf 蓝色小精灵
+lucas.20131218.smallGhost.1:28 red-elf 红色小精灵
+movie.2010Christmas:305 purple-pixie 紫色花仙
+task.ChristmasParadeTask:14 green-pixie 绿色花仙
+task.ChristmasParadeTask:50 blue-pixie 蓝色花仙
+task.ChristmasParadeTask:73 yellow-pixie 黄色花仙
+task.ChristmasParadeTask:91 red-pixie 红色花仙
+task.ChristmasParadeTask:137 orange-pixie 橙色花仙
+task.ChristmasParadeTask:189 white-pixie 白色花仙
+lucas.20140425.1:162 carry-log 扛木头的摩尔
+lucas.20140425.10:162 carry-straw 抱稻草的摩尔
+lucas.20140425.2:42 maracas-mole 摇沙锤的摩尔
+lucas.20140425.3:110 broom-mole 扛扫把的摩尔
+lucas.20140522.zhanshiCartoonOne:44 swallow-ride 骑燕子的摩尔
+movie.LamuMovie:325 travel-pair 背包摩尔和拉姆
+movie.christmasTrailer:398 scarf-talk 说话的围巾摩尔
+movie.lamuTeacher:38 mustache-face 小胡子笑脸
+movie.moleMovie:107 baby-pink 叼奶嘴的红发宝宝
+movie.moleMovie:117 baby-blue 叼奶嘴的蓝宝宝
+movie.moleMovie:258 wood-sword-kid 举木剑的小摩尔
+movie.moleMovie:425 medal-mole 拿勋章的橙摩尔
+movie.summerMovie:12 blue-clown 蓝发小丑
+movie.year5.year5_book_0:714 birthday-mole 端蛋糕的生日摩尔
+newTask.task10004.IceBabyTennisGame:107 tennis-mole 打网球的白摩尔
+newTask.task10004.ice_dingpipi:163 trunks-hop 蹦跳的泳裤绿摩尔
+newTask.task1012.movie.task_movie_1012_1:69 jade-swordsman 执剑的绿衣侠客
+newTask.task1012.movie.task_movie_1012_1:166 axe-viking 举斧头的牛角武士
+newTask.task1012.movie.task_movie_1012_2:226 ice-staff-momo 执冰杖的么么公主
+newTask.task1013.movie.task_movie_1013_4:192 fire-fist-girl 火拳女孩
+newTask.task1016.movie.task_movie_1016_17:247 wing-knight 蓝翼骑士
+newTask.task1020.movie.task_movie_1020_3:137 broom-witch 骑扫把的小女巫
+newTask.task1023.movie.task_movie_1023_108:97 blue-fairy 蓝裙小仙女
+newTask.task489.movie.task_movie_489_6:13 carpet-mole 坐飞毯的摩尔
+newTask.task495.movie.task_movie_495_1:44 momo-cry 大哭的么么公主
+newTask.task495.movie.task_movie_495_6:180 king-wave 挥手的国王
+newTask.task495.movie.task_movie_495_6:185 mason-wave 招手的梅森
+newTask.task495.movie.task_movie_495_6:145 bunny-ear-girl 兔耳女孩
+newTask.task498.movie.task_movie_498_1:41 pig-hat-cry 大哭的猪帽摩尔
+newTask.task498.movie.task_movie_498_4:45 lady-puzzled 疑惑的阿姨
+newTask.task507.movie.task_movie_507_1:30 fisher-hug 抱大鱼的渔夫
+newTask.task520.movie.task_movie_520_3:130 bouquet-mole 捧鲜花的蓝摩尔
+newTask.task526.movie.pillow:15 grass-hair-hop 蹦跳的草头摩尔
+newTask.task528.movie.task_movie_528_4:141 guitar-singer 弹吉他的歌手
+newTask.task528.movie.task_movie_528_6:158 juggling-clown 抛球的小丑
+newTask.task528.movie.task_movie_528_9:177 puppet-show 表演木偶戏
+newTask.task533.movie.task_movie_533_1:41 jar-mason 抱大罐的梅森
+newTask.task548.movie.task_movie_548_102:39 lying-mole 趴着的摩尔
+newTask.task551.movie.task_movie_551_8:49 basket-momo 提篮子的么么公主
+newTask.task551.movie.task_movie_551_7:255 gift-mason 抱礼盒的梅森
+newTask.task559.movie.task_movie_559_101:57 wailing-mole 号啕大哭的摩尔
+newTask.task557.movie.task_movie_557_101:50 bread-mole 大口吃面包的摩尔
+newTask.task561.movie.task_movie_561_103:126 purple-wizard-old 紫袍老巫师
+newTask.task561.movie.task_movie_561_3:427 shades-mole 耍帅的墨镜摩尔
+newTask.task561.movie.task_movie_561_7:244 orb-mole 抱水晶球的摩尔
+newTask.task561.movie.task_movie_561_8:268 shovel-beard 扛铲子的大胡子
+newTask.task564.movie.task_movie_564_2:36 newspaper-mole 看报的摩尔
+newTask.task570.movie.task_movie_570_102:18 salute-mole 敬礼的橙摩尔
+newTask.task582.movie.task_movie_582_7:141 lace-doll 花裙洋娃娃
+newTask.task586.movie.task_movie_586_100:42 professor-face 老教授的脸
+newTask.task596.movie.task_movie_596_2:141 blaze-mole 火焰里的摩尔
+newTask.task601.movie.task_movie_601_6:178 lion-king 戴皇冠的狮子王
+newTask.task601.movie.task_movie_601_9:86 musketeer 蓝衣火枪手
+newTask.task601.movie.task_movie_601_9:32 fencing-momo 击剑的么么公主
+newTask.task601.movie.task_movie_601_9:60 violet-princess 紫裙公主
+newTask.task601.movie.task_movie_601_9:107 purple-mage 紫袍法师
+newTask.task603.movie.task_movie_603_2:94 white-queen 白裙女王
+newTask.task614.movie.task_movie_614_7:394 fork-farmer 扛草叉的草帽摩尔
+newTask.task623.movie.task_movie_623_2:613 snot-bubble 吹鼻涕泡的摩尔
+newTask.task623.movie.task_movie_623_2:633 shivering-mole 发抖的摩尔
+newTask.task625.movie.task_movie_625_6:367 orb-pirate 持蓝珠的船长
+newTask.task626.movie.task_movie_626_16:182 fortune-teller 看水晶球的占卜师
+newTask.task629.movie.task_movie_629_105:30 pumpkin-suit 南瓜装摩尔
+newTask.task640.movie.task_movie_640_1:53 flower-queen 花冠仙后
+newTask.task642.movie.task_movie_642_3:91 rainbow-fairy 彩虹仙子
+newTask.task642.movie.task_movie_642_3:127 green-fairy 绿帽仙子
+newTask.task642.movie.task_movie_642_3:169 violet-fairy 紫裙仙子
+newTask.task643.movie.task_movie_643_100:81 clue-mole 找线索的摩尔
+newTask.task647.movie.task_movie_647_101:73 long-hair-momo 长发么么公主
+newTask.task660.movie.task_movie_660_102:134 running-wave 挥手奔跑的大卫
+newTask.task670.movie.task_movie_670_106:64 red-queen 红女王
+restaurant.eventResource.goods.7:15 sly-pink-face 坏笑的粉摩尔脸
+task.StarAwardsMV:254 unicycle-clown 骑独轮车的小丑
+task.task457.task457_movie_1:63 martial-mole 练武的白摩尔 2-49
+task.task463.movie_4:31 singing-momo 唱歌的么么公主
+temp.wishingof5:31 big-hammer-mole 抡大锤的摩尔
+
+== page lamu 拉姆
+mod/external/FriendBoxMain:74 lamu-ask 好奇的黄拉姆 2-87
+mod/external/CoinBookUI/newBuyBook:151 yellow-lamu 黄拉姆
+mod/game/lamuLangueTest:60 lamu-puzzled 疑惑的拉姆
+mod/external/JobUI/magicWordsB:262 detective 放大镜侦探
+mod/external/BooksUI/petShopBook:130 thunder-lamu 闪电拉姆
+mod/external/GamesSignUpPanel:473 soccer-lamu 顶球的黄拉姆 @87
+mod/external/JobUI/inductionCourseC:245 lamu-paddle 扑腾的蓝拉姆
+mod/external/JobUI/nearTowerD:45 lamu-appear 蓝拉姆出现 @35
+mod/external/JobUI/magicWords:69 yellow-flower 黄花精灵
+mod/external/JobUI/makingClothes:193 green-lamu-hop 蹦跳的绿拉姆
+mod/external/JobUI/makingClothes:363 green-hero 披风绿拉姆
+mod/external/LamuJumpGame2014Panel:24 red-lamu-hop 生气的红拉姆
+mod/external/LamuJumpGame2014Panel:44 blue-lamu-hop 生气的蓝拉姆
+mod/external/MakeSensTree:175 lamu-stretch 伸懒腰的黄拉姆
+mod/external/MoleTime/MoleQuestion:117 sad-lamu 难过的黄拉姆
+mod/external/MoleTime/MoleQuestion:131 happy-lamu 开心的黄拉姆
+mod/external/Task574Panel:105 stone-lamu 石像拉姆
+mod/external/Task636GamePanel:41 blue-leaf-lamu 蓝叶拉姆
+mod/external/Task636GamePanel:62 bunny-lamu 粉兔拉姆
+mod/external/Task636GamePanel:91 thorn-lamu 黑刺拉姆
+mod/external/Task636GamePanel:113 magic-lamu 魔法拉姆
+mod/external/Watermelon:281 dizzy-red-lamu 晕乎的红拉姆
+mod/external/Watermelon:283 dizzy-blue-lamu 晕乎的蓝拉姆
+mod/external/WeekLoginGiftPanel:35 sleeping-lamu 打盹的橙拉姆
+mod/external/WeekLoginGiftPanel:57 water-lamu 给拉姆浇水
+mod/external/bearAdvert:21 blue-lamu-chew 嚼东西的蓝拉姆
+mod/external/bearAdvert:45 leek-lamu-chew 嚼东西的黄萝卜
+mod/external/bearAdvert:120 blue-lamu-eat 瞪眼嚼的蓝拉姆
+mod/external/flyeavesgowall:146 mango-lamu 橙拉姆
+mod/external/flyeavesgowall:167 mango-slip 摔跤的橙拉姆 @12
+mod/external/getFireCup:338 rain-lamu 滴水的绿拉姆
+mod/external/task276Game:175 juggle-lamu 杂耍的蓝拉姆
+mod/external/taskMc/task10000/task10000_movie_8:46 pink-lamu 粉红拉姆
+mod/game/BeatsMain:751 cool-lamu 戴墨镜的黄花拉姆
+mod/game/JumpMatchGame:185 lamu-frozen 冻成冰块的拉姆 @29
+mod/game/JumpMatchGame:190 lamu-knocked 撞晕的草帽拉姆
+mod/game/JumpMatchGame:124 straw-hat-lamu 戴草帽的橙拉姆
+mod/game/LamuDengLadderGame:274 witch-lamu 紫巫师帽拉姆
+mod/game/LamuEvolution:341 lamu-shiver 发抖的黄拉姆
+mod/game/LamuEvolution:363 lamu-bite 吃红果的蓝拉姆
+mod/game/LamuEvolution:417 lamu-asleep 睡着的蓝拉姆
+mod/game/FoolPeopleGameMain:159 cold-lamu 瑟瑟发抖的蓝拉姆
+mod/game/MuscoviteSquare:245 bean-lamu 黑豆拉姆 5-45
+mod/game/MuscoviteSquare:267 wall-break 撞破墙的黑豆拉姆 @15 1-44
+mod/game/SaveLamu:494 lamu-burning 着火的拉姆 @4
+mod/game/SaveLamu:503 lamu-iced 冻住的拉姆 @4
+mod/game/SportsShotGame:232 ball-lamu 拖铁球的拉姆
+mod/game/blowCandleGame/Lamu:12 mustache-lamu 小胡子拉姆
+mod/game/lamuLangueTest:177 lamu-laugh 大笑的黄花拉姆
+mod/game/lamuLangueTest:197 lamu-shy 捂眼的黄花拉姆
+mod/cardGame/2/14_L:165 lamu-bounce 弹跳的黄花拉姆
+mod/cardGame/2/14_L:171 lamu-bounce-red 弹跳的红拉姆
+mod/cardGame/2/14_L:177 lamu-bounce-cyan 弹跳的青拉姆
+mod/singleGame/swf/game8:128 grit-lamu 咬牙的橙拉姆
+mod/external/BagViewPanel:418 dizzy-radish 晕乎的萝卜
+mod/external/BagViewPanel:426 radish-pop 萝卜冒出来 @8 2-52
+mod/external/BoxingGamePanel:202 red-bean 小红豆
+mod/external/JobUI/DoctorTest:87 purple-radish 紫萝卜
+mod/external/JobUI/DoctorTest:177 yellow-leek 大葱头
+mod/external/JobUI/KnockNail:218 fire-radish 火焰萝卜王
+mod/singleGame/swf/game11:68 chef-egg 戴厨师帽的白团子
+mod/external/riceBall:9 rice-ball 长眼睛的蛋
+movie.lamuFilm:15 petal-hat-lamu 花帽拉姆
+movie.lamuFilm:52 ninja-lamu 忍者拉姆
+movie.lamuFilm:74 bellflower-lamu 铃铛花拉姆
+movie.lamuKing:38 crown-lamu 皇冠黄拉姆
+movie.lamuKing:75 leafy-lamu 绿叶拉姆
+movie.lamuKing:118 sunflower-lamu 向日葵拉姆
+movie.lamuLevelMV:218 fountain-lamu 喷泉拉姆
+movie.lightTorch:47 calm-lamu 闭眼的金拉姆
+movie.momoVSputi:175 ribbon-lamu 粉色杂耍拉姆
+movie.LamuMovie:229 leaf-storm-lamu 飞叶拉姆
+movie.treeMV:22 vine-lamu 花藤拉姆
+newTask.task1022.movie.task_movie_1022_200:27 tulip-lamu 郁金香拉姆
+newTask.task601.movie.task_movie_601_1:49 sweating-pink-lamu 冒汗的粉拉姆
+newTask.task634.movie.task_movie_634_100:17 sad-pink-lamu 委屈的粉拉姆
+newTask.task636.movie.task_movie_636_3:140 hiding-bunny-lamu 捂脸的粉兔拉姆 @60
+newTask.task638.movie.task_movie_638_2:58 tomato-lamu 番茄拉姆
+newTask.task638.movie.task_movie_638_4:333 nurse-lamu 护士拉姆
+newTask.task659.movie.task_movie_659_1:43 helmet-diver-lamu 戴潜水头盔的拉姆
+restaurant.eventResource.goods.207:30 unimpressed-carrot 翻白眼的胡萝卜 @40
+searchsomething.15:36 lamu-balloons 气球拉姆礼盒
+temp.kaluola_come:33 blue-angel-lamu 蓝天使拉姆
+temp.kaluola_go:37 pink-angel-lamu 粉天使拉姆
+task.task485.movie_3:267 sweating-cube 冒汗的紫方块
+
+== page animal 动物
+main:59 sheep 粉绵羊
+main:74 chick 布丁鸡
+main:104 hedgehog 小刺猬
+main:154 calf 小奶牛
+main:164 turtle 小乌龟
+main:186 squirrel 小松鼠
+main:194 butterfly 蓝蝴蝶
+main:227 duck 小白鸭
+mod/external/AdoptBabyPanel:328 blue-bunny 蓝绒兔
+mod/external/CardLucky:57 octo-pirate 章鱼海盗
+mod/external/DogCountPanel:165 poodle 彩帽小狗
+mod/external/DogCountPanel:165 poodle-hop 蹦跳的彩帽小狗 26-57
+mod/external/DogCountPanel:165 poodle-cry 大哭的彩帽小狗 58-86
+mod/external/ExchangeCentrePanel:224 abacus-cat 打算盘的猫 2-29
+mod/external/FireGodCupLeadPanel:55 pink-firefly 粉萤火虫
+mod/external/HappySecretPlaceGamePanel:29 pegasus 小天马
+mod/external/LionDancePanel:26 lion-dance 舞狮
+mod/external/LamuDrivePigPanel:144 blue-pig 蓝天猪
+mod/external/MonkeyStackedPanel:163 lion 狮子
+mod/external/MotherHunterPanel:275 viking-penguin 维京企鹅
+mod/external/RunAwayUi:71 shrimp 大虾
+mod/external/StrangeCatKillingPanel:107 blue-cat 蓝纹猫
+mod/external/Task388Panel:75 piglet 打呼的小猪
+mod/external/TeachersDayFireflyActionPanel:74 firefly 萤火虫
+mod/external/TrainersContestPropagandaApp:75 cat-dancer 草裙猫
+mod/external/TwelveAnimals:341 cow 花奶牛
+mod/external/ZillionairePanel:187 calico 小花猫
+mod/external/blackCatOk:24 angry-cat 炸毛的黑猫 2-15
+mod/external/breed:73 poodle-hat 贵宾犬
+mod/external/pigRunForward/1593041:28 butterfly-pig 蝴蝶猪
+mod/external/superPigGameMain:135 cowboy-pig 牛仔猪 2-70
+mod/external/taskMc/task332/task332Npc2:51 peacock 白孔雀
+mod/external/taskMc/task373/task373_movie_2:123 cloud-pig 驾云的黑猪
+mod/external/taskMc/task370/task370MC3:22 flying-pig 飞天小猪
+mod/external/taskMc/task376/task376_movie_1:136 gold-pig 金猪
+mod/external/taskMc/task378/task378_movie_1:38 fire-pig 火焰猪
+mod/external/taskMc/taskVip190/Task190SWF:124 starfish 海星
+mod/game/HitCake:78 rabbit-hammer 兔子敲锤 2-16
+mod/game/cardgame_res/zhangyu:146 octopus 喷水的章鱼
+mod/game/deerGoHome/deerGoHome:40 deer 蹦跳的小鹿
+mod/external/AdoptBabyPanel:34 royal-bee 皇冠小蜜蜂
+mod/external/AdoptBabyPanel:83 cloud-sheep 白云绵羊
+mod/external/AngelEggMain:128 purple-bird 紫翼鸟
+mod/external/CatchFishGamePanel:79 goldfish 金鱼
+mod/external/CatchFishGamePanel:62 goldfish-blue 蓝金鱼
+mod/external/CatchFishGamePanel:70 goldfish-pink 粉金鱼
+mod/external/FishGamePanel:60 clownfish 小丑鱼
+mod/external/FishGamePanel:100 yellow-fish 小黄鱼
+mod/external/FishGamePanel:157 mangosteen-fish 山竹鱼
+mod/external/FishGamePanel:189 cabbage-fish 白菜鱼
+mod/external/FishGamePanel:219 corn-fish 玉米鱼
+mod/external/FishGamePanel:252 pitaya-fish 火龙果鱼
+mod/external/FishGamePanel:381 monster-fish 花头怪鱼
+mod/external/GoldfishMazeActyPanel:83 lobster 小龙虾
+mod/external/JobUI/magicWordsB:198 black-cat 黑猫
+mod/external/JobUI/magicWordsB:204 frog 大青蛙
+mod/external/JobUI/magicWordsB:218 purple-parrot 紫胖鸟
+mod/external/LWeightTest:22 little-chick 拍翅膀的小鸡
+mod/external/LWeightTest:97 duckling 东张西望的小鸭
+mod/external/LamuDrivePigPanel:90 pink-pig 粉猪
+mod/external/LionDancePanel:25 lion-head-gold 金狮头
+mod/external/LionDancePanel:30 lion-head-red 红狮头
+mod/external/LionDancePanel:31 lion-dance-red 红舞狮
+mod/external/MoleAttackGame:73 squirrel-pop 松鼠冒出来 @18 2-52
+mod/external/pigRunForward/chooseUI:31 pirate-pig 海盗小猪
+mod/external/MotherHunterPanel:162 crow-captain 乌鸦船长
+mod/external/MotherHunterPanel:251 penguin-dad 企鹅大叔
+mod/external/MotherHunterPanel:312 dizzy-penguin 晕乎的企鹅
+mod/external/TaskCatAlienGame:35 white-cat 白猫 2-13
+mod/external/TeachersDayButterflyActionPanel:60 violet-butterfly 蓝紫蝴蝶
+mod/external/TwelveAnimals:185 elephant 冒头的小象 @18
+mod/external/TwelveAnimals:198 green-frog 冒头的青蛙 @18
+mod/external/TwelveAnimals:210 leopard 冒头的小豹子 @18
+mod/external/WildAnimalQuiz:71 hamster-pig 粉团猪
+mod/external/WildAnimalQuiz:82 egg-penguin 蛋壳小企鹅
+mod/external/WildAnimalQuiz:120 polar-bear 背带裤白熊
+mod/external/WildAnimalQuiz:123 panda 熊猫
+mod/external/angelFight/AngelFightMasterAndDisciple:132 tiger-glow 发光的小白虎
+mod/external/blackCatOk:23 fierce-cat 凶巴巴的黑猫
+mod/external/blackCatOk:63 cat-nap 打盹的黑猫
+mod/external/blackCatOver:98 black-cat-hi 招呼人的黑猫
+mod/external/breed:27 glasses-rabbit 戴眼镜的白兔
+mod/external/breed:88 poodle-gray 戴贝雷帽的灰贵宾
+mod/external/exeModule/201308/movie4:41 egg-bear 小团子变白熊 @60
+mod/external/exeModule/201308/movie5:52 air-pump 给小猪打气 @42
+mod/external/exeModule/grigFight:111 cricket 蛐蛐
+mod/external/niu/niu1351075:30 cow-front 卷毛奶牛
+mod/external/niu/niu1351075:437 cow-hungry 想吃草的奶牛
+mod/external/niu/niu1351075:596 cow-cry 委屈的奶牛
+mod/external/niu/niu1351075:662 cow-brush 刷毛的奶牛
+mod/external/niu/niu1351075:804 cow-eat 吃草的奶牛
+mod/external/niu/niu1351075:386 cow-nap 吐泡泡打盹的奶牛
+mod/external/niu/niu1351075:716 cow-ears 竖耳朵的奶牛
+mod/external/niu/BreedCattle:184 cow-walk 走路的奶牛
+mod/external/niu/bg1351065:144 sleepy-ladybug 打盹的瓢虫
+mod/external/pigRunForward/1593038:18 horn-pig 长角的蓝猪
+mod/external/pigRunForward/chooseUI:114 galaxy-pig 星空猪
+mod/external/superPigGameMain:159 cowboy-pig-face 喘气的牛仔猪 2-76
+mod/external/taskMc/task376/task376_movie_1:145 lightning-pig 闪电猪
+mod/external/taskMc/task376/task376_movie_1:154 clover-pig 梅花猪
+mod/external/taskMc/task378/task378_movie_1:79 white-pig 白翅膀小猪
+mod/external/taskMc/task378/task378_movie_1:98 patch-pig 花斑猪
+mod/external/taskMc/task378/task378_movie_2:14 mouse-pig 蓝鼠猪
+mod/external/taskMc/taskVip190/Task190SWF:93 whale-spit 吐贝壳的小鲸 @9
+mod/external/tou:84 lobster-clown 跳舞的龙虾小丑 20-78
+mod/game/DubaiPilotGame:384 ice-pig 冰鲸猪
+mod/game/DungBeetleGame:54 beetle-walk 爬行的甲虫
+mod/game/DungBeetleGame:275 green-turtle 眨眼的小绿龟
+mod/game/FindBlackCatGamePanel:143 cat-yarn 玩毛线的黑猫 1-90
+mod/game/FishGame:62 pufferfish 河豚
+mod/game/FishGame:76 angler-fish 灯笼鱼
+mod/game/FishGame:87 angel-fish 神仙鱼
+mod/game/FishGame:120 robo-fish 机器鱼
+mod/game/FreshMilk:129 flower-cow 簪花奶牛
+mod/game/ICStore:687 blue-croc 开心的蓝鳄鱼 2-16
+mod/game/ICStore_kfc:628 bear-cheer 欢呼的白熊 @30
+mod/game/ICStore_kfc:611 bear-angry 生气的白熊 @30
+mod/game/IcingGame:194 pink-octopus 小粉章鱼 2-17
+mod/game/KulaTreasureHunt:495 yellow-flounder 黄胖鱼
+mod/game/PigCaiQuan:132 elephant-pig 蓝象猪
+mod/game/PigCaiQuan:217 shiny-pig 亮晶晶的金斑猪
+mod/game/cardgame_res/Gesila:48 jellyfish 水母
+mod/game/SpoutGame:96 pale-jellyfish 透明水母
+mod/game/Travelmanor/NewLevel2:258 violet-bird 紫小鸟
+mod/game/Travelmanor/NewLevel5:70 winged-pig 拍翅膀的小猪
+mod/game/Travelmanor/NewLevel5:77 winged-duck 拍翅膀的小鸭
+mod/game/bird:17 crow 乌鸦起飞
+mod/game/bird:136 rainbow-bird 彩羽大鸟
+mod/game/dingpipi_HSL:288 bear-hop 蹦跳的背带裤白熊
+mod/game/dingpipi_HSL:351 purple-frog 吐泡泡的紫蛙
+mod/game/dingpipi_HSL:477 bear-girl 蹦跳的粉裙白熊
+mod/game/dragonfly:107 blue-fat-bird 蓝胖鸟
+mod/game/lamuLangueTest:107 duck-scream 大叫的小鸭
+mod/game/rocket:272 crow-cute 飞翔的小乌鸦
+mod/house/miller2:52 deer-sleigh 拉金币车的小鹿
+mod/newAngelPark/newAngelPark:179 winged-bug 拍翅膀的小飞虫
+mod/pig/PigUI:30 angel-pig 透明天使猪
+mod/pig/machineNewHand:403 fortune-pig 穿福字袍的猪
+mod/singleGame/icon/peoplevip1:167 little-crab 横着走的小螃蟹
+mod/singleGame/swf/game1:47 shark 张嘴的鲨鱼 2-20
+mod/singleGame/swf/game1:164 pearl-shell 开合的珍珠贝
+mod/singleGame/swf/game1:251 ice-fish 冰鱼
+mod/singleGame/swf/game11:295 pig-idea 有主意的牛仔猪 @29
+mod/singleGame/swf/game3:242 rabbit-carrot 抱胡萝卜的兔子 1-12
+mod/singleGame/swf/game4:443 pig-rider 骑猪的蜜蜂女孩
+mod/singleGame/swf/game5:94 dj-croc 打碟的蓝鳄鱼
+mod/singleGame/swf/game5:350 croc-dance 跳舞的蓝鳄鱼
+mod/external/TwelveAnimals:330 zodiac-rat 生肖鼠
+mod/external/TwelveAnimals:351 zodiac-tiger 生肖虎
+mod/external/TwelveAnimals:354 zodiac-rabbit 生肖兔
+mod/external/TwelveAnimals:359 zodiac-dragon 生肖龙
+mod/external/TwelveAnimals:373 zodiac-snake 生肖蛇
+mod/external/TwelveAnimals:380 zodiac-horse 生肖马
+mod/external/TwelveAnimals:393 zodiac-goat 生肖羊
+mod/external/TwelveAnimals:396 zodiac-monkey 生肖猴
+mod/external/TwelveAnimals:399 zodiac-rooster 生肖鸡
+mod/external/TwelveAnimals:402 zodiac-dog 生肖狗
+mod/external/TwelveAnimals:410 zodiac-pig 生肖猪
+intrswf.LamuDrivePigs:174 swirl-pig 绿纹猪
+intrswf.LamuDrivePigs:181 maple-pig 枫叶猪
+intrswf.LamuDrivePigs:187 star-pig 星尾紫猪
+intrswf.house161294:31 penguin-eat 喝汤的企鹅
+movie.TamePigGame:413 pig-hungry 肚子饿的蓝象猪
+movie.TamePigGame:427 pig-thirsty 口渴的蓝象猪
+movie.TamePigGame:485 pig-bath 洗澡的蓝象猪 @55
+movie.TamePigGame:606 pig-dumbbell 举哑铃的蓝象猪
+movie.TamePigGame:623 pig-happy 蹦跳的蓝象猪
+movie.TamePigGame:536 pig-sick 生病的蓝象猪
+movie.TamePigGame:890 pig-asleep 睡着的福猪 41-86
+movie.christmasTrailer:366 sleigh-bear 坐雪橇的小熊
+movie.mermaid_movie_5:9 swordfish 蓝剑鱼
+movie.mermaid_movie_5:17 swordfish-pink 粉紫剑鱼
+newTask.task10004.task_movie_618_201:87 penguin-hop 蹦跳的头巾企鹅
+newTask.task1023.movie.task_movie_1023_104:32 gold-fox 金毛小狐
+newTask.task1024.movie.task_movie_1024_101:152 snail 打盹的蜗牛
+newTask.task511.movie.task_movie_511_201:42 fish-rider 骑黄鱼的小鸭
+newTask.task522.movie.task_movie_522_6:109 blue-moth 蓝翅小蝶
+newTask.task535.movie.task_movie_535_2:29 grazing-sheep 吃草的绵羊
+newTask.task547.movie.task_movie_547_7:262 wooden-duck 会动的木鸭
+newTask.task562.movie.task_movie_562_1:287 sheep-flock 一群小羊
+newTask.task571.movie.task_movie_571_100:55 lamp-bird 顶灯泡的黑鸟
+newTask.task599.movie.task_movie_599_200:103 worried-bunny 担心的小兔
+newTask.task618.movie.task_movie_618_103:413 akimbo-penguin 叉腰的头巾企鹅
+newTask.task626.movie.task_movie_626_16:59 toucan 大嘴鸟
+newTask.task622.movie.task_movie_622_2:645 cold-sweat-penguin 冒冷汗的企鹅
+newTask.task622.movie.task_movie_622_6:143 cake-penguin 端蛋糕的企鹅
+newTask.task625.movie.task_movie_625_6:402 saber-penguin 拿弯刀的维京企鹅
+newTask.task633.movie.task_movie_633_6:97 sleepy-owl 打盹的紫胖鸟
+newTask.task639.movie.task_movie_639_103:29 carrot-bee 戴护目镜的胡萝卜蜂
+newTask.task639.movie.task_movie_639_103:48 purple-bear 紫毛大熊
+newTask.task650.movie.task_movie_650_5:47 pink-butterfly 粉翅蝴蝶虫
+newTask.task652.movie.task_movie_652_100:271 amethyst-bunny 紫晶兔
+newTask.task669.movie.task_movie_669_4:21 three-sheep 三只小羊
+siren.swf.1633045:65 drum-octopus 敲鼓的财神章鱼
+task.SendMomoTask:139 octopus-officer 戴警帽的章鱼
+task.FuBoatTask:185 octopus-swim 水里的章鱼海盗
+task.task10004.changeMovie:13 momo-pig 么么猪
+task.task309:42 drum-bear 敲礼鼓的白熊
+task.HeroPKMonsterTaskUI:103 smiling-caterpillar 戴花笑的紫毛虫
+task.HeroPKMonsterTaskUI:84 sad-caterpillar 委屈的紫毛虫
+temp.map08:127 cheese-mouse 推奶酪的白鼠
+
+== page monster 怪物精灵
+ui:7101 goo 黑泥怪
+mod/external/BlackAngel:197 wizard-mushroom 魔法帽蘑菇
+mod/external/BooksUI/angelGuideBook:222 mushroom 花蘑菇
+mod/external/ChallengeJchPanel:61 flame-tiger 烈焰剑齿虎
+mod/external/LWeightTest:112 soot 黑毛球
+mod/external/MolingHalloweenActPanel:48 pumpkin-lord 南瓜爵士
+mod/external/Task638GamePanel:76 blueberry 蓝莓精灵
+mod/external/exeModule/201308/spaceTimeGame:155 red-dragon 红翼龙
+mod/game/GamePanelObserver:27 baby-dragon 小黑龙
+mod/game/cardgame_res/RlinDragon:48 spike-dragon 红刺龙 2-57
+mod/game/cardgame_res/yezhu:183 boar-chief 野猪酋长
+mod/game/cardgame_res/WDragon:125 water-dragon 水蓝龙
+mod/game/cardgame_res/aolunduo:114 purple-puff 紫绒怪
+mod/game/cardgame_res/betbige:54 flower-imp 花妖
+mod/game/cardgame_res/betqiuqiu:62 dizzy-monster 晕乎乎的怪兽 2-95
+mod/external/RobotGame:117 robot 机器人
+mod/external/QuestionAndAnswer:56 sleepy-book 打盹的书
+mod/external/XihaBook:53 happy-book 笑眯眯的书
+mod/external/AdoptBabyPanel:60 blue-blob 蓝团子
+mod/external/AdoptBabyPanel:168 pink-drop 粉水滴
+mod/external/AdoptBabyPanel:213 pink-bud 粉花菇
+mod/external/Bibabo:74 potion-bot 药水瓶精灵
+mod/external/BigTreeMain:38 old-tree 老树爷爷
+mod/external/BlackAngel:80 green-imp 绿角怪
+mod/external/BlackAngel:88 red-imp 红角怪
+mod/external/BoxingGamePanel:150 boar-general 野猪大将
+mod/external/EllioneGame:33 water-drop 害羞的水滴
+mod/external/KFCPlateARKGame:104 stone-golem 石头机器人
+mod/external/LamuVsMinisterGame:41 slime-boss 绿胶大怪
+mod/external/LongEggMain:73 black-wyrm 黑龙
+mod/external/Main:172 armor-beast 狂奔的甲兽
+mod/external/MazeGamePanel:40 thorn-beast 黑刺兽
+mod/external/MonoplayOnePeoplePanel:696 water-ghost 水幽灵
+mod/external/NewAngelIncubationPanel:369 egg-shock 触电的蛋 @50
+mod/external/NewAngelIncubationPanel:491 egg-love 开心的蛋
+mod/external/NewAngelIncubationPanel:542 egg-grumpy 生气的蛋
+mod/external/RescueLumaPanel:420 bunny-ghost 臭脸小幽灵
+mod/external/SaveSirenPanel:50 germ-gold 黄病菌
+mod/external/SaveSirenPanel:77 germ-green 绿病菌
+mod/external/TidePanel:57 germ-red 红病菌
+mod/external/TidePanel:93 germ-purple 紫手怪
+mod/external/SimpleBattle:599 flower-bell 花帽精灵
+mod/external/SpoofMatchRewardPanel:90 gift-monster 礼盒怪
+mod/external/StrangeMachine:176 pig-machine 冒泡的绿猪机器
+mod/external/ThrowKnifePanel:62 aqua-monster 蓝水怪
+mod/external/exeModule/201311/task627movie28:24 thorn-ball 刺球怪
+mod/game/CullFruit:356 orange-wisp 黄色小幽灵
+mod/game/DungBeetleGame:279 carrot-tree 举手的胡萝卜怪
+mod/game/FightGhostGameMain:92 pumpkin-lamp 南瓜小灯
+mod/game/FightGhostGameMain:251 pumpkin-sprite 笑眯眯的南瓜
+mod/game/FindBlackCatGamePanel:38 green-ghost 坏笑的绿幽灵
+mod/game/FindCrystalGame:84 wizard-book 戴巫师帽的书
+mod/game/FishGame:448 ink-blob 蠕动的墨团
+mod/game/Flying:57 eye-bat 独眼蝙蝠
+mod/game/GuessGame:13 skull-candle 骷髅蜡烛
+mod/game/GuessGame:38 red-book-bored 没精神的红皮书
+mod/game/GuessGame:56 red-book-stare 瞪眼的红皮书
+mod/game/HalloweenGame:326 grin-pumpkin 咧嘴南瓜灯
+mod/game/HalloweenGame:288 angry-pumpkin 生气的南瓜灯
+mod/game/PowerBattle:113 crying-carrot 大哭的胡萝卜
+mod/game/WisdomCompete:158 grin-carrot 咧嘴的胡萝卜 2-27
+mod/game/WisdomCompete:168 crying-peach 大哭的桃子怪
+mod/game/WisdomCompete:214 sea-maid 委屈的水草娃娃
+mod/game/cardgame_res/FrankDragon:254 twin-dragon 双头红龙
+mod/game/cardgame_res/Gesila:320 spike-back 蓝棘恐龙
+mod/game/cardgame_res/SuperZiDragon:106 violet-dragon 紫色长龙
+mod/game/cardgame_res/betbianfu:28 yellow-bat 大笑的黄蝙蝠 2-39
+mod/game/cardgame_res/bianfu:209 purple-bat 飞舞的紫蝙蝠 2-15
+mod/game/cardgame_res/bige:87 pink-imp 粉花妖
+mod/game/cardgame_res/qiuqiu:110 blue-monster 冒火花的蓝怪兽
+mod/game/cardgame_res/betslm:33 yellow-eye 独眼黄怪 2-39
+mod/game/cardgame_res/slm:34 green-eye 独眼绿怪 2-39
+mod/game/cardgame_res/bigEye:49 mushroom-beast 红蘑菇怪 2-97
+mod/game/cardgame_res/dragon:347 orange-dragon 橙色飞龙
+mod/game/cardgame_res/fish:19 blue-fat-fish 蓝胖鱼怪 2-70
+mod/game/cardgame_res/nianyu:81 catfish 大笑的鲶鱼怪 2-64
+mod/game/dingpipi_HSL:398 leaf-chief 晃肉串的叶子怪
+mod/game/dragonfly:745 green-dino 绿甲小恐龙
+mod/game/tthinice:778 frog-dance 跳舞的青蛙怪
+mod/game/tthinice:789 tophat-chick 戴礼帽的小黄怪
+mod/game/weeding/weedingGame:7 orange-fuzz 蹦跳的橙毛球
+mod/game/weedingGame:110 bush-monster 横着走的灌木怪
+mod/game/weedingGame:72 grass-monster 咬牙的草怪
+mod/game/weedingGame:24 ginseng 人参怪
+mod/external/taskMc/task336/task336MC3:551 bamboo-shoot 变脸的竹笋
+mod/game/ChineseChess:47 chess-black 黑棋子笑脸
+mod/game/ChineseChess:54 chess-red 红棋子笑脸
+mod/game/ChineseChess:308 chess-cry 委屈的红棋子
+mod/external/JobUI/Contact2:218 purple-wizard 紫巫师帽蘑菇 2-64
+mod/external/JobUI/magicWordsB:188 yellow-hand 黄手掌精灵
+mod/external/PokeBubblesPanel:75 cube-flower 方头黄花怪
+newTask.activity.10_1_moon_1:73 mooncake-warrior 插羽毛的月饼怪
+newTask.task10008.task_movie_10008_2:38 stone-ghost 戴红帽的小石像
+newTask.task1019.movie.task_movie_1019_1:50 snapdragon 紫色食人花
+newTask.task1019.movie.task_movie_1019_5:197 mood-face 变脸的褐色怪脸
+newTask.task1019.movie.task_movie_1019_5:198 smile-blossom 咧嘴笑的花脸
+newTask.task1019.movie.task_movie_1019_5:292 snake-grass 吐舌头的蛇草
+newTask.task1020.movie.task_movie_1020_2:33 blue-fish-monster 张嘴的蓝鱼怪
+newTask.task1021.movie.task_movie_1021_5:246 pine-professor 戴眼镜的松树爷爷
+newTask.task1022.movie.task_movie_1022_200:62 note-dragon 音符小白龙
+newTask.task1022.movie.task_movie_1022_200:69 note-imp 音符小怪
+newTask.task1024.movie.task_movie_1024_103:36 rose-singer 唱歌的玫瑰妖
+newTask.task1024.movie.task_movie_1024_2:61 cactus-ball 顶红果的黑刺球
+newTask.task1027.movie.task_movie_1027_1:92 winged-horse 飞翼天马
+newTask.task1027.movie.task_movie_1027_4:52 gold-lion 黄金狮兽
+newTask.task512.movie.task_movie_512_13:173 puff-ball 鼓气的紫团子
+newTask.task512.movie.task_movie_512_8:38 bandage-ball 绷带团子
+newTask.task515.movie.task_movie_515_1:24 flower-cactus 顶花的刺球
+newTask.task536.movie.task_movie_536_6:54 question-mushroom 问号蘑菇
+newTask.task546.movie.task_movie_546_100:122 egg-happy-cyan 开心的青蛋
+newTask.task546.movie.task_movie_546_100:192 egg-happy-purple 开心的紫蛋
+newTask.task546.movie.task_movie_546_100:210 egg-happy-thorn 开心的刺蛋
+newTask.task548.movie.task_movie_548_102:63 white-sprite 白色小精灵
+newTask.task555.movie.task_movie_555_102:198 lava-knight 熔岩战士
+newTask.task555.movie.task_movie_555_102:594 pink-jelly 粉水母精灵
+newTask.task556.movie.task_movie_556_8:74 phoenix-chick 火凤雏
+newTask.task559.movie.task_movie_559_4:218 little-fire-dragon 小火龙
+newTask.task559.movie.task_movie_559_6:303 one-eye-mecha 独眼机甲
+newTask.task559.movie.task_movie_559_6:316 rock-giant 石头巨人
+newTask.task560.movie.task_movie_560_2:146 sleepy-sprite 睡着的小精灵
+newTask.task563.movie.task_movie_563_200:66 red-mane-beast 红鬃神兽
+newTask.task568.movie.task_movie_568_100:40 smug-red-orb 得意的红角怪
+newTask.task568.movie.task_movie_568_100:89 stubborn-green-orb 不服气的青果怪
+newTask.task568.movie.task_movie_568_100:112 pink-orb-blink 眨眼的粉果怪
+newTask.task568.movie.task_movie_568_101:29 scholar-pink-orb 戴博士帽的粉果怪
+newTask.task574.movie.task_movie_574_101:434 heart-eyes-orb 爱心眼的青果怪
+newTask.task568.movie.task_movie_568_102:118 trident-blob 举叉子的蓝焰怪
+newTask.task569.movie.task_movie_569_6:235 wand-furry 挥仙棒的粉毛怪
+newTask.task599.movie.task_movie_599_4:30 iron-scorpion 机械蝎子
+newTask.task629.movie.task_movie_629_105:27 waving-red-ball 挥手的红球怪
+newTask.task633.movie.task_movie_633_2:72 many-eyed-slime 多眼粉胶怪
+newTask.task633.movie.task_movie_633_2:78 big-mouth-purple 大嘴紫怪
+newTask.task641.movie.task_movie_641_4:71 shadow-warrior 暗影武士
+newTask.task665.movie.task_movie_665_4:257 ghost-row 一排小幽灵
+task.hitMomojun:31 weeping-berry 喷泪的紫果子
+task.saveMomojun:21 dizzy-fruit 晕乎的青果子
+task.task10006.task10006_movie_1:25 fire-dino 火焰恐龙
+task.task10006.task10006_movie_1:125 jade-dino 翠甲火龙 2-15
+task.task468.task468_movie_8:95 white-dragon 展翅的白龙
+newTask.task587.movie.task_movie_587_3:128 dragon-rider 骑紫龙喷火
+newTask.task10004.ice_dingpipi:261 baby-pink-dragon 泪汪汪的小粉龙
+
+== page plant 花草天气
+mod/external/MakeSensTree:181 flower-pop 变出一朵花 @10
+mod/external/DazzlePanel:174 lotus 莲花
+mod/external/exchangeUI/hanqingBook:38 fruit-tree 挂果的树
+mod/external/CatchFlowerGame:64 pink-lotus 粉荷花
+mod/external/GoldfishMazeActyPanel:232 seaweed 海草
+mod/external/KiteFlyingTogetherGame:256 dandelion 蒲公英
+mod/external/MakeSensTree:70 tree-grow 大树长叶 @48 2-48
+mod/external/MakeSensTree:161 pink-flower 弹一下的粉花 @15 2-15
+mod/external/MakeSensTree:270 spinning-flower 转动的粉花
+mod/external/exeModule/201309/divine0:93 rose-fall 掉花瓣的玫瑰 @13 2-26
+mod/external/exeModule/201309/divineMovie2:15 carrot-field 拔萝卜
+mod/external/niu/bg1351065:139 potted-flower 盆里的小花
+mod/external/taskMc/task10000/task10000_movie_4:66 white-flower 转动的白花
+mod/external/taskMc/task10000/task10000_movie_8:18 daisy-bush 小白花丛
+mod/external/taskMc/task10000/task10000_movie_8:34 pink-lily 粉百合
+mod/external/taskMc/task372/task372_movie_1:41 smile-flower 发光的花脸
+mod/game/CullFruit:84 glow-berry 发光的红莓
+mod/game/CullFruit:396 glow-apple 发光的青苹果
+mod/newAngelPark/newAngelPark:112 singing-flower 唱歌的花
+mod/singleGame/swf/game3:337 eggplant-grow 茄子长大 @15
+mod/singleGame/swf/game3:420 watermelon-grow 藤上结西瓜 @20
+mod/singleGame/swf/game3:461 tomato-grow 番茄长大 @13
+mod/external/niu/BreedCattle:197 seed-and-water 播种浇水 @110
+mod/external/MakeSensTree:107 watering-can 洒水壶 2-89
+mod/external/MakeSensTree:112 fertilizer 撒养料 2-91
+mod/singleGame/swf/game4:594 scarecrow 稻草人
+mod/external/MakeSensTree:102 smiling-sun 笑脸太阳 2-14
+newTask.task1020.movie.task_movie_1020_2:12 blue-mushroom 发光的蓝蘑菇
+newTask.task1027.movie.task_movie_1027_3:27 violet-flower 摇曳的紫花
+newTask.task512.movie.task_movie_512_1:12 blink-cloud 眨眼的白云
+newTask.task547.movie.task_movie_547_15:230 star-fern 星星蕨苗
+newTask.task547.movie.task_movie_547_7:243 vase-bloom 花瓶开花 @34 2-34
+task.rabbitMC:34 thunder-cloud 打雷的兔子云
+task.rabbitMC:86 rain-cloud 下雨的兔子云
+task.task10006.task10006_mc_6:35 purple-coral 冒泡的紫珊瑚 3-235
+
+== page food 吃喝瓶罐
+mod/external/FantasyHouseMain:78 potion-pour 倒药水 @62
+mod/external/HotRicePanel:132 hotpot 煮火锅 @30
+mod/external/exeModule/cleanUp:194 tap 水龙头放水 @10
+mod/external/taskMc/task10001/task10001_movie_1:18 hat-cake 帽子变蛋糕 @20
+mod/external/LoveParentsBreakFastGame:83 toaster 面包机 2-12
+mod/external/Task1025Panel:100 clay-pot 冒烟的陶罐
+mod/game/BakeBread:216 millstone 石磨
+mod/game/KFCMakeFood:80 blender 榨汁机
+mod/external/CoinBookUI/CHomeBuyBook:445 honey-dipper 蜂蜜棒
+mod/external/JobUI/magicWordsB:195 teapot 茶壶
+mod/external/KFCMakeHamburgPanel:263 slice-tomato 切番茄 @50 2-98
+mod/game/BakeBread:57 steamer 冒气的蒸笼
+mod/game/BakeBread:223 dough-mill 搅面的木棍
+mod/game/KFCMakeFood:94 milk-pour 倒牛奶 @40 2-50
+mod/game/KFCMakeFood:274 juice-pour 倒橙汁 @40 2-51
+mod/game/dowork:321 coffee-pour 倒咖啡 10-28
+mod/game/ICStore:73 oven-machine 自动烤箱 1-65
+mod/game/ICStore_kfc:98 dessert-machine 甜品机 1-65
+mod/game/Docake:153 candy-jar 倒糖果罐 @12 5-18
+mod/external/MapJobGame/RCMain:88 flask-mix 烧瓶冒烟 @92 1-98
+mod/external/BackToYouthGamePanel:77 test-tube 倒试管 @14
+mod/colorEditor/colorEditor:55 paint-red 红颜料瓶 @16
+mod/colorEditor/colorEditor:76 paint-green 绿颜料瓶 @16
+mod/colorEditor/colorEditor:89 paint-blue 蓝颜料瓶 @16
+mod/game/momoKart:961 banana 跳动的香蕉
+mod/game/momoKart:812 ice-cube 跳动的冰块
+newTask.task10009.task_10009_100:140 cake-glow 发光的蛋糕
+
+== page thing 物件
+top:57 lottery 扭蛋 @10
+ui:1994 wand 魔杖
+mod/external/DivineMainPanel:54 shuffle 塔罗洗牌 @10
+mod/external/BooksUI/ExplainBook:157 book-open 翻开书 @24
+mod/external/CatchFishGamePanel:48 net 捞一网 @8
+mod/external/ContinuousSignPanel:60 firecracker 放鞭炮 @6
+mod/external/HalloweenBoxPanel:104 halloween-box 万圣礼盒 @30
+mod/external/JobUI/KnockNail:146 mallet 木锤敲下 @22 19-52
+mod/external/JobUI/SevenGame9:55 fist 猜拳 @20
+mod/external/JoinSportUI:56 gacha-machine 扭蛋机 @10
+mod/external/Map231Decrypt:73 unlock 打开锁 @70
+mod/external/PresentGift:102 give-gift 送礼物 @20
+mod/external/WeekendPoker:115 gold-card 翻开金卡 @12
+mod/external/buildCard:25 bank-bag 钱袋弹出来 @31 2-31
+mod/external/ghostClothGame:40 scissors 剪刀剪一圈 @16
+mod/external/movie3:34 jack-lantern 南瓜灯落地 @20
+mod/external/taskMc/task377/task377MC5:66 gift-open 打开礼盒 @20
+mod/game/twoManGame:151 stone-door 石门升起 @16 2-29
+mod/external/AbbeyMemoirsPanel:42 gold-dice 金骰子
+mod/external/DiaryBook:116 gold-feather 金羽毛
+mod/external/GoodOmensPanel:25 fortune-sticks 摇签筒
+mod/external/HaHaBoxType2:8 coin-shine 闪亮的金币
+mod/external/MonoplayOnePeoplePanel:148 candle 蜡烛
+mod/external/NewAngelBigBallPanel:59 winged-ball 爱心飞球
+mod/external/RainbowActivityPanel:78 joker-box 小丑礼盒
+mod/external/SuperLahmDemonstrate:710 red-star 红星星
+mod/external/WildAnimalQuiz:227 scale 天平 1-41
+mod/external/exeModule/makeCake:192 drum 跳跳鼓
+mod/external/godGiftPanel:43 lucky-bag 金福袋
+mod/external/taskMc/task375/task375MC3:41 drift-bottle 漂流瓶
+mod/external/taskMc/task477/task477_movie_2:3 gift-shake 晃动的礼盒
+mod/game/ChristmasTreeProduction:33 winged-basket 会飞的果篮 3-32
+mod/game/PaperCranesGameMain:216 paper-crane 千纸鹤
+mod/game/Travelmanor/NewLevel2:141 m-badge 摩尔徽章
+mod/external/AutumnGiveGiftPanel:103 exp-gift 经验礼盒
+mod/external/BagViewPanel:99 winged-star 带翅膀的星星 2-49
+mod/external/AngelEggMain:24 winged-egg 带翅膀的蛋
+mod/external/AngelEggMain:63 gold-egg 金翅膀蛋
+mod/external/ChristmasAngelLotteryPanel:68 chest-beans 宝箱开出摩尔豆
+mod/external/ChristmasAngelLotteryPanel:45 chest-next 宝箱进入下一关
+mod/external/CoinBookUI/CHomeBuyBook:230 wizard-closet 巫师帽小柜
+mod/external/DiceGame201404Panel:64 dice-spin 晃动的骰子
+mod/external/DriftBottlePanel:41 wish-bottle 许愿瓶 2-89
+mod/external/FlightControlBuyPanel:21 crystal-sword 闪光的水晶剑
+mod/external/GroupPaper:94 lotus-lantern 荷花灯亮起 @34
+mod/external/GroupPaper:111 bunny-lantern 兔子花灯亮起 @34
+mod/external/GroupPaper:127 palace-lantern 宫灯亮起 @34
+mod/external/HaHaBoxType2:27 winged-chest 带翅膀的宝箱 21-101
+mod/external/HalloweenBoxPanel:120 ghost-box 幽灵礼盒 @100
+mod/external/HotCupTurntableMain:9 flame-wheel 火焰轮盘 2-25
+mod/external/HotRushroom:17 pencil 写字的铅笔
+mod/external/JobUI/SevenGame59:72 santa-hat 圣诞帽 2-23
+mod/external/JobUI/inductionCourseC:44 barrel-roll 滚木桶
+mod/external/JobUI/magicWordsB:192 magic-book 魔法书
+mod/external/JobUI/magicWordsB:201 wizard-hat 巫师帽
+mod/external/JobUI/magicWordsB:225 flying-carpet 飞毯
+mod/external/LamuSportsGainSuitPanel:50 roll-1 掷出一点 @49
+mod/external/LamuSportsGainSuitPanel:55 roll-2 掷出两点 @49
+mod/external/LamuSportsGainSuitPanel:60 roll-3 掷出三点 @49
+mod/external/LamuSportsGainSuitPanel:65 roll-4 掷出四点 @49
+mod/external/LamuSportsGainSuitPanel:70 roll-5 掷出五点 @49
+mod/external/LamuSportsGainSuitPanel:75 roll-6 掷出六点 @49
+mod/external/MakeBureau:68 saw 锯子 2-75
+mod/external/MonoplayOnePeoplePanel:376 dice-purple 滚动的紫骰子
+mod/external/PetFlyGame:103 propeller 螺旋桨 1-14
+mod/external/PetFlyGame:170 bamboo-copter 竹蜻蜓 @1
+mod/external/ReviewGalleryPanel:420 scroll-quill 卷轴和羽毛笔
+mod/external/SnakeGamepanel:172 pinwheel 风车
+mod/external/Task388Panel:51 water-bucket 倒水的木桶
+mod/external/Task388Panel:113 broom 扫把 @40
+mod/external/TreeGhostMainPanel:63 bubble-cracker 泡泡里的爆竹
+mod/external/Unite:221 red-gate 红绸门挂起 @59 2-59
+mod/external/WillLibao:179 chest-shake 晃动的大礼包
+mod/external/closeReview2008Do:60 cloud-book 踩云的书
+mod/external/exeModule/201309/divineIntroPanel:98 bamboo-scroll 竹简 2-49
+mod/external/exeModule/201309/tigerMachine:98 lollipop-lever 拉杆
+mod/external/exeModule/201309/vehicle:4 cart-wheel 车轮
+mod/external/exeModule/201310/yorickLike2GuessPanel:121 gift-pile 闪光的礼物堆
+mod/external/happinessGame/game3:327 red-scroll 红卷轴展开 @8 2-8
+mod/external/taskMc/task10001/task10001_movie_1:31 magic-hat 冒光的魔术帽 @11
+mod/external/taskMc/task186/task186_movie_3:5 gold-pouch 发光的金袋
+mod/external/taskMc/task322/task322Npc2:60 violet-gem 转动的紫水晶
+mod/external/taskMc/task377/task377MC11:7 gift-blink 眨眼的礼盒
+mod/external/taskMc/task377/task377MC12:6 gift-sleep 打盹的礼盒
+mod/external/taskMc/task377/task377MC7:66 gift-burst 蓝礼盒炸开 @46
+mod/external/zumaSource:145 silver-coin 翻转的银币
+mod/game/BallDust:65 basketball 滚动的篮球
+mod/game/FiveChess:186 spin-gem-green 转动的绿宝石
+mod/game/FiveChess:192 spin-gem-pink 转动的粉宝石
+mod/game/MoleExGame:378 mailbox 信箱收信 @3 2-10
+mod/game/PaperCranesGameMain:687 paper-prism 折出蓝棱晶 @51
+mod/game/SaveLamu:210 heart-chain 带翅膀的爱心链
+mod/game/Travelmanor/NewLevel2:194 fan 转动的风扇
+mod/game/Travelmanor/NewLevel4:184 periscope 东张西望的潜望镜 @45
+mod/game/Travelmanor/NewLevel5:151 windsock 风向袋
+mod/angleviewTaskGame/swf/scene_10_policestation_second:77 desk-lamp 绿罩台灯
+mod/angleviewTaskGame/swf/scene_12_office_third:40 portrait 晃动的画像 2-11
+mod/angleviewTaskGame/swf/scene_2_office:113 piano 自己弹的钢琴
+mod/angleviewTaskGame/swf/scene_4_dining:66 curtain 拉开的红幕布 @10 2-28
+mod/angleviewTaskGame/swf/scene_4_dining:85 saloon-door 摇摆的酒馆门
+mod/angleviewTaskGame/swf/scene_4_dining:96 gramophone-tall 落地留声机
+mod/angleviewTaskGame/swf/scene_6_taole:100 swing-sign 晃动的木牌 2-30
+mod/cardGame/2/16_R:50 bomb 冒火花的炸弹
+mod/farm/farm:191 cast-net 撒网捞鱼 @67
+mod/gift/Gift:39 gift-wrap 包好礼盒 @25
+mod/gift/Gift:68 sack-tie 扎口的礼物袋 @16
+mod/home/CropManage:79 spray-can 喷雾罐 5-38
+mod/homeBookView/classBookView:346 open-book 翻开的旧书
+mod/homeBookView/farmBookView:276 blue-balloon 蓝气球
+mod/homeBookView/farmBookView:279 purple-balloon 紫气球
+mod/magic/Magic:94 silver-key 银钥匙
+mod/singleGame/swf/Game:18 copper-key 铜钥匙
+mod/pig/machineNewHand:423 machine-house 冒电的机器屋
+mod/pig/machineNewHand:679 robot-arm 机械臂
+mod/transport/Transport:51 gate-open 金叶大门打开 @6
+mod/singleGame/swf/game5:48 duck-float 小鸭泳圈 2-36
+mod/external/SmallSnowClothPanel:57 snowman 圣诞雪人 2-21
+mod/external/CarChargeMain:236 pharaoh 法老面具
+intrswf.house161294:157 disc-player 转唱片的留声机 2-90
+lucas.20131226.kfcbanjiang:11 balloon-arch 气球拱门
+lucas.20140425.3:31 weathercock 转动的风向鸡
+movie.lamuTeacher:677 old-book 旧书翻页 @1
+movie.movie_acclimationParade_390:79 chest-glow 发光的宝箱
+movie.restruantIntroduce:185 gold-scoop 金勺奖杯
+movie.restruantIntroduce:199 gold-thumb 金拇指奖杯
+newTask.task10009.task_10009_10:85 mole-plaque 摩尔徽牌 2-41
+newTask.task10009.task_10009_100:134 red-gift-glow 发光的红礼盒
+newTask.task547.movie.task_movie_547_102:142 crystal-stand-red 红水晶台
+newTask.task547.movie.task_movie_547_9:143 crystal-stand-blue 蓝水晶台
+newTask.task561.movie.task_movie_561_6:177 wood-cube 转动的木魔方
+newTask.task582.movie.task_movie_582_100:126 water-wheel 转动的水车
+newTask.task554.movie.task_movie_554_101:49 floating-amber 悬浮的琥珀
+task.HelpAngels:100 fire-gem 火宝石
+task.HelpAngels:104 water-gem 水宝石
+task.HelpAngels:108 wood-gem 木宝石
+task.HelpAngels:112 light-gem 光宝石
+siren.swf.1633046:46 diamond-chest 喷钻石的宝箱
+task.openGift:19 blue-gift-open 打开的蓝礼盒 @36
+task.summerAct.movie8:10 leaky-pipe 漏水的红水管
+task.task484.movie_2:14 red-lantern 发光的红灯笼
+task.task486.movie_5:39 bubble-chest 泡泡里的宝箱
+temp.map_002over:110 siren-light 闪烁的警灯 2-14
+temp.map_002over:212 gold-bell 摇晃的金铃 2-54
+newTask.task640.movie.task_movie_640_3:59 glowing-amulet 发光的护身符
+
+== page ride 交通
+mod/external/CloudClass:92 rocket 火箭摘星 @10
+mod/external/DischargeFireworks:21 fu-rocket 窜天猴 @1
+mod/external/KiteFlyingTogetherGame:77 kite 放风筝
+mod/external/MakeCarsGame:287 lemon-car 柠檬小车 2-78
+mod/external/MakeCarsGameTwo:252 pumpkin-car 南瓜小车 2-74
+mod/external/StrawberryGamePanel:73 sailboat 小帆船
+mod/external/sMap176_179:17 rowboat 小木船
+mod/external/shadow:218 submarine 潜水艇 1-85
+mod/game/Travelmanor/NewLevel3:143 balloon 热气球
+mod/external/AdoptBabyPanel:110 star-ufo 星星飞碟
+mod/external/CarnivalRoadPanel:115 pirate-ship 海盗船
+mod/external/CarnivalRoadPanel:140 tall-ship 大帆船
+mod/external/CarnivalRoadPanel:127 fishing-boat 小渔船
+mod/external/FightingVsDevil:43 red-rocket 红火箭
+mod/game/DubaiPilotGame:132 airship 蓝黄飞艇
+mod/game/momoKart:786 radish-rocket 萝卜火箭
+mod/external/zumaSource:305 radish-jet 喷气的红萝卜 2-10
+mod/game/rocket:67 red-plane 红色小飞机
+mod/game/lamuDump:43 winner-plane 冠军飞艇
+mod/external/SlSaleView:247 sedan-chair 抬轿子
+newTask.task10008.task_movie_10008_2:117 cat-boat 黑猫船
+task.task457.task457_movie_5:41 melon-copter 西瓜直升机
+task.task481.movie_2:45 steam-submarine 蒸汽潜艇
+
+== hero word 字样
+hero/ui:$gamePVPReadyGo ready-go 准备开始 @20
+hero/m/BattleResultModule:46 win 胜 @40
+hero/m/BattleResultModule:48 lose 负 @40
+hero/ui:$gamePVPWin win-text 胜利 @48
+hero/ui:$gamePVPLose lose-text 惜败 @20
+hero/battle:Block block 格挡 @14
+hero/battle:Dodge dodge 闪避 @14
+hero/battle:TouXi ambush 偷袭 @14
+hero/battle:BeiTouXi ambushed 被偷袭 @9
+hero/battle:AttackMuyeEscape log-escape 木叶遁 @6
+hero/ui:RES_kongwuyiwu nothing 空无一物 @20
+hero/ui2:605 level-badge 等级提升 @14
+hero/m/RaceGameModule:304 countdown 三二一开始 @1
+hero/m/TaskMapModule:248 ready 准备 @10
+
+== hero hint 提示
+hero/m/TurnTableGameModule:36 glove 点这里的手套
+hero/m/ArcherBookModule:55 corner 卷起的书角
+hero/ui2:RES_hasNewActivityEffect new-star 新活动 @6
+hero/ui2:RES_guideToClick guide 请点击我 ~20
+hero/ui2:74 arrow 前进箭头
+hero/ui2:172 arrow-up 蓝箭头
+hero/ui:$noticeMc horn 号角
+hero/ui2:RES_heroBroadcast broadcast 广播
+hero/ui:$task_tan_mc alert 感叹号 ~5
+hero/ui:$task_sl_mc typing 等一等 ~17
+hero/ui:$task_talk_mc talk 说话 ~15
+hero/ui:1512 new 新任务
+hero/ui:RES_repairEquipAlarmMc repair 修理装备
+hero/ui:person_icon_fighting fight 交战
+hero/ui:person_icon_leader_team_open captain 队长
+hero/m/TaskAcceptModule:43 accept 接下任务 @1
+
+== hero time 等待与计时
+hero/m/MapAllModule:51 compass 转动的罗盘
+hero/battle:think hourglass 日晷
+hero/ui2:Loading_mc spin 转圈 ~2
+hero/m/PetPangModule:46 gear 大齿轮
+
+== hero fx 特效
+hero/ui:PersonLevelUpEffect level-up 升级 @14
+hero/ui:RES_skillLeveUpEffectMc skill-up 技能升级 @30
+hero/ui:$Study_skill_effect learn 学会技能 @16
+hero/battle:HpMpSpark spark 命中 @9
+hero/ui:$Effect_MouseDown click 点击落点 @7
+hero/ui:RES_firstGetHouse_Effect ring 光圈 @9
+hero/ui:1500 shine-star 闪亮星
+hero/ui:1503 rainbow 彩虹带
+hero/ui2:562 glow 金光
+hero/ui:$task_flash_mc fairy-dust 萤光
+hero/battle:AttackBall fly-ball 光球
+hero/battle:AttackRing fly-ring 火环
+hero/battle:485 fly-star 飞镖
+hero/battle:AttackJianQi fly-blade 剑气
+hero/m/PublicShouLiModule:36 seal 金印盖章 @31
+hero/m/TaskTeacherMovieModule:290 summon 召唤光柱 @14
+hero/m/NewSkillModule:94 new-skill 星光绽放 @13
+hero/m/PlayFireworksModule:107 firework-dragon 龙头烟花 @48
+hero/m/PlayFireworksModule:151 firework-pink 粉色烟花 @53
+hero/m/BowGameModule:87 bullseye 正中靶心 @10
+hero/m/BowGameModule:138 poof 星星烟雾 @5
+hero/m/StoneWarCardModule:995 tornado 龙卷风 @30
+hero/m/StoneWarCardModule:1025 fire-burst 火焰爆发 @4
+hero/m/StoneWarCardModule:1010 meteor 陨石坠落 @12
+hero/m/StoneWarCardModule:1152 ice-crystal 冰晶升起 @23
+hero/m/FishGameModule:152 splash 水花
+hero/m/FishGameModule:41 ripple 水圈
+
+== hero state 战斗状态
+hero/battle:Icon_State_52 state-bound 缠绕
+hero/battle:Icon_State_19 state-dizzy 眩晕
+hero/battle:Icon_State_18 state-tied 捆绑
+hero/battle:Icon_State_17 state-frozen 冰冻
+hero/battle:Icon_State_15 state-burn 灼烧 ~5
+hero/battle:352 state-sleep 昏睡 ~25
+hero/battle:360 state-poison 中毒 ~11
+hero/battle:370 state-wind 疾风
+hero/battle:374 state-confuse 混乱
+hero/battle:378 state-stone 石化
+hero/battle:Icon_State_64 state-star 祝福
+hero/battle:Icon_State_66 state-mirror 魔镜
+hero/battle:Icon_State_63 state-earth 大地
+hero/battle:Icon_State_62 state-curse 诅咒
+hero/battle:Icon_State_60 state-cloud 祥云
+hero/battle:Icon_State_58 state-bone 白骨
+hero/battle:Icon_State_57 state-aim 瞄准
+hero/battle:Icon_State_56 state-light 光环
+hero/battle:584 state-heal 回复
+hero/battle:622 state-angel 守护
+hero/battle:625 state-shield 护盾
+
+== hero mole 人物
+hero/m/EquipmentMixtureModule:184 smith 铁匠打铁
+hero/m/MedicineSynthesisModule:51 priest 神官施法
+hero/m/TaskTeacherMovieModule:240 teacher 神官讲课
+hero/m/BowGameModule:852 pipi-walk 皮皮克克走路
+hero/m/FishGameModule:73 hanging-mole 吊着的摩尔
+hero/m/TigerGameModule:155 pull 扳机关
+hero/m/BowGameModule:285 bandit 小强盗
+
+== hero monster 怪物精灵
+hero/m/MailModule:19 mail-bird 邮差鸟
+hero/m/activity/ActivityVipGiftModule:30 phoenix 火凤凰
+hero/m/boards/ADMission39004Module:73 black-dragon 黑龙
+hero/m/Task17Module:21 potato 吉普土豆
+hero/m/Task17Module:68 potato-nap 土豆打盹
+hero/m/UpgradeCourse:246 mushroom 味神蘑
+hero/m/UpgradeCourse:269 mushroom-hop 味神蘑跳跳
+hero/m/NumberGameModule:58 crate-eye 木箱怪
+hero/m/NumberGameModule:92 jar-eye 陶罐怪
+hero/m/BowGameModule:782 boar 野猪
+hero/m/BowGameModule:223 bat 迷眼蝠
+hero/m/BowGameModule:810 red-bat 盯眼蝠
+hero/m/BowGameModule:250 spider 蜘蛛怪
+hero/m/BowGameModule:159 mud 吉普豆泥
+hero/m/StoneWarCardModule:889 flame-king 火焰王
+hero/m/StoneWarCardModule:437 water-king 水王
+hero/m/StoneWarCardModule:700 rock-king 石头王
+hero/m/StoneWarCardModule:1063 thorn-king 刺球王
+hero/m/NumberGameModule:72 crate-sign 木箱怪举牌 @35
+
+== hero thing 物件
+hero/m/TurnTableGameModule:25 lever 转盘拉杆 once
+hero/ui:634 chest 宝箱
+hero/ui:1349 pages 翻书
+hero/m/Task35Module:75 coin-toss 抛金币 @60
+hero/m/BookCaseModule:80 letter-open 信自己展开 @30
+hero/m/CookierModule:105 oven-glow 面包出炉 @25
+hero/m/CookierModule:97 oven 面包炉
+hero/m/BookCaseModule:79 flying-letter 会飞的信
+hero/m/MailModule:259 money-bag 钱袋
+hero/m/boards/ADMission39003Module:9 chest-hop 跳动的宝箱
+hero/m/HalloweenPumpkinModule:19 pumpkin 南瓜灯
+hero/m/QiqiModule:175 bell 摇铃铛
+hero/m/QiqiModule:193 knot 绳结
+hero/m/GemAppModule:139 ship-bottle 瓶中船
+hero/m/GemAppModule:115 ice-bottle 冰晶瓶
+hero/m/boards/GoldenArmorTowerPanelModule:19 crystal 水晶
+hero/m/PipikekeModule:22 sprout 嫩芽
+hero/m/HonorBoxModule:39 scroll 荣誉卷轴
+hero/m/HonorBoxModule:72 feather-book 羽毛书
+hero/m/MailModule:67 wing 小翅膀

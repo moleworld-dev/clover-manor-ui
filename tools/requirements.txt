@@ -1,0 +1,5 @@
+# 只有改素材（从原始存档取件）才需要；另外要装 ffmpeg 和 Java，见 docs/pipeline.md
+Pillow>=12
+numpy>=2
+UnityPy>=1.25
+playwright>=1.50

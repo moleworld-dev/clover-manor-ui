@@ -1,0 +1,110 @@
+{
+  "name": "clover-manor-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "用原版素材做的摩尔庄园 React 组件库，四版外观。私人项目，不公开",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shad0w23333/clover-manor-ui.git"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./items": {
+      "types": "./dist/types/items.d.ts",
+      "import": "./dist/items.js",
+      "require": "./dist/items.cjs"
+    },
+    "./creatures": {
+      "types": "./dist/types/creatures.d.ts",
+      "import": "./dist/creatures.js",
+      "require": "./dist/creatures.cjs"
+    },
+    "./actors": {
+      "types": "./dist/types/actors.d.ts",
+      "import": "./dist/actors.js",
+      "require": "./dist/actors.cjs"
+    },
+    "./farm": {
+      "types": "./dist/types/farm.d.ts",
+      "import": "./dist/farm.js",
+      "require": "./dist/farm.cjs"
+    },
+    "./home": {
+      "types": "./dist/types/home.d.ts",
+      "import": "./dist/home.js",
+      "require": "./dist/home.cjs"
+    },
+    "./news": {
+      "types": "./dist/types/news.d.ts",
+      "import": "./dist/news.js",
+      "require": "./dist/news.cjs"
+    },
+    "./hero": {
+      "types": "./dist/types/hero.d.ts",
+      "import": "./dist/hero.js",
+      "require": "./dist/hero.cjs"
+    },
+    "./sounds": {
+      "types": "./dist/types/sounds.d.ts",
+      "import": "./dist/sounds.js",
+      "require": "./dist/sounds.cjs"
+    },
+    "./music": {
+      "types": "./dist/types/music.d.ts",
+      "import": "./dist/music.js",
+      "require": "./dist/music.cjs"
+    },
+    "./style.css": "./dist/style.css",
+    "./boxy.css": "./dist/boxy.css",
+    "./round.css": "./dist/round.css",
+    "./mobile.css": "./dist/mobile.css",
+    "./hero.css": "./dist/hero.css",
+    "./items.css": "./dist/items.css",
+    "./creatures.css": "./dist/creatures.css",
+    "./actors.css": "./dist/actors.css",
+    "./farm.css": "./dist/farm.css",
+    "./home.css": "./dist/home.css",
+    "./news.css": "./dist/news.css",
+    "./sounds.css": "./dist/sounds.css",
+    "./font.css": "./dist/font.css",
+    "./assets/*": "./dist/assets/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "dev": "vite playground --config vite.config.ts --host 127.0.0.1 --port 5197 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "props": "node tools/gen_props.mjs",
+    "build": "vite build --mode lib && node tools/build_css.mjs && tsc --emitDeclarationOnly --noEmit false --declaration --outDir dist/types --rootDir src -p tsconfig.lib.json",
+    "build:demo": "vite build playground --config vite.config.ts",
+    "test": "python3 tests/run.py",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

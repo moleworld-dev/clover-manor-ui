@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "ESNext", "moduleResolution": "Bundler", "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"], "strict": true, "noUnusedLocals": true,
+    "skipLibCheck": true, "noEmit": true, "types": ["vite/client"], "paths": { "clover-manor-ui": ["./src/index.ts"], "clover-manor-ui/items": ["./src/items.tsx"], "clover-manor-ui/creatures": ["./src/creatures.tsx"], "clover-manor-ui/actors": ["./src/actors.tsx"], "clover-manor-ui/farm": ["./src/farm.tsx"], "clover-manor-ui/home": ["./src/home.tsx"], "clover-manor-ui/news": ["./src/news.tsx"], "clover-manor-ui/hero": ["./src/hero.tsx"], "clover-manor-ui/sounds": ["./src/sounds.tsx"], "clover-manor-ui/music": ["./src/music.ts"], "clover-manor-ui/assets/*": ["./src/assets/*"] }
+  },
+  "include": ["src", "playground"]
+}

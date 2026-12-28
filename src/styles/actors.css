@@ -1,0 +1,4 @@
+/* 摩尔、地图角色、拉姆：动作图的地址和大小由 tools/actors.py 生成 */
+@import './actors.mole.css';
+@import './actors.folk.css';
+@import './actors.lamu.css';

@@ -1,0 +1,13 @@
+# 换行一律 LF；素材按原字节存，不做任何转换
+* text=auto eol=lf
+src/assets/** -text
+
+# 脚本生成的，看差异时折叠起来
+src/assets/** linguist-generated
+src/parts.ts linguist-generated
+src/*-data.ts linguist-generated
+src/styles/parts.*.css linguist-generated
+src/styles/scenes.*.css linguist-generated
+playground/manifest.json linguist-generated
+playground/props.json linguist-generated
+docs/PROVENANCE.md linguist-generated

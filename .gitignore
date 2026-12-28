@@ -1,0 +1,13 @@
+# 依赖和打包产物
+node_modules/
+dist/
+dist-demo/
+*.tgz
+
+# 取件脚本的缓存、Python 环境
+.cache/
+.venv/
+__pycache__/
+
+.DS_Store
+*.log

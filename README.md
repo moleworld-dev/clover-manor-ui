@@ -18,16 +18,21 @@
 ![页游的小屋、庄园、餐厅和海底](docs/images/manor.webp)
 
 > [!IMPORTANT]
-> 私人项目。素材的版权归淘米等原作者，标题字体是华康的商业字体：仓库不要改成公开，安装包和文档站也不要放到外人能打开的地方。
+> **版权声明**
+>
+> - 《摩尔庄园》《摩尔勇士》的美术、音乐、角色等素材，版权归上海淘米所有；标题字体的版权归华康所有。
+> - 如有侵权，请[提 Issue](https://github.com/moleworld-dev/clover-manor-ui/issues) 联系我们，我们会立即配合下架。
+> - 这是非商业的个人开源项目，与淘米没有关联，不鼓励用于商业项目。
+> - 使用者需自行承担全部版权风险，本项目不承担任何责任。
 
 [看效果](#看效果) · [用到你的项目里](#用到你的项目里) · [开发](#开发) · [测试](#测试) · [发新版](#发新版) · [出问题时](#出问题时) · [素材清单](docs/assets.md)
 
 ## 看效果
 
-需要 [Node.js](https://nodejs.org) 20.19 或 22.12 以上，以及一个有权访问本仓库的 GitHub 账号（命令行先用 [`gh auth login`](https://cli.github.com) 登录）。
+需要 [Node.js](https://nodejs.org) 20.19 或 22.12 以上，以及 Git。
 
 ```bash
-gh repo clone Shad0w23333/clover-manor-ui
+git clone https://github.com/moleworld-dev/clover-manor-ui.git
 cd clover-manor-ui
 npm install
 npm run dev
@@ -43,14 +48,13 @@ npm run dev
 
 ### 1. 安装
 
-在你的项目根目录里，从[发布页](https://github.com/Shad0w23333/clover-manor-ui/releases)下载安装包，再装它：
+在你的项目根目录里，直接装[发布页](https://github.com/moleworld-dev/clover-manor-ui/releases)上的安装包：
 
 ```bash
-gh release download v1.0.0 -R Shad0w23333/clover-manor-ui -p "*.tgz"
-npm install ./clover-manor-ui-1.0.0.tgz
+npm install https://github.com/moleworld-dev/clover-manor-ui/releases/download/v1.0.1/clover-manor-ui-1.0.1.tgz
 ```
 
-安装包约 740 MB，装好约 930 MB。把 `*.tgz` 写进你项目的 `.gitignore`（GitHub 不收超过 100 MB 的文件）；别人拉下你的项目后，先跑上面第一条，再 `npm install`。
+安装包约 740 MB，装好约 930 MB。
 
 ### 2. 写第一个页面
 

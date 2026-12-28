@@ -1,12 +1,12 @@
 {
   "name": "clover-manor-ui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
-  "description": "用原版素材做的摩尔庄园 React 组件库，四版外观。私人项目，不公开",
+  "description": "用原版素材做的摩尔庄园 React 组件库，四版外观。非商业个人项目，素材版权归上海淘米所有",
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Shad0w23333/clover-manor-ui.git"
+    "url": "git+https://github.com/moleworld-dev/clover-manor-ui.git"
   },
   "type": "module",
   "main": "./dist/index.cjs",

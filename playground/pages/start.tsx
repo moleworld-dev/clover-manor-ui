@@ -4,9 +4,7 @@ import { Code } from '../code'
 import { PropTable } from './component'
 
 const blocks: [string, string][] = [
-  ['安装', `# 私有包：在你的项目根目录里，从 GitHub 发布页下载安装包，再装它
-gh release download v${version} -R Shad0w23333/clover-manor-ui -p "*.tgz"
-npm install ./clover-manor-ui-${version}.tgz`],
+  ['安装', `npm install https://github.com/moleworld-dev/clover-manor-ui/releases/download/v${version}/clover-manor-ui-${version}.tgz`],
   ['引入', `import { ManorKit, Button, useToast } from 'clover-manor-ui'
 import 'clover-manor-ui/style.css'
 

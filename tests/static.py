@@ -61,7 +61,7 @@ for f in ('README', 'docs/assets', 'docs/pipeline'):
             to = ((ROOT / x).parent / path).resolve() if path else ROOT / x
             c.that(to.exists() and (not anchor or anchor in anchors(to.relative_to(ROOT))), f'{x} 的链接打不开：{link}')
         if f == 'README':
-            c.that(f'gh release download v{version} ' in (ROOT / x).read_text() and f'./clover-manor-ui-{version}.tgz' in (ROOT / x).read_text(), f'{x} 里的版本号不是 {version}')
+            c.that(f'/releases/download/v{version}/clover-manor-ui-{version}.tgz' in (ROOT / x).read_text(), f'{x} 里的版本号不是 {version}')
 
 parts = json.loads((ROOT / 'playground/manifest.json').read_text())
 linked = set()

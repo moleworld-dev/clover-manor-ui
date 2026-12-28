@@ -18,16 +18,21 @@ There are 110 components. The everyday ones are here (buttons, forms, dialogs), 
 ![A house interior, a farm, a restaurant and an undersea scene from the browser game](docs/images/manor.webp)
 
 > [!IMPORTANT]
-> This is a private project. The artwork belongs to Taomee and its other original authors, and the title font is a commercial one from DynaComware. Keep the repository private, and don't put the package or the docs site anywhere outsiders can reach.
+> **Copyright notice**
+>
+> - The artwork, music and characters from *Mole Manor* and *Mole Hero* are copyright Shanghai Taomee. The title font is copyright DynaComware.
+> - If anything here infringes your rights, please [open an issue](https://github.com/moleworld-dev/clover-manor-ui/issues) and we will take it down immediately.
+> - This is a non-commercial personal open-source project, not affiliated with Taomee. We discourage commercial use.
+> - You use it at your own risk and are solely responsible for any copyright issues. This project accepts no liability.
 
 [Try it](#try-it) · [Use it in your project](#use-it-in-your-project) · [Develop](#develop) · [Test](#test) · [Release](#release) · [Troubleshooting](#troubleshooting) · [Asset list](docs/assets.en.md)
 
 ## Try it
 
-You need [Node.js](https://nodejs.org) 20.19+ or 22.12+, and a GitHub account with access to this repository (sign in on the command line with [`gh auth login`](https://cli.github.com)).
+You need [Node.js](https://nodejs.org) 20.19+ or 22.12+, and Git.
 
 ```bash
-gh repo clone Shad0w23333/clover-manor-ui
+git clone https://github.com/moleworld-dev/clover-manor-ui.git
 cd clover-manor-ui
 npm install
 npm run dev
@@ -43,14 +48,13 @@ Open <http://127.0.0.1:5197/>. There is a lot of artwork, so the first clone dow
 
 ### 1. Install
 
-In the root of your project, download the package from the [Releases page](https://github.com/Shad0w23333/clover-manor-ui/releases), then install it:
+In the root of your project, install the package straight from the [Releases page](https://github.com/moleworld-dev/clover-manor-ui/releases):
 
 ```bash
-gh release download v1.0.0 -R Shad0w23333/clover-manor-ui -p "*.tgz"
-npm install ./clover-manor-ui-1.0.0.tgz
+npm install https://github.com/moleworld-dev/clover-manor-ui/releases/download/v1.0.1/clover-manor-ui-1.0.1.tgz
 ```
 
-The package is about 740 MB, or 930 MB once installed. Add `*.tgz` to your project's `.gitignore`, because GitHub rejects files over 100 MB. Anyone who clones your project runs the first command above, then `npm install`.
+The package is about 740 MB, or 930 MB once installed.
 
 ### 2. Write your first page
 

@@ -36,7 +36,9 @@ said = catalog + ''.join(p.read_text() for p in (ROOT / 'playground/demos').glob
 c.that(all(re.search(rf'\b{n}\b', said) for n in public), f'没有演示的组件：{[n for n in public if not re.search(rf"\b{n}\b", said)]}')
 
 # 说明文档：版本号是现在的，中英两份一项对一项，链接和锚点都通
-version = json.loads((ROOT / 'package.json').read_text())['version']
+pkg, lock = (json.loads((ROOT / f).read_text()) for f in ('package.json', 'package-lock.json'))
+version = pkg['version']
+c.that(all(lock['packages'][''].get(k) == pkg.get(k) for k in ('version', 'devDependencies', 'peerDependencies')) and lock['version'] == version, 'package-lock.json 和 package.json 对不上，跑一次 npm install')
 
 
 def plain(f):

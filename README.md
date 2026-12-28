@@ -320,7 +320,7 @@ npm test -- static
 | 报错 `useToast 要在 ManorKit 里面使用` | 用到它的那个组件不在 `ManorKit` 里面 |
 | 某个组件什么都不显示 | 这一版的游戏里没有这个东西。文档站上会写明哪几版有，代码里用 `useKit().has(部件名)` 查 |
 | 打包报错 `failed to resolve`，说找不到 `clover-manor-ui` | 是用 git 地址装的，那样装不到打包好的文件；改装发布页的安装包 |
-| 报错 `Invalid hook call` | 项目里有两份 React，多半是用本机路径软链安装的；换成安装包 |
+| 报错 `Invalid hook call` | 闪一下、页面自己刷新就好了的，是 Vite 在处理刚引进来的入口，不用管。一直报的，是项目里有两份 React，多半用了本机路径软链安装；换成安装包 |
 | `npm run dev` 说端口被占 | `npx vite playground --config vite.config.ts --port 6001` |
 
 实测过的环境：macOS，React 19，Vite 7 和 8，Chromium 和 WebKit（Safari 的内核）。React 18 做了兼容写法但没有实测；Firefox、Next.js、Windows 和 Linux 都没有试过。

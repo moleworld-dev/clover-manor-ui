@@ -320,7 +320,7 @@ Leave `"private": true` in `package.json`. It stops the package from being publi
 | `useToast 要在 ManorKit 里面使用` | The component calling it is outside `ManorKit` |
 | A component renders nothing | That game never had one. The docs site says which looks do; in code, check `useKit().has(partName)` |
 | The build fails with `failed to resolve` for `clover-manor-ui` | It was installed from a git URL, which doesn't include the built files. Install the package from the Releases page |
-| `Invalid hook call` | Your project has two copies of React, usually because the library was linked from a local path. Install the package instead |
+| `Invalid hook call` | If it flashes once and the page reloads, Vite was just processing an entry point you added; ignore it. If it stays, your project has two copies of React, usually because the library was linked from a local path. Install the package instead |
 | `npm run dev` says the port is taken | `npx vite playground --config vite.config.ts --port 6001` |
 
 Tested on macOS with React 19, Vite 7 and 8, Chromium and WebKit (Safari's engine). React 18 should work but hasn't been tested. Firefox, Next.js, Windows and Linux haven't been tried.
